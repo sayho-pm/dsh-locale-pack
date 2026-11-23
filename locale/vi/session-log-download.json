@@ -7,7 +7,6 @@
   "dialog.session": "Session: {sessionId}",
   "dialog.successDescription": "Trình duyệt đang tải xuống tệp ZIP của phiên.",
   "dialog.successTitle": "Đã bắt đầu tải xuống phiên",
-  "header.more": "Thêm hành động",
   "menu.copyMarkdown": "Sao chép phiên làm việc dưới dạng Markdown",
   "menu.download": "Tải xuống nhật ký phiên",
   "menu.feedback": "Phản hồi",

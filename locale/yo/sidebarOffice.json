@@ -8,12 +8,10 @@
   "missingFontsCount": "Fóòntì: {count}",
   "missingFontsDescription": "Àwọn fóòntì wọ̀nyí kò sí fún àfihàn yìí. Ọ̀rọ̀ àti ìṣètò ojú ìwé lè yàtọ̀ sí ìwé àtilẹ̀wá.",
   "missingFontsTitle": "Àwọn fóòntì tí ó sọnù",
-  "preview": "Ìgbé ìjọba ìgbé ìyána: {name}",
   "retry": "Tún gbìyànjú",
   "timeout": "Ìyípádà Office kò párí ní àkókò. Gbìyànjú lẹ́ẹ̀kán sí i.",
   "title": "Ìgbé ìjọba",
   "tooLarge": "Fáìlì ọ́fíìsì tàbí PDF tí wọ́n yípadà kọjá ààlà ìwọ̀n àfihàn. Dín ìwọ̀n fáìlì kù tàbí ṣe àtúnṣe ìṣètò àfihàn.",
   "unavailable": "Àwọn àfihàn ọ́fíìsì kò sí. Jọ̀wọ́ mú iṣẹ́ àfihàn ìwé ṣiṣẹ́ lórí kọ̀mpútà tí ń ṣiṣẹ́ DeepSeek Harness.",
-  "unsupported": "Ìgbé ìjọba ìgbé ìyána nítorípa àwọn ọrọ òkùnrin gbogbo ti àwọn faili.",
   "viewMissingFonts": "Àwọn fóòntì tí ó sọnù: {count}. Tẹ láti wo."
 }

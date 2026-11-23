@@ -8,12 +8,10 @@
   "missingFontsCount": "Czcionki: {count}",
   "missingFontsDescription": "Te czcionki są niedostępne w tym podglądzie. Tekst i układ mogą różnić się od oryginalnego dokumentu.",
   "missingFontsTitle": "Brakujące czcionki",
-  "preview": "Przegląd obrazu: {name}",
   "retry": "Ponów próbę",
   "timeout": "Przekroczono limit czasu konwersji Office. Spróbuj ponownie.",
   "title": "Obraz",
   "tooLarge": "Plik Office lub przekonwertowany PDF przekracza limit rozmiaru podglądu. Zmniejsz rozmiar pliku lub dostosuj konfigurację podglądu.",
   "unavailable": "Podglądy Office są niedostępne. Włącz usługę podglądu dokumentów na komputerze, na którym działa DeepSeek Harness.",
-  "unsupported": "Przegląd obrazu wymaga całej zawartości pliku.",
   "viewMissingFonts": "Brakujące czcionki: {count}. Kliknij, aby wyświetlić."
 }

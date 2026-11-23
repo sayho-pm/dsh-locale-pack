@@ -14,9 +14,6 @@
   "fontSize.code.description": "কোড ব্লক, ইনলাইন কোড এবং টুলের আউটপুটের জন্য ব্যবহৃত হয়",
   "fontSize.code.increase": "কোডের ফন্টের আকার বাড়ান",
   "fontSize.code.title": "কোডের ফন্টের আকার",
-  "fontSize.decrease": "ফন্টের আকার কমান",
-  "fontSize.description": "শুধুমাত্র কথোপকথনের বিষয়বস্তুতে প্রভাব ফেলে",
-  "fontSize.increase": "ফন্টের আকার বাড়ান",
   "fontSize.more": "আরও ফন্ট সেটিংস",
   "fontSize.terminal.decrease": "টার্মিনালের ফন্টের আকার কমান",
   "fontSize.terminal.description": "সাইডবার টার্মিনালের জন্য ব্যবহৃত হয়",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "শুধুমাত্র কথোপকথনের বিষয়বস্তুকেই প্রভাবিত করে",
   "fontSize.text.increase": "ফন্টের আকার বাড়ান",
   "fontSize.text.title": "ফন্টের আকার",
-  "fontSize.title": "ফন্টের আকার",
   "fontSize.unit": "px"
 }

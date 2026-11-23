@@ -8,7 +8,6 @@
   "preview.expired": "ตัวอย่างแผนชั่วคราวนี้หมดอายุแล้ว เปิดอีกครั้งจากการ์ดรอการตรวจสอบ",
   "preview.failed": "ไม่สามารถโหลดแผนได้",
   "preview.full": "ดูแผนฉบับเต็ม",
-  "preview.historyUnavailable": "ประวัติเซสชันไม่พร้อมใช้งาน",
   "preview.invalidAddress": "ที่อยู่แผนไม่ถูกต้อง",
   "preview.loading": "กำลังโหลดแผน…",
   "preview.notFound": "ไม่พบแผนนี้",

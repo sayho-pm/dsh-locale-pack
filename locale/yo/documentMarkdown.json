@@ -1,11 +1,8 @@
 {
   "code.copied": "Tí dàkọ",
   "code.copy": "Dàkọ",
-  "failed": "Ìpàtún àwọn ìpàtún wọnyi kò le ṣe àwọn ọrọ.",
   "footnotes": "Àwọn àkíyèsí ìsàlẹ̀",
-  "loading": "Aṣẹ àwọn ọrọ òfin...",
-  "preview": "Ìpàtún ìpàtún: {name}",
-  "title": "Ìpàtún",
-  "unsupported": "Ìpàtún ìpàtún nítorípa àwọn orílẹ-èdè àwọn ọrọ wọnyi.",
+  "summary.expired": "Ìgbé òkè òkè àti ń ṣe pàtàkì. Àwọn ọrọ tí wá lọ sí ọkùn àwọn ọjọ́ àwọn ìjọba àti kò ṣe àwọn ìwáyé lọ sí ọkùn àwọn ọjọ́ àwọn ìjọba mìíran.",
+  "summary.title": "Ìwáyé àwọn ìpinnu",
   "viewer.label": "Markdown"
 }

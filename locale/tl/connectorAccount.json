@@ -1,0 +1,7 @@
+{
+  "action.cancel": "Ibansag",
+  "activation.later": "Sa ibang pagkakataon",
+  "close": "Isara",
+  "failure.details": "Diagnostiko: {details}",
+  "notice.action-failed": "Hindi natapos ang aksyon. Subukan muli."
+}

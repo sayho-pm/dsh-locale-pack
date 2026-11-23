@@ -1,9 +1,8 @@
 {
-  "failed": "Nie udało się wyświetlić tego obrazu.",
+  "failed": "Nie można wyświetlić pliku PDF: {message}",
   "loading": "Renderowanie dokumentu...",
   "pageImage": "Strona PDF {page}",
   "password": "Ten plik PDF wymaga hasła; podglądy chronione hasłem nie są obsługiwane.",
-  "preview": "Przegląd obrazu: {name}",
   "rendering": "Renderowanie strony…",
   "retry": "Ponów",
   "title": "Obraz",

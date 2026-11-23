@@ -1,0 +1,9 @@
+{
+  "panel.name": "Panoul sesiunii",
+  "project.actions": "Acțiuni pentru folderul de lucru",
+  "project.label": "Folderul de lucru",
+  "section.environment": "Mediu",
+  "toggle.hide": "Ascunde panoul sesiunii",
+  "toggle.show": "Afișa panoul sesiunii",
+  "toggle.unavailable": "Pasează la vizualizarea Chat pentru a afișa panoul sesiunii"
+}

@@ -1,8 +1,5 @@
 {
-  "apiKey": "Khóa API",
-  "apiKeyHint": "Được lưu bên ngoài tệp cài đặt. Để trống để giữ khóa hiện tại.",
   "apiKeySet": "Đã cấu hình khóa.",
-  "apiKeyUnset": "Chưa cấu hình khóa; chỉ các cuộc trò chuyện dùng mô hình DeepSeek Account mới có thể tìm kiếm, thông qua điểm cuối mặc định.",
   "apiKeyUnsetApi": "Chưa có khóa nào được cấu hình.",
   "baseUrl": "Địa chỉ URL cơ sở",
   "baseUrlHint": "Hãy bao gồm tiền tố API. Hãy để trống nếu muốn sử dụng địa chỉ chính thức. Ứng dụng cung cấp dịch vụ sẽ thêm {path} vào cuối.",
@@ -30,7 +27,7 @@
   "providerAuto": "Tự động",
   "providerDeepSeek": "API tìm kiếm DeepSeek",
   "providerDeepSeekFetch": "API lấy dữ liệu DeepSeek",
-  "providerLegacy": "DeepSeek (phiên bản cũ)",
+  "providerLegacy": "Tìm kiếm phía máy chủ của DeepSeek",
   "providerLocal": "Lấy dữ liệu trực tiếp",
   "providerMissing": "{id} (chưa được tải)",
   "providersFailed": "Không thể tải danh sách các nhà cung cấp, vì vậy menu này có thể chưa đầy đủ.",
@@ -40,13 +37,10 @@
   "save": "Lưu",
   "saveFailed": "Triển khai không chấp nhận các giá trị này; các giá trị được giữ lại để bạn sửa.",
   "saving": "Đang lưu…",
-  "searchApiBaseUrl": "Địa chỉ URL cơ bản của API Tìm kiếm / Lấy dữ liệu",
-  "searchApiBaseUrlHint": "Hãy bao gồm tiền tố API chẳng hạn như https://api.deepseek.com/v1/tools. Ứng dụng cung cấp dịch vụ sẽ thêm phần /search hoặc /fetch vào cuối. Hãy để trống để khôi phục giá trị mặc định.",
+  "searchAutoHint": "Tuân theo mô hình của cuộc trò chuyện: các mô hình DeepSeek sử dụng tính năng tìm kiếm phía máy chủ của DeepSeek mà không tính phí cho mỗi lần tìm kiếm; các mô hình khác sử dụng API tìm kiếm DeepSeek.",
   "searchGuide": "Hướng dẫn Tìm kiếm và Lấy dữ liệu",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Nhà cung cấp tìm kiếm trên web",
   "title": "Tìm kiếm trên web và lấy dữ liệu từ web",
-  "unavailable": "Tiện ích này chưa được tải, vì vậy hiện không thể cấu hình.",
-  "useSearchApi": "Sử dụng API Tìm kiếm Web mới",
-  "useSearchApiHint": "Tắt theo mặc định: tìm kiếm chạy qua DeepSeek Messages. Để biết tính năng và giá của Web Search API mới, hãy xem "
+  "unavailable": "Tiện ích này chưa được tải, vì vậy hiện không thể cấu hình."
 }

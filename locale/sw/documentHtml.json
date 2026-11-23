@@ -2,7 +2,5 @@
   "failed": "Picha hii haiwezi kuonyeshwa.",
   "frame": "Onyesho la awali la hati HTML",
   "loading": "Inatayarisha hati...",
-  "preview": "Uonekano wa picha: {name}",
-  "title": "Picha",
-  "unsupported": "Uonekano wa picha unahitaji maudhui yote ya faili."
+  "title": "Picha"
 }

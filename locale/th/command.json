@@ -20,11 +20,5 @@
   "section.commands": "คำสั่ง",
   "status.applying": "กำลังดำเนินการ…",
   "status.empty": "ไม่มีตัวเลือก",
-  "status.loading": "กำลังโหลดตัวเลือก…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "กำลังโหลดตัวเลือก…"
 }

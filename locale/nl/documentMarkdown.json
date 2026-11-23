@@ -1,11 +1,8 @@
 {
   "code.copied": "Gekopieerd",
   "code.copy": "Kopiëren",
-  "failed": "Deze afbeelding kan niet worden getoond.",
   "footnotes": "Voetnoten",
-  "loading": "Document wordt weergegeven...",
-  "preview": "Voorbeeldafbeelding: {name}",
-  "title": "Afbeelding",
-  "unsupported": "Voorbeeldafbeelding vereist de volledige inhoud van het bestand.",
+  "summary.expired": "Deze voorbeeldweergave is niet langer beschikbaar. Inhoud uit een eerdere venster wordt niet bewaard na herladen.",
+  "summary.title": "Samenvatting van de context",
   "viewer.label": "Markdown"
 }

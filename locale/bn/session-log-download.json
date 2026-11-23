@@ -7,7 +7,6 @@
   "dialog.session": "Session: {sessionId}",
   "dialog.successDescription": "ব্রাউজার সেশন ZIP ডাউনলোড করছে।",
   "dialog.successTitle": "সেশন ডাউনলোড শুরু হয়েছে",
-  "header.more": "আরও ক্রিয়া",
   "menu.copyMarkdown": "সেশনটি মার্কডাউন আকারে কপি করুন",
   "menu.download": "সেশন লগ ডাউনলোড করুন",
   "menu.feedback": "মতামত",

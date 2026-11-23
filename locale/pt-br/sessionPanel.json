@@ -1,0 +1,9 @@
+{
+  "panel.name": "Painel de sessão",
+  "project.actions": "Ações da pasta de trabalho",
+  "project.label": "Pasta de trabalho",
+  "section.environment": "Ambiente",
+  "toggle.hide": "Esconder painel de sessão",
+  "toggle.show": "Mostrar painel de sessão",
+  "toggle.unavailable": "Mude para a visualização de Chat para mostrar o painel de sessão"
+}

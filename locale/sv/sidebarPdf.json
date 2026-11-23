@@ -1,9 +1,8 @@
 {
-  "failed": "Denna bild kunde inte visas.",
+  "failed": "Kan inte visa PDF: {message}",
   "loading": "Renderar dokument...",
   "pageImage": "PDF-sida {page}",
   "password": "Denna PDF kräver ett lösenord; lösenordsskyddade förhandsvisningar stöds inte.",
-  "preview": "Förhandsvisning av bild: {name}",
   "rendering": "Renderar sida…",
   "retry": "Försök igen",
   "title": "Bild",

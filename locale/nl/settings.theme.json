@@ -14,9 +14,6 @@
   "fontSize.code.description": "Wordt gebruikt voor codeblokken, inline code en output van tools",
   "fontSize.code.increase": "Verhoog de lettergrootte voor code",
   "fontSize.code.title": "Lettergrootte voor code",
-  "fontSize.decrease": "Tekengrootte verkleinen",
-  "fontSize.description": "Alleen van invloed op gespreksinhoud",
-  "fontSize.increase": "Tekengrootte vergroten",
   "fontSize.more": "Meer lettertype-instellingen",
   "fontSize.terminal.decrease": "Verlaag de lettergrootte voor terminal",
   "fontSize.terminal.description": "Wordt gebruikt voor de terminal in de zijbalk",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Heeft alleen invloed op de gesprekstekst",
   "fontSize.text.increase": "Verhoog de lettergrootte",
   "fontSize.text.title": "Lettergrootte",
-  "fontSize.title": "Tekengrootte",
   "fontSize.unit": "px"
 }

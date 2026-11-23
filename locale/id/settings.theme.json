@@ -14,9 +14,6 @@
   "fontSize.code.description": "Digunakan untuk blok kode, kode inline, dan output alat",
   "fontSize.code.increase": "Meningkatkan ukuran font kode",
   "fontSize.code.title": "Ukuran font kode",
-  "fontSize.decrease": "Perkecil ukuran font",
-  "fontSize.description": "Hanya memengaruhi konten percakapan",
-  "fontSize.increase": "Perbesar ukuran font",
   "fontSize.more": "Lebih banyak pengaturan font",
   "fontSize.terminal.decrease": "Menurunkan ukuran font terminal",
   "fontSize.terminal.description": "Digunakan untuk terminal di sidebar",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Hanya mempengaruhi konten percakapan",
   "fontSize.text.increase": "Meningkatkan ukuran font",
   "fontSize.text.title": "Ukuran font",
-  "fontSize.title": "Ukuran font",
   "fontSize.unit": "px"
 }

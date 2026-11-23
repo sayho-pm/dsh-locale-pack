@@ -5,6 +5,8 @@
   "fileOpen.failed": "Не вдалося відкрити “{path}”. Спробуйте ще раз або закрийте це повідомлення.",
   "fileOpen.retry": "Спробувати знову",
   "fileOpen.title": "Не вдалося відкрити файл",
+  "menu.addToChat": "Додати до чату",
+  "menu.addToChatFailed": "Не вдалося додати файл. Поверніться до чату та спробуйте ще раз.",
   "section.files": "Файли й папки",
   "section.sessions": "Сесії",
   "section.subagents": "Субагенти",

@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "З'єднання Terminal завершено. Перепідключіться, щоб продовжити.",
   "badge.agent": "агент",
+  "badge.agentHint": "Відкрито агентом. Якщо ввести текст тут, керування перейде; агент зможе лише його читати.",
   "badge.readOnlyHint": "sidebarTerminal.badge.readOnlyHint",
   "badge.sandbox": "sidebarTerminal.badge.sandbox",
   "badge.workspaceWriteHint": "sidebarTerminal.badge.workspaceWriteHint",

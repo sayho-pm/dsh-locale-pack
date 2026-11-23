@@ -1,0 +1,7 @@
+{
+  "action.cancel": "Avbryt",
+  "activation.later": "Senare",
+  "close": "Stäng",
+  "failure.details": "Diagnostik: {details}",
+  "notice.action-failed": "Handlingen slutfördes inte. Försök igen."
+}

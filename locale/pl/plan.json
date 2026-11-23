@@ -8,7 +8,6 @@
   "preview.expired": "Ten tymczasowy podgląd planu wygasł. Otwórz go ponownie z karty oczekującej na przegląd.",
   "preview.failed": "Nie udało się załadować planu",
   "preview.full": "Wyświetl pełny plan",
-  "preview.historyUnavailable": "Historia sesji jest niedostępna",
   "preview.invalidAddress": "Nieprawidłowy adres planu",
   "preview.loading": "Ładowanie planu…",
   "preview.notFound": "Nie znaleziono tego planu",

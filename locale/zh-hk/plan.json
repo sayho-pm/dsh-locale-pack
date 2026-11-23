@@ -8,7 +8,6 @@
   "preview.expired": "此臨時計劃預覽已過期。請從待審核卡片重新開啟。",
   "preview.failed": "無法載入計劃",
   "preview.full": "檢視完整計劃",
-  "preview.historyUnavailable": "無法使用工作階段歷史",
   "preview.invalidAddress": "無效的計劃地址",
   "preview.loading": "正在載入計劃…",
   "preview.notFound": "找不到此計劃",

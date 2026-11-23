@@ -1,0 +1,9 @@
+{
+  "panel.name": "工作階段面板",
+  "project.actions": "工作資料夾操作",
+  "project.label": "工作資料夾",
+  "section.environment": "環境",
+  "toggle.hide": "隱藏工作階段面板",
+  "toggle.show": "顯示工作階段面板",
+  "toggle.unavailable": "請切換到聊天視圖才能顯示工作階段面板"
+}

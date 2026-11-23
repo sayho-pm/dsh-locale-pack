@@ -1,0 +1,7 @@
+{
+ "action.cancel": "취소",
+ "activation.later": "나중에",
+ "close": "닫기",
+ "failure.details": "진단 결과: {details}",
+ "notice.action-failed": "작업이 완료되지 않았습니다. 다시 시도해 주세요."
+}

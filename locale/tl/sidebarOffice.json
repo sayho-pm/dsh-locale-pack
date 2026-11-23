@@ -8,12 +8,10 @@
   "missingFontsCount": "Mga font: {count}",
   "missingFontsDescription": "Hindi available ang mga font na ito para sa preview na ito. Maaaring magkaiba ang teksto at layout sa orihinal na dokumento.",
   "missingFontsTitle": "Nawawalang mga font",
-  "preview": "Preview ng larawan: {name}",
   "retry": "Subukang muli",
   "timeout": "Nag-timeout ang conversion ng Office. Subukang muli.",
   "title": "Larawan",
   "tooLarge": "Lumampas sa limitasyon sa laki ng preview ang Office file o ang na-convert na PDF. Bawasan ang laki ng file o isaayos ang configuration ng preview.",
   "unavailable": "Hindi available ang mga preview ng Office. Paganahin ang serbisyo ng preview ng dokumento sa computer na nagpapatakbo ng DeepSeek Harness.",
-  "unsupported": "Kailangan ang buong nilalaman ng file para sa preview ng larawan.",
   "viewMissingFonts": "Nawawalang mga font: {count}. I-click upang tingnan."
 }

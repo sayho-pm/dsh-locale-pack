@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "La connessione di Terminal è terminata. Riconnettiti per continuare.",
   "badge.agent": "Agente",
+  "badge.agentHint": "Aperto dall'agente. Digitare qui prende il controllo; l'agente potrà poi leggerlo solo.",
   "badge.readOnlyHint": "I comandi vengono eseguiti nella sandbox in sola lettura dell'agente, inclusi i comandi che digitate qui.",
   "badge.sandbox": "Sandbox",
   "badge.workspaceWriteHint": "I comandi vengono eseguiti nella sandbox dello spazio di lavoro dell'agente, inclusi i comandi che digitate qui.",

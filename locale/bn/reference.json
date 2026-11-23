@@ -5,6 +5,8 @@
   "fileOpen.failed": "“{path}” ফাইলটি খোলা যায়নি। আবার চেষ্টা করুন অথবা এই বার্তাটি বন্ধ করুন।",
   "fileOpen.retry": "আবার চেষ্টা করুন",
   "fileOpen.title": "ফাইলটি খোলা যায়নি",
+  "menu.addToChat": "চ্যাটে যোগ করুন",
+  "menu.addToChatFailed": "ফাইলটি যোগ করা যায়নি। চ্যাটে ফিরে গিয়ে আবার চেষ্টা করুন।",
   "section.files": "ফাইল ও ফোল্ডার",
   "section.sessions": "সেশন",
   "section.subagents": "সাবএজেন্ট",

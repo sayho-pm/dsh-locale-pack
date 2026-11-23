@@ -1,0 +1,9 @@
+{
+  "panel.name": "Sessiepaneel",
+  "project.actions": "Acties voor werkmap",
+  "project.label": "Werkmap",
+  "section.environment": "Omgeving",
+  "toggle.hide": "Verberg sessiepaneel",
+  "toggle.show": "Toon sessiepaneel",
+  "toggle.unavailable": "Ga naar het Chattervenster om het sessiepaneel weer te tonen"
+}

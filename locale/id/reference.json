@@ -5,6 +5,8 @@
   "fileOpen.failed": "Tidak dapat membuka \"{path}\". Cobalah lagi atau tutup pesan ini.",
   "fileOpen.retry": "Coba lagi",
   "fileOpen.title": "Tidak dapat membuka file",
+  "menu.addToChat": "Tambahkan ke chat",
+  "menu.addToChatFailed": "Tidak bisa menambahkan file. Kembali ke chat dan coba lagi.",
   "section.files": "Berkas & folder",
   "section.sessions": "Sesi",
   "section.subagents": "Subagen",

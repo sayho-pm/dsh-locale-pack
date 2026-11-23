@@ -20,11 +20,5 @@
   "section.commands": "کمانڈز",
   "status.applying": "لاگو کیا جا رہا ہے…",
   "status.empty": "کوئی اختیارات نہیں",
-  "status.loading": "اختیارات لوڈ ہو رہے ہیں…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "اختیارات لوڈ ہو رہے ہیں…"
 }

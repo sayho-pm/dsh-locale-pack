@@ -1,11 +1,8 @@
 {
   "code.copied": "Copiado",
   "code.copy": "Copiar",
-  "failed": "Não foi possível exibir esta imagem.",
   "footnotes": "Notas de rodapé",
-  "loading": "Processando o documento...",
-  "preview": "Prévia da imagem: {name}",
-  "title": "Imagem",
-  "unsupported": "A prévia da imagem requer o conteúdo completo do arquivo.",
+  "summary.expired": "Esta visualização não está mais disponível. O conteúdo de uma janela anterior não é mantido após a recarregamento.",
+  "summary.title": "Resumo do contexto",
   "viewer.label": "Markdown"
 }

@@ -1,0 +1,7 @@
+{
+  "action.cancel": "रद्द करें",
+  "activation.later": "बाद में",
+  "close": "बंद करें",
+  "failure.details": "निदान: {details}",
+  "notice.action-failed": "यह कार्य पूरा नहीं हुआ। पुनः प्रयास करें।"
+}

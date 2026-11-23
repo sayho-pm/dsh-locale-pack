@@ -14,9 +14,6 @@
   "fontSize.code.description": "يُستخدم للكتل البرمجية والكود المدمج ونتائج الأدوات",
   "fontSize.code.increase": "زيادة حجم خط الكود",
   "fontSize.code.title": "حجم خط الكود",
-  "fontSize.decrease": "تقليل حجم الخط",
-  "fontSize.description": "يؤثر على محتوى المحادثة فقط",
-  "fontSize.increase": "زيادة حجم الخط",
   "fontSize.more": "مزيد من إعدادات الخط",
   "fontSize.terminal.decrease": "تقليل حجم خط الطرفية",
   "fontSize.terminal.description": "يُستخدم لطرفية الشريط الجانبي",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "يؤثر فقط على محتوى المحادثة",
   "fontSize.text.increase": "زيادة حجم الخط",
   "fontSize.text.title": "حجم الخط",
-  "fontSize.title": "حجم الخط",
   "fontSize.unit": "px"
 }

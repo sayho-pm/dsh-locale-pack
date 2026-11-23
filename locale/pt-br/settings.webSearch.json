@@ -1,8 +1,5 @@
 {
-  "apiKey": "Chave de API",
-  "apiKeyHint": "Armazenada fora do arquivo de configurações. Deixe em branco para manter a chave atual.",
   "apiKeySet": "Uma chave está configurada.",
-  "apiKeyUnset": "Nenhuma chave está configurada; somente conversas que usam um modelo DeepSeek Account podem pesquisar, pelo endpoint padrão.",
   "apiKeyUnsetApi": "Nenhuma chave foi configurada.",
   "baseUrl": "URL de base",
   "baseUrlHint": "Inclua o prefixo da API. Deixe em branco para usar o endereço oficial. O provedor adiciona {path}.",
@@ -30,7 +27,7 @@
   "providerAuto": "Automático",
   "providerDeepSeek": "DeepSeek Search API",
   "providerDeepSeekFetch": "DeepSeek Fetch API",
-  "providerLegacy": "DeepSeek (legado)",
+  "providerLegacy": "Busca do lado do servidor DeepSeek",
   "providerLocal": "Fetch direto",
   "providerMissing": "{id} (não carregado)",
   "providersFailed": "Não foi possível carregar a lista de provedores, portanto este menu pode estar incompleto.",
@@ -40,13 +37,10 @@
   "save": "Salvar",
   "saveFailed": "A implantação não aceitou esses valores; eles foram mantidos para você corrigir.",
   "saving": "Salvando…",
-  "searchApiBaseUrl": "URL base da API de Busca e Obtenção de Dados",
-  "searchApiBaseUrlHint": "Inclua o prefixo da API, como https://api.deepseek.com/v1/tools. O provedor adiciona /search ou /fetch no final. Deixe em branco para restaurar o valor padrão.",
+  "searchAutoHint": "Segue o modelo da conversa: os modelos DeepSeek utilizam a busca do lado do servidor DeepSeek que não tem cobrança por busca; outros modelos usam a API de busca DeepSeek.",
   "searchGuide": "Guia de busca e obtenção de dados",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Provedor de busca na web",
   "title": "Busca na web e WebFetch",
-  "unavailable": "Este plug-in não está carregado, portanto não pode ser configurado no momento.",
-  "useSearchApi": "Usar a nova API de Busca na Web",
-  "useSearchApiHint": "Desligado por padrão: a busca é feita por meio da API DeepSeek Messages. Para conhecer os recursos e preços da nova API de Busca na Web, acesse o "
+  "unavailable": "Este plug-in não está carregado, portanto não pode ser configurado no momento."
 }

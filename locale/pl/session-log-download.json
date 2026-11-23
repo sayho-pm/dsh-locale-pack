@@ -7,7 +7,6 @@
   "dialog.session": "Sesja: {sessionId}",
   "dialog.successDescription": "Przeglądarka pobiera plik ZIP sesji.",
   "dialog.successTitle": "Rozpoczęto pobieranie sesji",
-  "header.more": "Więcej akcji",
   "menu.copyMarkdown": "Skopiuj sesję jako Markdown",
   "menu.download": "Pobierz dziennik sesji",
   "menu.feedback": "Opinia",

@@ -8,12 +8,10 @@
   "missingFontsCount": "Font: {count}",
   "missingFontsDescription": "Questi font non sono disponibili per questa anteprima. Testo e layout potrebbero differire dal documento originale.",
   "missingFontsTitle": "Font mancanti",
-  "preview": "Anteprima immagine: {name}",
   "retry": "Riprova",
   "timeout": "La conversione Office è scaduta. Riprova.",
   "title": "Immagine",
   "tooLarge": "Il file Office o il PDF convertito supera il limite di dimensione per l'anteprima. Riduci le dimensioni del file o modifica la configurazione dell'anteprima.",
   "unavailable": "Le anteprime Office non sono disponibili. Abilita il servizio di anteprima documenti sul computer che esegue DeepSeek Harness.",
-  "unsupported": "Lanteprima dellimmagine richiede i contenuti completi del file.",
   "viewMissingFonts": "Font mancanti: {count}. Fai clic per visualizzarli."
 }

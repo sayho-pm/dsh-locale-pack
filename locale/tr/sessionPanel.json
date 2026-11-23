@@ -1,0 +1,9 @@
+{
+  "panel.name": "Sesyon paneli",
+  "project.actions": "Çalışma klasörü eylemleri",
+  "project.label": "Çalışma klasörü",
+  "section.environment": "Çevre",
+  "toggle.hide": "Sesyon panelini gizle",
+  "toggle.show": "Sesyon panelini göster",
+  "toggle.unavailable": "Sesyon panelini göstermek için Sohbet görünümüne geç"
+}

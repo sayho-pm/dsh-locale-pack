@@ -1,0 +1,7 @@
+{
+  "action.cancel": "ยกเลิก",
+  "activation.later": "ทำภายหลัง",
+  "close": "ปิด",
+  "failure.details": "การวินิจฉัย: {details}",
+  "notice.action-failed": "การดำเนินการไม่สามารถเสร็จสิ้นได้ กรุณาลองอีกครั้ง"
+}

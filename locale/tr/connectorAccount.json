@@ -1,0 +1,7 @@
+{
+  "action.cancel": "İptal",
+  "activation.later": "Daha sonra",
+  "close": "Kapat",
+  "failure.details": "Teşhis: {details}",
+  "notice.action-failed": "Eylem tamamlanmadı. Tekrar deneyin."
+}

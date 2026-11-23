@@ -20,11 +20,5 @@
   "section.commands": "دستورها",
   "status.applying": "در حال اعمال…",
   "status.empty": "گزینه‌ای وجود ندارد",
-  "status.loading": "در حال بارگذاری گزینه‌ها…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "در حال بارگذاری گزینه‌ها…"
 }

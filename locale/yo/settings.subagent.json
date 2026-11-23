@@ -19,7 +19,7 @@
   "subagentMaxActive": "Ìdènà ìṣíṣe ọ̀pọ̀lọpọ̀ Subagent ní ọ̀kan",
   "subagentMaxDepth": "Ìgègùn ìdàgbàsókè púpọ̀ jù",
   "subagentModelSelectionAllowed": "Àwọn àkọlé tí àwọn agent lè yàn",
-  "subagentModelSelectionChoose": "Nígbà tí a bá ṣe á, àwọn agent lè yàn olùpèsè, àkọlé, àti iṣẹ́ ìrònú fún Subagent kọ̀ọ̀kan láti inú àwọn àkọlé tí a fọwọ́ sí wọn lẹ́yìn nìyí. Ó bá àwọn ìpàdé tuntun ṣoṣo.",
+  "subagentModelSelectionChoose": "Lori awọn ọja ajo le ṣe ibeere lọwọ ọjaṣe ọja ati ọja ọdún fun ọjaṣe ọdún kọkan lati awọn ọjaṣe aje ti o jẹ orisun. Ibadan yoo ṣe agbegbe lọwọ awọn ọdún kọkan.",
   "subagentModelSelectionConflict": "Ètò tí yípádà lọ́síbòmíràn. Kọ àkọsílẹ̀ rẹ̀ sílẹ̀ kí o tún gbìyànjú.",
   "subagentModelSelectionEmpty": "Kò sí olùpèsè mọ́dẹ́lì tó ń ṣàfìhàn mọ́dẹ́lì lọ́wọ́lọ́wọ́.",
   "subagentModelSelectionLoadFailed": "Kò lè gbà àwọn mọ́dẹ́lì.",

@@ -14,9 +14,6 @@
   "fontSize.code.description": "इसका उपयोग कोड ब्लॉक, इनलाइन कोड एवं टूल आउटपुट के लिए किया जाता है",
   "fontSize.code.increase": "कोड फ़ॉन्ट आकार बढ़ाएँ",
   "fontSize.code.title": "कोड फ़ॉन्ट आकार",
-  "fontSize.decrease": "फ़ॉन्ट आकार घटाएं",
-  "fontSize.description": "केवल बातचीत सामग्री को प्रभावित करता है",
-  "fontSize.increase": "फ़ॉन्ट आकार बढ़ाएं",
   "fontSize.more": "अधिक फ़ॉन्ट सेटिंग्स",
   "fontSize.terminal.decrease": "टर्मिनल फ़ॉन्ट आकार घटाएँ",
   "fontSize.terminal.description": "इसका उपयोग साइडबार टर्मिनल के लिए किया जाता है",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "यह केवल बातचीत की सामग्री को ही प्रभावित करता है",
   "fontSize.text.increase": "फ़ॉन्ट आकार बढ़ाएँ",
   "fontSize.text.title": "फ़ॉन्ट आकार",
-  "fontSize.title": "फ़ॉन्ट आकार",
   "fontSize.unit": "px"
 }

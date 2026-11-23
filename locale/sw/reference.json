@@ -5,6 +5,8 @@
   "fileOpen.failed": "Imeshindikana kufungua “{path}”. Jaribu tena au funga ujumbe huu.",
   "fileOpen.retry": "Jaribu tena",
   "fileOpen.title": "Imeshindwa kufungua faili",
+  "menu.addToChat": "Ongeza kwenye chati",
+  "menu.addToChatFailed": "Hakufanyika kuongeza faili. Rudi kwenye chati na jaribu tena.",
   "section.files": "Files na mafolda",
   "section.sessions": "Vikao",
   "section.subagents": "Mawakala saidizi",

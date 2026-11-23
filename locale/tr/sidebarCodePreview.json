@@ -1,9 +1,5 @@
 {
   "copied": "Kopyalandı",
   "copy": "Kopyala",
-  "failed": "Bu görüntü gösterilemedi.",
-  "loading": "Belge işleniyor...",
-  "preview": "Görüntü önizlemesi: {name}",
-  "title": "Görüntü",
-  "unsupported": "Görüntü önizlemesi için dosyanın tam içeriği gerekir."
+  "title": "Görüntü"
 }

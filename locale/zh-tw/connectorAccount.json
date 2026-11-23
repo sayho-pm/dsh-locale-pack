@@ -1,0 +1,7 @@
+{
+  "action.cancel": "取消",
+  "activation.later": "稍後",
+  "close": "關閉",
+  "failure.details": "診斷結果：{details}",
+  "notice.action-failed": "該動作未能完成。請再試一次。"
+}

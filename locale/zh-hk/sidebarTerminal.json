@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "Terminal 連線已結束。重新連線以繼續。",
   "badge.agent": "代理人",
+  "badge.agentHint": "由代理人打開。在此輸入會取代內容；代理人之後只能閱讀它。",
   "badge.readOnlyHint": "指令會在代理人的唯讀沙箱環境中執行，包括您在此處輸入的指令。",
   "badge.sandbox": "沙箱環境",
   "badge.workspaceWriteHint": "指令會在代理人的工作區沙箱環境中執行，包括您在此處輸入的指令。",

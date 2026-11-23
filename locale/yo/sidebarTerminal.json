@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "Ìsopọ̀ Terminal ti kúrò. Tún sopọ̀ láti tẹ̀síwájú.",
   "badge.agent": "Òkùnrin",
+  "badge.agentHint": "O lọ si nípa agé. Àwọn ọrọ tí o ṣe lọ sí yìí yoo jẹ ọdún; agé kò tó yoo le ṣe ọrọ mọ.",
   "badge.readOnlyHint": "Àwọn ọjọ́ ò tún ṣe lọ sí ìlú-ìjọba òkùnrin, bao gồn àwọn ọjọ́ tí ó tún ṣe lọ sí àwọn ìjọba tí ó tún ṣe lọ sí wá.",
   "badge.sandbox": "Ìlú-ìjọba",
   "badge.workspaceWriteHint": "Àwọn ọjọ́ ò tún ṣe lọ sí ìlú-ìjọba ọjọ́-ọjọ́ òkùnrin, bao gồn àwọn ọjọ́ tí ó tún ṣe lọ sí àwọn ìjọba tí ó tún ṣe lọ sí wá.",

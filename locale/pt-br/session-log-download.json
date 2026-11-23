@@ -7,7 +7,6 @@
   "dialog.session": "Session: {sessionId}",
   "dialog.successDescription": "O navegador está baixando o ZIP da sessão.",
   "dialog.successTitle": "Download da sessão iniciado",
-  "header.more": "Mais ações",
   "menu.copyMarkdown": "Copiar sessão como Markdown",
   "menu.download": "Baixar registro da sessão",
   "menu.feedback": "Comentários",

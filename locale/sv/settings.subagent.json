@@ -19,7 +19,7 @@
   "subagentMaxActive": "Gräns för parallella underagenter",
   "subagentMaxDepth": "Maximalt rekursionsdjup",
   "subagentModelSelectionAllowed": "Modeller som agenter kan välja",
-  "subagentModelSelectionChoose": "När alternativet är aktiverat kan agenter välja leverantör, modell och resonemangsinsats för varje underagent från de godkända modellerna nedan. Gäller endast nya sessioner.",
+  "subagentModelSelectionChoose": "När det är aktiverat kan agenter välja en leverantör och en modell samt en beräkningsnivå för varje Subagent bland de auktoriserade modellerna nedan. Förändringar gäller omedelbart i alla sessioner.",
   "subagentModelSelectionConflict": "Inställningarna ändrades någon annanstans. Kasta utkastet och försök igen.",
   "subagentModelSelectionEmpty": "Ingen modellleverantör erbjuder för närvarande någon modell.",
   "subagentModelSelectionLoadFailed": "Modellerna kunde inte laddas.",

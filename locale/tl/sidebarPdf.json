@@ -1,9 +1,8 @@
 {
-  "failed": "Hindi maipapakita ang larawang ito.",
+  "failed": "Hindi maipapakita ang PDF: {message}",
   "loading": "Nire-render ang dokumento...",
   "pageImage": "Pahina {page} ng PDF",
   "password": "Nangangailangan ng password ang PDF na ito; hindi suportado ang mga preview na protektado ng password.",
-  "preview": "Preview ng larawan: {name}",
   "rendering": "Nire-render ang pahina…",
   "retry": "Subukang muli",
   "title": "Larawan",

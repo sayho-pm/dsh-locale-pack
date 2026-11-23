@@ -7,7 +7,6 @@
   "dialog.session": "Session: {sessionId}",
   "dialog.successDescription": "Peramban sedang mengunduh ZIP Sesi.",
   "dialog.successTitle": "Unduhan Sesi dimulai",
-  "header.more": "Tindakan lainnya",
   "menu.copyMarkdown": "Salin Sesi sebagai Markdown",
   "menu.download": "Unduh log sesi",
   "menu.feedback": "Umpan balik",

@@ -2,7 +2,5 @@
   "failed": "Gambar ini tidak dapat ditampilkan.",
   "frame": "Pratinjau dokumen HTML",
   "loading": "Merender dokumen...",
-  "preview": "Pratinjau gambar: {name}",
-  "title": "Gambar",
-  "unsupported": "Pratinjau gambar memerlukan isi file yang lengkap."
+  "title": "Gambar"
 }

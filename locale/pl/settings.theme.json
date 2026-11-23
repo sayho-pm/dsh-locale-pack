@@ -14,9 +14,6 @@
   "fontSize.code.description": "Używany dla bloków kodu, kodu wstawionego i wyników narzędzi",
   "fontSize.code.increase": "Zwiększ rozmiar czcionki w kodzie",
   "fontSize.code.title": "Rozmiar czcionki w kodzie",
-  "fontSize.decrease": "Zmniejsz rozmiar czcionki",
-  "fontSize.description": "Wpływa tylko na treść konwersacji",
-  "fontSize.increase": "Zwiększ rozmiar czcionki",
   "fontSize.more": "Więcej ustawień czcionki",
   "fontSize.terminal.decrease": "Zmniejsz rozmiar czcionki w terminalu",
   "fontSize.terminal.description": "Używany dla terminala w pasku bocznym",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Wpływa tylko na treść rozmowy",
   "fontSize.text.increase": "Zwiększ rozmiar czcionki",
   "fontSize.text.title": "Rozmiar czcionki",
-  "fontSize.title": "Rozmiar czcionki",
   "fontSize.unit": "px"
 }

@@ -8,7 +8,6 @@
   "preview.expired": "Bu geçici plan önizlemesinin süresi doldu. Bekleyen inceleme kartından yeniden açın.",
   "preview.failed": "Plan yüklenemedi",
   "preview.full": "Tam planı görüntüle",
-  "preview.historyUnavailable": "Oturum geçmişi kullanılamıyor",
   "preview.invalidAddress": "Geçersiz plan adresi",
   "preview.loading": "Plan yükleniyor…",
   "preview.notFound": "Bu plan bulunamadı",

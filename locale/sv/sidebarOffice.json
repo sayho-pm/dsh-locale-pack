@@ -8,12 +8,10 @@
   "missingFontsCount": "Teckensnitt: {count}",
   "missingFontsDescription": "Dessa teckensnitt är inte tillgängliga för den här förhandsvisningen. Text och layout kan skilja sig från originaldokumentet.",
   "missingFontsTitle": "Saknade teckensnitt",
-  "preview": "Bildpreview: {name}",
   "retry": "Försök igen",
   "timeout": "Office-konverteringen tog för lång tid. Försök igen.",
   "title": "Bild",
   "tooLarge": "Office-filen eller den konverterade PDF-filen överskrider storleksgränsen för förhandsvisning. Minska filstorleken eller justera förhandsvisningskonfigurationen.",
   "unavailable": "Office-förhandsvisningar är inte tillgängliga. Aktivera dokumentförhandsvisningstjänsten på datorn som kör DeepSeek Harness.",
-  "unsupported": "Bildpreview kräver hela filens innehåll.",
   "viewMissingFonts": "Saknade teckensnitt: {count}. Klicka för att visa."
 }

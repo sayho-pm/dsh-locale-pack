@@ -1,9 +1,8 @@
 {
-  "failed": "Bu görüntü gösterilemiyor.",
+  "failed": "PDF gösterilemiyor: {message}",
   "loading": "Belge oluşturuluyor...",
   "pageImage": "PDF sayfası {page}",
   "password": "Bu PDF bir parola gerektiriyor; parola korumalı önizlemeler desteklenmiyor.",
-  "preview": "Görüntü önizlemesi: {name}",
   "rendering": "Sayfa oluşturuluyor…",
   "retry": "Yeniden dene",
   "title": "Görüntü",

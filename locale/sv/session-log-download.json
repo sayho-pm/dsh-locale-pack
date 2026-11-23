@@ -7,7 +7,6 @@
   "dialog.session": "Session: {sessionId}",
   "dialog.successDescription": "Webbläsaren laddar ner sessionens ZIP-fil.",
   "dialog.successTitle": "Nedladdning av sessionen har startat",
-  "header.more": "Fler åtgärder",
   "menu.copyMarkdown": "Kopiera sessionen som Markdown",
   "menu.download": "Ladda ner sessionslogg",
   "menu.feedback": "Återkoppling",

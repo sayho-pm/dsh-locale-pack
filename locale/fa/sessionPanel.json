@@ -1,0 +1,9 @@
+{
+  "panel.name": "پنل جلسه",
+  "project.actions": "اقدامات پوشه کاری",
+  "project.label": "پوشه کاری",
+  "section.environment": "محیط",
+  "toggle.hide": "پنهان کردن پنل جلسه",
+  "toggle.show": "نمایش پنل جلسه",
+  "toggle.unavailable": "برای نمایش پنل جلسه به نمای چت رفتار کنید"
+}

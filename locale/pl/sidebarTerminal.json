@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "Połączenie z Terminal zostało zakończone. Połącz ponownie, aby kontynuować.",
   "badge.agent": "Agent",
+  "badge.agentHint": "Otwarte przez agenta. Pisanie tutaj przejmuje kontrolę; agent może wtedy je jedynie czytać.",
   "badge.readOnlyHint": "Polecenia są wykonywane w jedynie do odczytu sandboxie agenta włączając polecenia które wpisujesz tutaj.",
   "badge.sandbox": "Sandbox",
   "badge.workspaceWriteHint": "Polecenia są wykonywane w sandboxie przestrzeni roboczej agenta włączając polecenia które wpisujesz tutaj.",

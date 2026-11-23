@@ -1,11 +1,8 @@
 {
   "code.copied": "Copiat",
   "code.copy": "Copiază",
-  "failed": "Nu a fost posibilă afișarea acestei imagini.",
   "footnotes": "Note de subsol",
-  "loading": "Renderizare a documentului...",
-  "preview": "Previsualizare a imaginii: {name}",
-  "title": "Imagine",
-  "unsupported": "Previsualizarea imaginii necesită conținutul complet al fișierului.",
+  "summary.expired": "Această previsualizare nu este mai disponibilă. Conținutul dintr-o fereastră anterioră nu este păstrat după reîncărcare.",
+  "summary.title": "Rezumatul contextului",
   "viewer.label": "Markdown"
 }

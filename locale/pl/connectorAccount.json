@@ -1,0 +1,7 @@
+{
+  "action.cancel": "Anuluj",
+  "activation.later": "Później",
+  "close": "Zamknąć",
+  "failure.details": "Diagnoza: {details}",
+  "notice.action-failed": "Działanie nie zostało zakończone. Spróbuj ponownie."
+}

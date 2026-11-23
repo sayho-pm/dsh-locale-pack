@@ -1,0 +1,9 @@
+{
+  "panel.name": "แผงเซสชัน",
+  "project.actions": "การดำเนินการโฟลเดอร์ทำงาน",
+  "project.label": "โฟลเดอร์ทำงาน",
+  "section.environment": "สภาพแวดล้อม",
+  "toggle.hide": "ซ่อนแผงเซสชัน",
+  "toggle.show": "แสดงแผงเซสชัน",
+  "toggle.unavailable": "สลับไปยังมุมมองแชทเพื่อแสดงแผงเซสชัน"
+}

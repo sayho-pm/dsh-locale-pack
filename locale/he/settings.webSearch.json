@@ -1,8 +1,5 @@
 {
-  "apiKey": "מפתח API",
-  "apiKeyHint": "מאוחסן מחוץ לקובץ ההגדרות. השאר ריק כדי לשמור את המפתח הנוכחי.",
   "apiKeySet": "מפתח מוגדר.",
-  "apiKeyUnset": "לא מוגדר מפתח; רק שיחות המשתמשות במודל של חשבון DeepSeek יכולות לחפש, דרך נקודת הקצה המוגדרת כברירת מחדל.",
   "apiKeyUnsetApi": "לא הוגדר מפתח.",
   "baseUrl": "כתובת URL בסיסית",
   "baseUrlHint": "הוסיפו את הקידומת של ה-API. השאירו ריק כדי להשתמש בכתובת הרשמית. היישום של הספק מוסיף את {path}.",
@@ -30,7 +27,7 @@
   "providerAuto": "אוטומטי",
   "providerDeepSeek": "API של DeepSeek לחיפוש",
   "providerDeepSeekFetch": "API של DeepSeek לאיסוף נתונים",
-  "providerLegacy": "DeepSeek (גרסה ישנה)",
+  "providerLegacy": "חיפוש בצד השרת של DeepSeek",
   "providerLocal": "איסוף נתונים ישיר",
   "providerMissing": "{id} (לא טוען)",
   "providersFailed": "לא ניתן היה לטעון את רשימת הספקים, ולכן התפריט עשוי להיות לא מלא.",
@@ -40,13 +37,10 @@
   "save": "שמור",
   "saveFailed": "הפריסה לא קיבלה את הערכים האלה; הם נשארו כדי שתתקן אותם.",
   "saving": "שומר…",
-  "searchApiBaseUrl": "URL בסיס של API חיפוש / שליפה",
-  "searchApiBaseUrlHint": "הוסיפו את הקידומת של ה-API, למשל https://api.deepseek.com/v1/tools. הספק מוסיף /search או /fetch. השאירו ריק כדי לחזור להגדרה הבסיסית.",
+  "searchAutoHint": "עוקב אחר המודל של השיחה: מודלי DeepSeek משתמשים בחיפוש בצד השרת של DeepSeek שאינו גובה תשלום לכל חיפוש; מודלים אחרים משתמשים ב-DeepSeek Search API.",
   "searchGuide": "מדריך לחיפוש ולאיסוף מידע",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "ספק חיפוש ברשת",
   "title": "חיפוש ברשת וגישה לרשת",
-  "unavailable": "התוסף הזה אינו טעון, ולכן לא ניתן להגדיר אותו כעת.",
-  "useSearchApi": "השתמשו ב-API החדש לחיפוש ברשת",
-  "useSearchApiHint": "כבוי כברירת מחדל: החיפוש פועל דרך DeepSeek Messages. למידע על התכונות והתמחור של Web Search API החדש, ראו את "
+  "unavailable": "התוסף הזה אינו טעון, ולכן לא ניתן להגדיר אותו כעת."
 }

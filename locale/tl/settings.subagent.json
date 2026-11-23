@@ -19,7 +19,7 @@
   "subagentMaxActive": "Limitasyon sa parallelism ng Subagent",
   "subagentMaxDepth": "Pinakamataas na lalim ng recursion",
   "subagentModelSelectionAllowed": "Mga modelo na maaaring piliin ng mga agent",
-  "subagentModelSelectionChoose": "Kapag pinagana, maaaring pumili ang mga agent ng provider, modelo, at reasoning effort para sa bawat Subagent mula sa mga awtorisadong modelo sa ibaba. Nalalapat lamang ito sa mga bagong session.",
+  "subagentModelSelectionChoose": "Kapag binuksan, maaaring pumili ang mga agent ng provider, modelo, at antas ng pagsisikap sa pag-iisip para sa bawat Subagent mula sa mga awtorisadong modelo sa ibaba. Ang mga pagbabago ay agad na nalalapat sa bawat sesyon.",
   "subagentModelSelectionConflict": "Nagbago ang mga setting sa ibang lugar. Itapon ang iyong burador at subukang muli.",
   "subagentModelSelectionEmpty": "Walang provider ng modelo na kasalukuyang nag-aalok ng modelo.",
   "subagentModelSelectionLoadFailed": "Hindi ma-load ang mga modelo.",

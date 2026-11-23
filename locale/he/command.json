@@ -20,11 +20,5 @@
   "section.commands": "פקודות",
   "status.applying": "מחיל…",
   "status.empty": "אין אפשרויות",
-  "status.loading": "טוען אפשרויות…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "טוען אפשרויות…"
 }

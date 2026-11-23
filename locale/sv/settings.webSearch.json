@@ -1,8 +1,5 @@
 {
-  "apiKey": "API-nyckel",
-  "apiKeyHint": "Lagras utanför inställningsfilen. Lämna tomt för att behålla den aktuella nyckeln.",
   "apiKeySet": "En nyckel är konfigurerad.",
-  "apiKeyUnset": "Ingen nyckel är konfigurerad; endast konversationer som använder en DeepSeek Account-modell kan söka, via standardslutpunkten.",
   "apiKeyUnsetApi": "Ingen nyckel har konfigurerats.",
   "baseUrl": "Bas-URL",
   "baseUrlHint": "Ange API-prefixet. Lämna tommt för att använda den officiella adressen. Tjänsteleverantören lägger till {path}.",
@@ -30,7 +27,7 @@
   "providerAuto": "Automatiskt",
   "providerDeepSeek": "DeepSeek Search API",
   "providerDeepSeekFetch": "DeepSeek Fetch API",
-  "providerLegacy": "DeepSeek (legacy)",
+  "providerLegacy": "DeepSeek serversida sökning",
   "providerLocal": "Direkt fetch",
   "providerMissing": "{id} (inte laddat)",
   "providersFailed": "Kunde inte ladda listan över leverantörer, därför kan denna meny vara ofullständig.",
@@ -40,13 +37,10 @@
   "save": "Spara",
   "saveFailed": "Distributionen accepterade inte dessa värden; de lämnades kvar så att du kan korrigera dem.",
   "saving": "Sparar…",
-  "searchApiBaseUrl": "Bas-URL för Search / Fetch API:en",
-  "searchApiBaseUrlHint": "Inkludera API-prefixet, till exempel https://api.deepseek.com/v1/tools. Tjänsteleverantören lägger till /search eller /fetch. Lämna tomt för att återställa standardvärdet.",
+  "searchAutoHint": "Följer samtalets modell: DeepSeek-modeller använder DeepSeek serversida sökning som inte har några kostnader per sökning; andra modeller använder DeepSeek Search API.",
   "searchGuide": "Guida för sökning och hämtning",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Webbsökning leverantör",
   "title": "Webbsökning och webbfetch",
-  "unavailable": "Det här insticksprogrammet är inte inläst, så det kan inte konfigureras just nu.",
-  "useSearchApi": "Använd den nya Web Search API:en",
-  "useSearchApiHint": "Av som standard: sökningen körs via DeepSeek Messages. För funktioner och priser för det nya Web Search API, se "
+  "unavailable": "Det här insticksprogrammet är inte inläst, så det kan inte konfigureras just nu."
 }

@@ -1,8 +1,5 @@
 {
-  "apiKey": "Klucz API",
-  "apiKeyHint": "Przechowywany poza plikiem ustawień. Pozostaw puste, aby zachować bieżący klucz.",
   "apiKeySet": "Klucz jest skonfigurowany.",
-  "apiKeyUnset": "Nie skonfigurowano klucza; tylko konwersacje używające modelu DeepSeek Account mogą wyszukiwać, za pośrednictwem domyślnego punktu końcowego.",
   "apiKeyUnsetApi": "Nie skonfigurowano żadnego klucza.",
   "baseUrl": "Bazowy URL",
   "baseUrlHint": "Włącz przedeprzednik API. Pozostaw puste aby użyć oficjalnego adresu. Dostawca dodaje {path}.",
@@ -30,7 +27,7 @@
   "providerAuto": "Automatyczny",
   "providerDeepSeek": "API wyszukiwania DeepSeek",
   "providerDeepSeekFetch": "API pobierania DeepSeek",
-  "providerLegacy": "DeepSeek (stara wersja)",
+  "providerLegacy": "Szukanie po stronie serwera DeepSeek",
   "providerLocal": "Pobieranie bezpośrednie",
   "providerMissing": "{id} (nie załadowano)",
   "providersFailed": "Nie udało się załadować listy dostawców, więc ten menu może być niekompletny.",
@@ -40,13 +37,10 @@
   "save": "Zapisz",
   "saveFailed": "Wdrożenie nie zaakceptowało tych wartości; pozostawiono je do poprawienia.",
   "saving": "Zapisywanie…",
-  "searchApiBaseUrl": "Bazowy URL dla Search / Fetch API",
-  "searchApiBaseUrlHint": "Uwzględnij prefiks API, taki jak https://api.deepseek.com/v1/tools. Dostawca dopisuje /search lub /fetch. Pozostaw puste, aby przywrócić wartość domyślną.",
+  "searchAutoHint": "Zgodnie z modelem rozmowy: modele DeepSeek wykorzystują szukanie po stronie serwera DeepSeek które nie ma opłaty za poszukiwanie; inne modele wykorzystują API DeepSeek Search.",
   "searchGuide": "Przewodnik po wyszukiwaniu i pobieraniu danych",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Dostawca wyszukiwania w sieci",
   "title": "Wyszukiwanie w sieci i pobieranie danych",
-  "unavailable": "Ta wtyczka nie jest załadowana, więc nie można jej teraz skonfigurować.",
-  "useSearchApi": "Użyj nowego API wyszukiwania w sieci",
-  "useSearchApiHint": "Domyślnie wyłączone: wyszukiwanie odbywa się przez DeepSeek Messages. Aby zapoznać się z funkcjami i cenami nowego API wyszukiwania w sieci, zobacz "
+  "unavailable": "Ta wtyczka nie jest załadowana, więc nie można jej teraz skonfigurować."
 }

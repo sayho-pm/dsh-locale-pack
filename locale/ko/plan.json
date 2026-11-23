@@ -8,7 +8,6 @@
   "preview.expired": "이 임시 계획 미리보기가 만료되었습니다. 검토 대기 중인 카드에서 다시 열어 주십시오.",
   "preview.failed": "계획을 불러오지 못했습니다.",
   "preview.full": "전체 계획 보기",
-  "preview.historyUnavailable": "세션 기록을 사용할 수 없습니다.",
   "preview.invalidAddress": "잘못된 계획 주소입니다.",
   "preview.loading": "계획 불러오는 중…",
   "preview.notFound": "이 계획을 찾을 수 없습니다.",

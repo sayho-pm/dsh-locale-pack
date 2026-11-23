@@ -14,9 +14,6 @@
   "fontSize.code.description": "Ginagamit para sa mga code block, inline code, at output ng mga tool",
   "fontSize.code.increase": "Palakihin ang laki ng font para sa code",
   "fontSize.code.title": "Laki ng font para sa code",
-  "fontSize.decrease": "Bawasan ang laki ng font",
-  "fontSize.description": "Nakakaapekto lamang sa nilalaman ng pag-uusap",
-  "fontSize.increase": "Dagdagan ang laki ng font",
   "fontSize.more": "Karagdagang setting para sa font",
   "fontSize.terminal.decrease": "Paliitin ang laki ng font para sa terminal",
   "fontSize.terminal.description": "Ginagamit para sa terminal sa sidebar",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Naaapektuhan lamang nito ang nilalaman ng pag-uusap",
   "fontSize.text.increase": "Palakihin ang laki ng font",
   "fontSize.text.title": "Laki ng font",
-  "fontSize.title": "Laki ng font",
   "fontSize.unit": "px"
 }

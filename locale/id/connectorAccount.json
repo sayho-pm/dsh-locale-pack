@@ -1,0 +1,7 @@
+{
+  "action.cancel": "Batal",
+  "activation.later": "Nanti",
+  "close": "Tutup",
+  "failure.details": "Diagnostik: {details}",
+  "notice.action-failed": "Aksi tersebut tidak selesai. Cobalah lagi."
+}

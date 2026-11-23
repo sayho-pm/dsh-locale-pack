@@ -19,7 +19,7 @@
   "subagentMaxActive": "Alt ajan paralellik sınırı",
   "subagentMaxDepth": "Maksimum özyineleme derinliği",
   "subagentModelSelectionAllowed": "Ajanların seçebileceği modeller",
-  "subagentModelSelectionChoose": "Etkinleştirildiğinde, ajanlar aşağıdaki yetkili modeller arasından her Alt ajan için bir sağlayıcı, model ve muhakeme çabası seçebilir. Yalnızca yeni oturumlar için geçerlidir.",
+  "subagentModelSelectionChoose": "Etkinleştirildiğinde ajanlar aşağıda listelenen onaylanmış modeller arasından her bir Alt Ajan için bir sağlayıcı model ve akıl yürütme çabası seçebilir. Yapılan değişiklikler hemen her oturumda uygulanır.",
   "subagentModelSelectionConflict": "Ayarlar başka bir yerde değiştirildi. Taslağınızı atın ve yeniden deneyin.",
   "subagentModelSelectionEmpty": "Şu anda hiçbir model sağlayıcısı model sunmuyor.",
   "subagentModelSelectionLoadFailed": "Modeller yüklenemedi.",

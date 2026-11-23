@@ -7,7 +7,6 @@
   "dialog.session": "Session: {sessionId}",
   "dialog.successDescription": "เบราว์เซอร์กำลังดาวน์โหลดไฟล์ ZIP ของเซสชัน",
   "dialog.successTitle": "เริ่มดาวน์โหลดเซสชันแล้ว",
-  "header.more": "การดำเนินการเพิ่มเติม",
   "menu.copyMarkdown": "คัดลอกเซสชันเป็นรูปแบบ Markdown",
   "menu.download": "ดาวน์โหลดบันทึกเซสชัน",
   "menu.feedback": "ข้อเสนอแนะ",

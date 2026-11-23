@@ -19,7 +19,7 @@
   "subagentMaxActive": "حد التوازي للوكلاء الفرعيين",
   "subagentMaxDepth": "الحد الأقصى لعمق التكرار",
   "subagentModelSelectionAllowed": "النماذج التي يمكن للوكلاء اختيارها",
-  "subagentModelSelectionChoose": "عند التمكين، يمكن للوكلاء اختيار المزود والنموذج وجهد الاستدلال لكل وكيل فرعي من النماذج المعتمدة أدناه. ينطبق ذلك على الجلسات الجديدة فقط.",
+  "subagentModelSelectionChoose": "عند تفعيلها، يمكن للوكلات اختيار مزود ونموذج ومستوى جهد التفكير لكل وكيل فرعي من بين النماذج المصرح بها أدناه. تُطبق التغييرات فورًا على كل جلسة.",
   "subagentModelSelectionConflict": "تغيّرت الإعدادات في مكان آخر. تجاهل المسودة وحاول مرة أخرى.",
   "subagentModelSelectionEmpty": "لا يعلن أي موفّر للنماذج عن نموذج حاليًا.",
   "subagentModelSelectionLoadFailed": "تعذّر تحميل النماذج.",

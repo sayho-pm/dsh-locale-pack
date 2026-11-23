@@ -20,11 +20,5 @@
   "section.commands": "Polecenia",
   "status.applying": "Stosowanie…",
   "status.empty": "Brak opcji",
-  "status.loading": "Ładowanie opcji…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Ładowanie opcji…"
 }

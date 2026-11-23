@@ -20,11 +20,5 @@
   "section.commands": "Perintah",
   "status.applying": "Menerapkan…",
   "status.empty": "Tidak ada opsi",
-  "status.loading": "Memuat opsi…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Memuat opsi…"
 }

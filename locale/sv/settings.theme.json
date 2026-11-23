@@ -14,9 +14,6 @@
   "fontSize.code.description": "Används för kodblock, inlinekod och verktygsutdata",
   "fontSize.code.increase": "Öka kodteckenstorleken",
   "fontSize.code.title": "Kodteckenstorlek",
-  "fontSize.decrease": "Minska teckenstorleken",
-  "fontSize.description": "Påverkar endast konversationens innehåll",
-  "fontSize.increase": "Öka teckenstorleken",
   "fontSize.more": "Mer teckeninställningar",
   "fontSize.terminal.decrease": "Minska terminalteckenstorleken",
   "fontSize.terminal.description": "Används för terminalen i sidofältet",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Påverkar endast konversationens innehåll",
   "fontSize.text.increase": "Öka teckenstorleken",
   "fontSize.text.title": "Teckenstorlek",
-  "fontSize.title": "Teckenstorlek",
   "fontSize.unit": "px"
 }

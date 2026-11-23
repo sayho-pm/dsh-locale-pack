@@ -1,0 +1,7 @@
+{
+  "action.cancel": "لغو کردن",
+  "activation.later": "بعداً",
+  "close": "بستن",
+  "failure.details": "تشخیص: {details}",
+  "notice.action-failed": "این عملیات به پایان نرسید. لطفاً دوباره امتحان کنید."
+}

@@ -1,9 +1,8 @@
 {
-  "failed": "Esta imagem não pôde ser exibida.",
+  "failed": "Não é possível exibir o PDF: {message}",
   "loading": "Renderizando documento...",
   "pageImage": "Página PDF {page}",
   "password": "Este PDF requer uma senha; visualizações protegidas por senha não são suportadas.",
-  "preview": "Prévia da imagem: {name}",
   "rendering": "Renderizando página…",
   "retry": "Tentar novamente",
   "title": "Imagem",

@@ -1,8 +1,5 @@
 {
-  "apiKey": "API anahtarı",
-  "apiKeyHint": "Ayarlar dosyasının dışında saklanır. Mevcut anahtarı korumak için boş bırakın.",
   "apiKeySet": "Bir anahtar yapılandırıldı.",
-  "apiKeyUnset": "Hiçbir anahtar yapılandırılmadı; varsayılan uç nokta üzerinden yalnızca DeepSeek Hesabı modeli kullanan sohbetler arama yapabilir.",
   "apiKeyUnsetApi": "Hiçbir anahtar yapılandırılmamıştır.",
   "baseUrl": "Temel URL",
   "baseUrlHint": "API öneki ekleyin. Resmi adresi kullanmak için boş bırakın. Sağlayıcı {path} ekler.",
@@ -30,7 +27,7 @@
   "providerAuto": "Otomatik",
   "providerDeepSeek": "DeepSeek Arama API'si",
   "providerDeepSeekFetch": "DeepSeek WebFetch API'si",
-  "providerLegacy": "DeepSeek (eski sürüm)",
+  "providerLegacy": "DeepSeek sunucu tarafı arama",
   "providerLocal": "Doğrudan WebFetch",
   "providerMissing": "{id} (yüklü değil)",
   "providersFailed": "Sağlayıcı listesi yüklenemedi, bu yüzden bu menü eksik olabilir.",
@@ -40,13 +37,10 @@
   "save": "Kaydet",
   "saveFailed": "Dağıtım bu değerleri kabul etmedi; düzeltmeniz için bırakıldı.",
   "saving": "Kaydediliyor…",
-  "searchApiBaseUrl": "Arama / Alım API temel URL'si",
-  "searchApiBaseUrlHint": "API ön ekini ekleyin, örneğin https://api.deepseek.com/v1/tools. Sağlayıcı /search veya /fetch ekler. Varsayılanı geri yüklemek için boş bırakın.",
+  "searchAutoHint": "Konuşmanın modeline göre hareket eder: DeepSeek modelleri her arama için ücret almayan DeepSeek sunucu tarafı aramasını kullanır; diğer modeller ise DeepSeek Search API'sini kullanır.",
   "searchGuide": "Arama ve Alım kılavuzu",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Web arama sağlayıcısı",
   "title": "Web araması ve WebFetch",
-  "unavailable": "Bu eklenti yüklenmedi, bu nedenle şu anda yapılandırılamaz.",
-  "useSearchApi": "Yeni Web Search API'sini kullan",
-  "useSearchApiHint": "Varsayılan olarak kapalı: arama DeepSeek Messages üzerinden çalışır. Yeni Web Search API özellikleri ve fiyatlandırması için şuna bakın: "
+  "unavailable": "Bu eklenti yüklenmedi, bu nedenle şu anda yapılandırılamaz."
 }

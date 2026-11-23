@@ -1,11 +1,8 @@
 {
   "code.copied": "Skopiowano",
   "code.copy": "Kopiuj",
-  "failed": "Nie udało się wyświetlić tego obrazu.",
   "footnotes": "Przypisy",
-  "loading": "Przetwarzanie dokumentu...",
-  "preview": "Przegląd obrazu: {name}",
-  "title": "Obraz",
-  "unsupported": "Przegląd obrazu wymaga całej zawartości pliku.",
+  "summary.expired": "Ta wersja wstępna jest już niedostępna. Treść z poprzedniego okna nie jest przechowywana po ponownym załadowaniu.",
+  "summary.title": "Podsumowanie kontekstu",
   "viewer.label": "Markdown"
 }

@@ -14,9 +14,6 @@
   "fontSize.code.description": "ใช้สำหรับบล็อกโค้ด โค้ดแบบอินไลน์ และผลลัพธ์จากเครื่องมือ",
   "fontSize.code.increase": "เพิ่มขนาดตัวอักษรสำหรับโค้ด",
   "fontSize.code.title": "ขนาดตัวอักษรสำหรับโค้ด",
-  "fontSize.decrease": "ลดขนาดตัวอักษร",
-  "fontSize.description": "มีผลเฉพาะเนื้อหาการสนทนาเท่านั้น",
-  "fontSize.increase": "เพิ่มขนาดตัวอักษร",
   "fontSize.more": "การตั้งค่าแบบอักษรเพิ่มเติม",
   "fontSize.terminal.decrease": "ลดขนาดตัวอักษรสำหรับเทอร์มินัล",
   "fontSize.terminal.description": "ใช้สำหรับเทอร์มินัลในแถบด้านข้าง",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "มีผลเฉพาะกับเนื้อหาการสนทนาเท่านั้น",
   "fontSize.text.increase": "เพิ่มขนาดตัวอักษร",
   "fontSize.text.title": "ขนาดตัวอักษร",
-  "fontSize.title": "ขนาดตัวอักษร",
   "fontSize.unit": "px"
 }

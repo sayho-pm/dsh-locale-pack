@@ -8,7 +8,6 @@
   "preview.expired": "Den här tillfälliga förhandsvisningen av planen har gått ut. Öppna den igen från kortet för väntande granskning.",
   "preview.failed": "Kunde inte läsa in planen",
   "preview.full": "Visa hela planen",
-  "preview.historyUnavailable": "Sessionshistoriken är inte tillgänglig",
   "preview.invalidAddress": "Ogiltig planadress",
   "preview.loading": "Laddar planen…",
   "preview.notFound": "Den här planen hittades inte",

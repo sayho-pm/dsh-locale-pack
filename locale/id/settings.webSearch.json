@@ -1,8 +1,5 @@
 {
-  "apiKey": "Kunci API",
-  "apiKeyHint": "Disimpan di luar file pengaturan. Biarkan kosong untuk mempertahankan kunci saat ini.",
   "apiKeySet": "Kunci sudah dikonfigurasi.",
-  "apiKeyUnset": "Tidak ada kunci yang dikonfigurasi; hanya percakapan yang menggunakan model DeepSeek Account yang dapat mencari, melalui endpoint bawaan.",
   "apiKeyUnsetApi": "Tidak ada kunci yang dikonfigurasikan.",
   "baseUrl": "Alamat URL dasar",
   "baseUrlHint": "Sertakan awalan API. Biarkan kosong untuk menggunakan alamat resmi. Aplikasi penyedia akan menambahkan {path} di akhirnya.",
@@ -30,7 +27,7 @@
   "providerAuto": "Otomatis",
   "providerDeepSeek": "DeepSeek Search API",
   "providerDeepSeekFetch": "DeepSeek Fetch API",
-  "providerLegacy": "DeepSeek (versi lama)",
+  "providerLegacy": "Pencarian di sisi server DeepSeek",
   "providerLocal": "WebFetch langsung",
   "providerMissing": "{id} (tidak terload)",
   "providersFailed": "Daftar penyedia tidak dapat diunduh, sehingga menu ini mungkin tidak lengkap.",
@@ -40,13 +37,10 @@
   "save": "Simpan",
   "saveFailed": "Penerapan tidak menerima nilai ini; nilai tersebut dibiarkan untuk Anda perbaiki.",
   "saving": "Menyimpan…",
-  "searchApiBaseUrl": "URL dasar API Search / Fetch",
-  "searchApiBaseUrlHint": "Sertakan awalan API seperti https://api.deepseek.com/v1/tools. Aplikasi penyedia akan menambahkan /search atau /fetch di akhirnya. Biarkan kosong untuk mengembalikan nilai default.",
+  "searchAutoHint": "Mengikuti model percakapan: model DeepSeek menggunakan pencarian di sisi server DeepSeek yang tidak membebankan biaya per pencarian; model lain menggunakan DeepSeek Search API.",
   "searchGuide": "Panduan Pencarian & Pengambilan data",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Penyedia pencarian web",
   "title": "Pencarian web dan WebFetch",
-  "unavailable": "Plugin ini tidak dimuat, sehingga tidak dapat dikonfigurasi saat ini.",
-  "useSearchApi": "Gunakan API Pencarian Web yang baru",
-  "useSearchApiHint": "Disonaktifkan secara default: pencarian dilakukan melalui DeepSeek Messages. Untuk melihat fitur dan harga API Pencarian Web yang baru, lihat "
+  "unavailable": "Plugin ini tidak dimuat, sehingga tidak dapat dikonfigurasi saat ini."
 }

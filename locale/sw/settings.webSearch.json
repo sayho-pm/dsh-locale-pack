@@ -1,8 +1,5 @@
 {
-  "apiKey": "Ufunguo wa API",
-  "apiKeyHint": "Imehifadhiwa nje ya faili la mipangilio. Acha tupu ili kubaki na ufunguo uliopo.",
   "apiKeySet": "Ufunguo umesanidiwa.",
-  "apiKeyUnset": "Hakuna ufunguo uliosanidiwa; mazungumzo yanayotumia kielelezo cha akaunti ya DeepSeek pekee ndiyo yanaweza kutafuta, kupitia kituo cha mwisho chaguo-msingi.",
   "apiKeyUnsetApi": "Hakuna kiungo kilichowekwa.",
   "baseUrl": "URL ya msingi",
   "baseUrlHint": "Ongeza awali ya API. Acha tupu ili kutumia anwani rasmi. Programu ya mtoa inaongeza {path}.",
@@ -30,7 +27,7 @@
   "providerAuto": "Kwa utaratibu",
   "providerDeepSeek": "API ya utafutaji ya DeepSeek",
   "providerDeepSeekFetch": "API ya kuchukua data ya DeepSeek",
-  "providerLegacy": "DeepSeek (za zamani)",
+  "providerLegacy": "Uchunguzi wa upande wa serweri wa DeepSeek",
   "providerLocal": "Kuchukua data moja kwa moja",
   "providerMissing": "{id} (haijachukuliwa)",
   "providersFailed": "Hakujaweza kuchukua orodha ya mtoaji, kwa hiyo menu hii inaweza kuwa si kamili.",
@@ -40,13 +37,10 @@
   "save": "Hifadhi",
   "saveFailed": "Upelekaji haukukubali thamani hizi; zimeachwa ili uzirekebishe.",
   "saving": "Inahifadhi…",
-  "searchApiBaseUrl": "URL ya msingi ya API ya Utafutaji / Uletaji",
-  "searchApiBaseUrlHint": "Jumuisha kiambishi cha API, kama https://api.deepseek.com/v1/tools. Mtoa huduma huongeza /search au /fetch. Acha wazi ili kurudisha chaguo msingi.",
+  "searchAutoHint": "Inafuata mfumo wa mazungumzo: Vimodeli vya DeepSeek vinatumia uchunguzi wa upande wa serweri wa DeepSeek, ambao haina malipo kwa kila uchunguzi; vimodeli vingine vinatumia API ya Uchunguzi wa DeepSeek.",
   "searchGuide": "Mwongozo wa Utafutaji na Uletaji",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Mtoaji wa utafutaji wa mtandao",
   "title": "Utafutaji wa mtandao na kuchukua data",
-  "unavailable": "Kijalizi hiki hakijapakiwa, kwa hivyo hakiwezi kusanidiwa kwa sasa.",
-  "useSearchApi": "Tumia API jipya ya Utafutaji wa Mtandao",
-  "useSearchApiHint": "Imezimwa kwa chaguo msingi: utafutaji hupitia DeepSeek Messages. Kwa vipengele na bei za API mpya ya Utafutaji wa Wavuti, tazama "
+  "unavailable": "Kijalizi hiki hakijapakiwa, kwa hivyo hakiwezi kusanidiwa kwa sasa."
 }

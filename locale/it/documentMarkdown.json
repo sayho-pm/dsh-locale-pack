@@ -1,11 +1,8 @@
 {
   "code.copied": "Copiato",
   "code.copy": "Copia",
-  "failed": "Non è stato possibile visualizzare questa immagine.",
   "footnotes": "Note a piè di pagina",
-  "loading": "Sto elaborando il documento...",
-  "preview": "Anteprima immagine: {name}",
-  "title": "Immagine",
-  "unsupported": "L'anteprima dell'immagine richiede i contenuti completi del file.",
+  "summary.expired": "Questa anteprima non è più disponibile. Il contenuto di una finestra precedente non viene conservato dopo il ricaricamento.",
+  "summary.title": "Riepilogo del contesto",
   "viewer.label": "Markdown"
 }

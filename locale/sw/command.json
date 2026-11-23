@@ -20,11 +20,5 @@
   "section.commands": "Maagizo",
   "status.applying": "Inatekelezwa…",
   "status.empty": "Hakuna chaguo",
-  "status.loading": "Inapakia chaguo…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Inapakia chaguo…"
 }

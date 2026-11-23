@@ -5,6 +5,8 @@
   "fileOpen.failed": "Não foi possível abrir “{path}”. Tente novamente ou feche esta mensagem.",
   "fileOpen.retry": "Tentar novamente",
   "fileOpen.title": "Não foi possível abrir o arquivo",
+  "menu.addToChat": "Adicionar ao chat",
+  "menu.addToChatFailed": "Não foi possível adicionar o arquivo. Retorne ao chat e tente novamente.",
   "section.files": "Arquivos e pastas",
   "section.sessions": "Sessões",
   "section.subagents": "Subagentes",

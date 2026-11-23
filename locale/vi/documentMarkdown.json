@@ -1,11 +1,8 @@
 {
   "code.copied": "Đã sao chép",
   "code.copy": "Sao chép",
-  "failed": "Không thể hiển thị hình ảnh này.",
   "footnotes": "Chú thích",
-  "loading": "Đang xử lý tài liệu...",
-  "preview": "Xem trước hình ảnh: {name}",
-  "title": "Hình ảnh",
-  "unsupported": "Xem trước hình ảnh đòi hỏi toàn bộ nội dung tệp.",
+  "summary.expired": "Mẫu xem trước này không còn khả dụng nữa. Nội dung từ cửa sổ trước đó sẽ không được lưu sau khi tải lại.",
+  "summary.title": "Tóm tắt ngữ cảnh",
   "viewer.label": "Markdown"
 }

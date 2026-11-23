@@ -19,7 +19,7 @@
   "subagentMaxActive": "מגבלת מקביליות של סוכני משנה",
   "subagentMaxDepth": "עומק רקורסיה מרבי",
   "subagentModelSelectionAllowed": "מודלים שסוכנים רשאים לבחור",
-  "subagentModelSelectionChoose": "כאשר מופעל, סוכנים יכולים לבחור ספק, מודל ומאמץ חשיבה עבור כל סוכן משנה מתוך המודלים המורשים להלן. חל רק על הפעלות חדשות.",
+  "subagentModelSelectionChoose": "כאשר הוא מפועיל, הסוכנים יכולים לבחור ספק, מודל ורמת מאמץ של חשיבה עבור כל סובסוכן מבין המודלים המאושרים שלהלן. השינויים ייושמו מיד בכל מסעדה.",
   "subagentModelSelectionConflict": "ההגדרות שונו במקום אחר. בטל את הטיוטה ונסה שוב.",
   "subagentModelSelectionEmpty": "אף ספק מודלים לא מציע כרגע מודל.",
   "subagentModelSelectionLoadFailed": "לא ניתן היה לטעון את המודלים.",

@@ -1,9 +1,5 @@
 {
   "copied": "Kopierat",
   "copy": "Kopiera",
-  "failed": "Denna bild kunde inte visas.",
-  "loading": "Man renderar dokumentet...",
-  "preview": "Förhandsvisning av bild: {name}",
-  "title": "Bild",
-  "unsupported": "Förhandsvisning av bild kräver hela filinnehållet."
+  "title": "Bild"
 }

@@ -20,11 +20,5 @@
   "section.commands": "الأوامر",
   "status.applying": "جارٍ التطبيق…",
   "status.empty": "لا توجد خيارات",
-  "status.loading": "جارٍ تحميل الخيارات…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "جارٍ تحميل الخيارات…"
 }

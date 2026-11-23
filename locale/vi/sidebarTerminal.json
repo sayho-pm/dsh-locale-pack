@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "Kết nối Terminal đã kết thúc. Kết nối lại để tiếp tục.",
   "badge.agent": "Agent",
+  "badge.agentHint": "Được mở bởi trợ lý. Việc gõ ở đây sẽ chiếm ưu tiên; trợ lý sau đó chỉ có thể đọc nó thôi.",
   "badge.readOnlyHint": "Các lệnh được thực thi trong môi trường thử nghiệm chỉ đọc của Agent bao gồm cả các lệnh mà bạn gõ ở đây.",
   "badge.sandbox": "Môi trường thử nghiệm",
   "badge.workspaceWriteHint": "Các lệnh được thực thi trong môi trường thử nghiệm công việc của Agent bao gồm cả các lệnh mà bạn gõ ở đây.",

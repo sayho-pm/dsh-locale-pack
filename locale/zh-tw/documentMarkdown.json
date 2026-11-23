@@ -1,11 +1,8 @@
 {
   "code.copied": "已複製",
   "code.copy": "複製",
-  "failed": "無法顯示此圖片。",
   "footnotes": "註腳",
-  "loading": "正在處理文件中...",
-  "preview": "圖片預覽：{name}",
-  "title": "圖片",
-  "unsupported": "圖片預覽需要完整的檔案內容。",
+  "summary.expired": "此預覽內容已無法再取得。重新載入後不會保留先前視窗的內容。",
+  "summary.title": "上下文摘要",
   "viewer.label": "Markdown"
 }

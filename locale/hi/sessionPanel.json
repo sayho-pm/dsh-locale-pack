@@ -1,0 +1,9 @@
+{
+  "panel.name": "सत्र पैनल",
+  "project.actions": "कार्य फोल्डर संबंधी क्रियाएँ",
+  "project.label": "कार्य फोल्डर",
+  "section.environment": "पर्यावरण",
+  "toggle.hide": "सत्र पैनल छिपाएँ",
+  "toggle.show": "सत्र पैनल दिखाएँ",
+  "toggle.unavailable": "सत्र पैनल दिखाने हेतु चैट व्यू में स्विच करें"
+}

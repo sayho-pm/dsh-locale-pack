@@ -19,7 +19,7 @@
   "subagentMaxActive": "Limita paralelismului pentru subagenți",
   "subagentMaxDepth": "Adâncimea maximă a recursiei",
   "subagentModelSelectionAllowed": "Modele pe care le pot alege agenții",
-  "subagentModelSelectionChoose": "Când este activată, agenții pot alege un furnizor, un model și un efort de raționament pentru fiecare subagent dintre modelele autorizate de mai jos. Se aplică numai sesiunilor noi.",
+  "subagentModelSelectionChoose": "Când este activat, agenții pot alege un furnizor, un model și un nivel de efort de raționament pentru fiecare Subagent din printre modelele autorizate de mai jos. Modificările se aplică imediat în fiecare sesiune.",
   "subagentModelSelectionConflict": "Setările au fost modificate în altă parte. Renunțați la ciornă și încercați din nou.",
   "subagentModelSelectionEmpty": "Niciun furnizor de modele nu oferă momentan un model.",
   "subagentModelSelectionLoadFailed": "Modelele nu au putut fi încărcate.",

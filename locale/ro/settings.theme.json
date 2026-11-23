@@ -14,9 +14,6 @@
   "fontSize.code.description": "Folosită pentru blocuri de cod, cod inline și rezultatele uneltilor",
   "fontSize.code.increase": "Mări mărimea fontului pentru cod",
   "fontSize.code.title": "Mărimea fontului pentru cod",
-  "fontSize.decrease": "Micșorează dimensiunea fontului",
-  "fontSize.description": "Afectează doar conținutul conversației",
-  "fontSize.increase": "Mărește dimensiunea fontului",
   "fontSize.more": "Mai multe setări de font",
   "fontSize.terminal.decrease": "Diminuie mărimea fontului pentru terminal",
   "fontSize.terminal.description": "Folosită pentru terminalul din bara laterală",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Afectează doar conținutul conversației",
   "fontSize.text.increase": "Mărește dimensiunea fontului",
   "fontSize.text.title": "Mărimea fontului",
-  "fontSize.title": "Dimensiune font",
   "fontSize.unit": "px"
 }

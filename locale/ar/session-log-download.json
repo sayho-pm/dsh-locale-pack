@@ -7,7 +7,6 @@
   "dialog.session": "الجلسة: {sessionId}",
   "dialog.successDescription": "المتصفح يقوم بتنزيل ملف ZIP الخاص بالجلسة.",
   "dialog.successTitle": "بدأ تنزيل الجلسة",
-  "header.more": "المزيد من الإجراءات",
   "menu.copyMarkdown": "نسخ الجلسة كملف Markdown",
   "menu.download": "تنزيل سجل الجلسة",
   "menu.feedback": "الملاحظات",

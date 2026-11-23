@@ -2,7 +2,5 @@
   "failed": "Nie udało się wyświetlić tego obrazu.",
   "frame": "Podgląd dokumentu HTML",
   "loading": "Renderowanie dokumentu...",
-  "preview": "Przegląd obrazu: {name}",
-  "title": "Obraz",
-  "unsupported": "Przegląd obrazu wymaga całej zawartości pliku."
+  "title": "Obraz"
 }

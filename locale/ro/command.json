@@ -20,11 +20,5 @@
   "section.commands": "Comenzi",
   "status.applying": "Se aplică…",
   "status.empty": "Nicio opțiune",
-  "status.loading": "Se încarcă opțiunile…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Se încarcă opțiunile…"
 }

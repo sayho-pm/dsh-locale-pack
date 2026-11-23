@@ -7,7 +7,6 @@
   "dialog.session": "會話：{sessionId}",
   "dialog.successDescription": "瀏覽器正在下載工作階段壓縮檔。",
   "dialog.successTitle": "已開始下載工作階段",
-  "header.more": "更多操作",
   "menu.copyMarkdown": "將會話複製為 Markdown 格式",
   "menu.download": "下載工作階段紀錄",
   "menu.feedback": "意見反映",

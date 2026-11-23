@@ -8,12 +8,10 @@
   "missingFontsCount": "Font: {count}",
   "missingFontsDescription": "Font ini tidak tersedia untuk pratinjau ini. Teks dan tata letak mungkin berbeda dari dokumen asli.",
   "missingFontsTitle": "Font yang hilang",
-  "preview": "Pratinjau gambar: {name}",
   "retry": "Coba lagi",
   "timeout": "Konversi Office kehabisan waktu. Coba lagi.",
   "title": "Gambar",
   "tooLarge": "File Office atau PDF yang dikonversi melebihi batas ukuran pratinjau. Kurangi ukuran file atau sesuaikan konfigurasi pratinjau.",
   "unavailable": "Pratinjau Office tidak tersedia. Aktifkan layanan pratinjau dokumen di komputer yang menjalankan DeepSeek Harness.",
-  "unsupported": "Pratinjau gambar memerlukan isi file yang lengkap.",
   "viewMissingFonts": "Font yang hilang: {count}. Klik untuk melihat."
 }

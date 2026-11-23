@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "De Terminal-verbinding is beëindigd. Maak opnieuw verbinding om door te gaan.",
   "badge.agent": "Agent",
+  "badge.agentHint": "Geopend door de agent. Als je hier typt neemt dat de controle over; de agent kan het daarna alleen nog lezen.",
   "badge.readOnlyHint": "Commando's worden uitgevoerd in de alleen-lezen sandbox van de agent inclusief de commando's die u hier invoert.",
   "badge.sandbox": "Sandbox",
   "badge.workspaceWriteHint": "Commando's worden uitgevoerd in de sandbox van het werkgebied van de agent inclusief de commando's die u hier invoert.",

@@ -7,7 +7,6 @@
   "dialog.session": "Session: {sessionId}",
   "dialog.successDescription": "De browser downloadt de sessie-ZIP.",
   "dialog.successTitle": "Sessiedownload gestart",
-  "header.more": "Meer acties",
   "menu.copyMarkdown": "Sessie kopiëren als Markdown",
   "menu.download": "Sessielogboek downloaden",
   "menu.feedback": "Feedback",

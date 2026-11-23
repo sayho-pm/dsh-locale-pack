@@ -1,0 +1,9 @@
+{
+  "panel.name": "Sessionpanel",
+  "project.actions": "Aktioner för arbetsmappen",
+  "project.label": "Arbetsmapp",
+  "section.environment": "Miljö",
+  "toggle.hide": "Döl sessionpanelen",
+  "toggle.show": "Visa sessionpanelen",
+  "toggle.unavailable": "Gå till chattvyn för att visa sessionpanelen"
+}

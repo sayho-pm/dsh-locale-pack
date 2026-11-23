@@ -20,11 +20,5 @@
   "section.commands": "Comandi",
   "status.applying": "Applicazione in corso…",
   "status.empty": "Nessuna opzione",
-  "status.loading": "Caricamento delle opzioni…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Caricamento delle opzioni…"
 }

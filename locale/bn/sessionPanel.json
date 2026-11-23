@@ -1,0 +1,9 @@
+{
+  "panel.name": "সেশন প্যানেল",
+  "project.actions": "কাজের ফোল্ডারের কার্যকলাপ",
+  "project.label": "কাজের ফোল্ডার",
+  "section.environment": "পরিবেশ",
+  "toggle.hide": "সেশন প্যানেল লুকান",
+  "toggle.show": "সেশন প্যানেল দেখান",
+  "toggle.unavailable": "সেশন প্যানেল দেখান যাতে চ্যাট ভিউতে যান"
+}

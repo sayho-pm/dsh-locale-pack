@@ -1,8 +1,5 @@
 {
-  "apiKey": "Cheie API",
-  "apiKeyHint": "Stocată în afara fișierului de setări. Lăsați necompletat pentru a păstra cheia actuală.",
   "apiKeySet": "O cheie este configurată.",
-  "apiKeyUnset": "Nicio cheie nu este configurată; doar conversațiile care utilizează un model cu cont DeepSeek pot căuta, prin punctul final implicit.",
   "apiKeyUnsetApi": "Nu a fost configurată nicio cheie.",
   "baseUrl": "URL de bază",
   "baseUrlHint": "Include prefixul API. Lăsați gol pentru a folosi adresa oficială. Aplicația furnizorului adaugă {path}.",
@@ -30,7 +27,7 @@
   "providerAuto": "Automat",
   "providerDeepSeek": "DeepSeek Search API",
   "providerDeepSeekFetch": "DeepSeek Fetch API",
-  "providerLegacy": "DeepSeek (legacy)",
+  "providerLegacy": "Căutare pe partea serverului DeepSeek",
   "providerLocal": "WebFetch direct",
   "providerMissing": "{id} (nu a fost încărcat)",
   "providersFailed": "Nu a fost posibilă încărcarea listei de furnizori, așadar acest meniu poate fi incomplet.",
@@ -40,13 +37,10 @@
   "save": "Salvați",
   "saveFailed": "Implementarea nu a acceptat aceste valori; acestea au fost lăsate pentru a le corecta.",
   "saving": "Se salvează…",
-  "searchApiBaseUrl": "URL de bază a API de căutare/preluare",
-  "searchApiBaseUrlHint": "Includeți prefixul API, cum ar fi https://api.deepseek.com/v1/tools. Aplicația furnizorului adaugă /search sau /fetch. Lăsați gol pentru a reveni la valoarea implicită.",
+  "searchAutoHint": "Se urmează modelul conversației: modelele DeepSeek folosesc căutarea pe partea serverului DeepSeek care nu are taxă pentru fiecare căutare; alte modele folosesc API-ul DeepSeek Search.",
   "searchGuide": "Ghid pentru căutare și preluare",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Furnizor de căutare web",
   "title": "Căutare web și WebFetch",
-  "unavailable": "Acest plugin nu este încărcat, deci nu poate fi configurat momentan.",
-  "useSearchApi": "Utilizați noua API de căutare pe Web",
-  "useSearchApiHint": "Dezactivat în mod implicit: căutarea rulează prin DeepSeek Messages. Pentru funcționalitățile și prețurile noului Web Search API, consultați "
+  "unavailable": "Acest plugin nu este încărcat, deci nu poate fi configurat momentan."
 }

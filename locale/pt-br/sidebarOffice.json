@@ -8,12 +8,10 @@
   "missingFontsCount": "Fontes: {count}",
   "missingFontsDescription": "Estas fontes estão indisponíveis para esta visualização. O texto e o layout podem diferir do documento original.",
   "missingFontsTitle": "Fontes ausentes",
-  "preview": "Prévia da imagem: {name}",
   "retry": "Tentar novamente",
   "timeout": "A conversão do Office expirou. Tente novamente.",
   "title": "Imagem",
   "tooLarge": "O arquivo do Office ou o PDF convertido excede o limite de tamanho da visualização. Reduza o tamanho do arquivo ou ajuste a configuração de visualização.",
   "unavailable": "As visualizações do Office estão indisponíveis. Ative o serviço de visualização de documentos no computador que executa o DeepSeek Harness.",
-  "unsupported": "A prévia da imagem requer o conteúdo completo do arquivo.",
   "viewMissingFonts": "Fontes ausentes: {count}. Clique para ver."
 }

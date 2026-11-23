@@ -20,11 +20,5 @@
   "section.commands": "Àwọ́n Àṣẹ",
   "status.applying": "Ìmúṣiṣẹ́…",
   "status.empty": "Kò sí àwọ́n àṣàyán",
-  "status.loading": "Ìkójọpọ̀ àwọ́n àṣàyán…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Ìkójọpọ̀ àwọ́n àṣàyán…"
 }

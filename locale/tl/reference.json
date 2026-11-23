@@ -5,6 +5,8 @@
   "fileOpen.failed": "Hindi mabuksan ang “{path}”. Subukan muli o isara ang mensaheng ito.",
   "fileOpen.retry": "Subukan muli",
   "fileOpen.title": "Hindi mabuksan ang file",
+  "menu.addToChat": "Idagdag sa chat",
+  "menu.addToChatFailed": "Hindi mailagay ang file. Bumalik sa chat at subukan muli.",
   "section.files": "Mga file at folder",
   "section.sessions": "Mga sesyon",
   "section.subagents": "Mga subagent",

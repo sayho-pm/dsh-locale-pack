@@ -14,9 +14,6 @@
   "fontSize.code.description": "Hutumika kwa vitalu vya msimbo, msimbo wa ndani ya mstari, na matokeo ya zana",
   "fontSize.code.increase": "Ongeza ukubwa wa herufi ya kodi",
   "fontSize.code.title": "Ukubwa wa herufi ya kodi",
-  "fontSize.decrease": "Punguza ukubwa wa maandishi",
-  "fontSize.description": "Huathiri tu yaliyomo ya mazungumzo",
-  "fontSize.increase": "Ongeza ukubwa wa maandishi",
   "fontSize.more": "Mipangilio zaidi ya herufi",
   "fontSize.terminal.decrease": "Punguza ukubwa wa herufi ya terminali",
   "fontSize.terminal.description": "Hutumiwa kwa terminali ya sehemu ya upande",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Huathiri tu maudhui ya mazungumzo",
   "fontSize.text.increase": "Ongeza ukubwa wa herufi",
   "fontSize.text.title": "Ukubwa wa herufi",
-  "fontSize.title": "Ukubwa wa maandishi",
   "fontSize.unit": "px"
 }

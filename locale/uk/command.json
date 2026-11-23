@@ -20,11 +20,5 @@
   "section.commands": "Команди",
   "status.applying": "Застосування…",
   "status.empty": "Немає параметрів",
-  "status.loading": "Завантаження параметрів…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Завантаження параметрів…"
 }

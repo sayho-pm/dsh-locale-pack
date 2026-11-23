@@ -14,9 +14,6 @@
   "fontSize.code.description": "משמש לבלוקי קוד, קוד בתוך טקסט ותוצאות של כלים",
   "fontSize.code.increase": "הגדל את גודל הפונט של הקוד",
   "fontSize.code.title": "גודל הפונט של הקוד",
-  "fontSize.decrease": "הקטן את גודל הגופן",
-  "fontSize.description": "משפיע רק על תוכן השיחה",
-  "fontSize.increase": "הגדל את גודל הגופן",
   "fontSize.more": "עוד הגדרות פונט",
   "fontSize.terminal.decrease": "הקטן את גודל הפונט של הטרמינל",
   "fontSize.terminal.description": "משמש לטרמינל בצד הצדדי",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "משפיע רק על תוכן השיחה",
   "fontSize.text.increase": "הגדל את גודל הפונט",
   "fontSize.text.title": "גודל הפונט",
-  "fontSize.title": "גודל גופן",
   "fontSize.unit": "px"
 }

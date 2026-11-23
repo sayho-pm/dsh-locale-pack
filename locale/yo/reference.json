@@ -5,6 +5,8 @@
   "fileOpen.failed": "Kò lè ṣí “{path}”. Tún gbìyànjú tàbí tì ìránṣẹ́ yìí.",
   "fileOpen.retry": "Tún gbìyànjú",
   "fileOpen.title": "Kò lè ṣí fáìlì",
+  "menu.addToChat": "Ajọ ọdún ní ibeere",
+  "menu.addToChatFailed": "Kò sí i ṣe ajọ ọdún. Tún kọ ọdún ní ibeere ati ṣe àwọn ọdún tó wá.",
   "section.files": "Files àti fóldà",
   "section.sessions": "Àwọn ìpàdé",
   "section.subagents": "Àwọn òṣìṣẹ́ ìrànlọ́wọ́",

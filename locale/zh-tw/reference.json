@@ -5,6 +5,8 @@
   "fileOpen.failed": "無法開啟「{path}」。請再試一次或關閉此訊息。",
   "fileOpen.retry": "重新嘗試",
   "fileOpen.title": "無法開啟檔案",
+  "menu.addToChat": "加入聊天",
+  "menu.addToChatFailed": "無法加入檔案。請返回聊天頁面再試一次。",
   "section.files": "檔案與資料夾",
   "section.sessions": "工作階段",
   "section.subagents": "子代理",

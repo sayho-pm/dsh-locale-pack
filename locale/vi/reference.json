@@ -5,6 +5,8 @@
   "fileOpen.failed": "Không thể mở “{path}”. Hãy thử lại hoặc đóng thông báo này.",
   "fileOpen.retry": "Thử lại",
   "fileOpen.title": "Không thể mở tập tin",
+  "menu.addToChat": "Thêm vào chat",
+  "menu.addToChatFailed": "Không thể thêm tập tin. Hãy quay lại chat và thử lại.",
   "section.files": "Tệp & thư mục",
   "section.sessions": "Phiên",
   "section.subagents": "Tác tử phụ",

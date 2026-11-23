@@ -1,9 +1,5 @@
 {
   "copied": "Copiado",
   "copy": "Copiar",
-  "failed": "Não foi possível exibir esta imagem.",
-  "loading": "Processando o documento...",
-  "preview": "Prévia da imagem: {name}",
-  "title": "Imagem",
-  "unsupported": "A prévia da imagem requer o conteúdo completo do arquivo."
+  "title": "Imagem"
 }

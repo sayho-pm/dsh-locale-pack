@@ -1,0 +1,7 @@
+{
+  "action.cancel": "Hủy",
+  "activation.later": "Sau",
+  "close": "Đóng",
+  "failure.details": "Chẩn đoán: {details}",
+  "notice.action-failed": "Hoạt động không hoàn tất. Hãy thử lại."
+}

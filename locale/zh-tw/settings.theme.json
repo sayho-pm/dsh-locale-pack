@@ -14,9 +14,6 @@
   "fontSize.code.description": "用於程式碼區塊、內聯程式碼以及工具輸出",
   "fontSize.code.increase": "增大程式碼字體大小",
   "fontSize.code.title": "程式碼字體大小",
-  "fontSize.decrease": "減少字體大小",
-  "fontSize.description": "僅影響對話內容",
-  "fontSize.increase": "增加字體大小",
   "fontSize.more": "更多字體設定",
   "fontSize.terminal.decrease": "減小終端機字體大小",
   "fontSize.terminal.description": "用於側邊欄的終端機",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "僅影響對話內容",
   "fontSize.text.increase": "增大字體大小",
   "fontSize.text.title": "字體大小",
-  "fontSize.title": "字體大小",
   "fontSize.unit": "px"
 }

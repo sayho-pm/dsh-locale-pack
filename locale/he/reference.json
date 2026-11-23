@@ -5,6 +5,8 @@
   "fileOpen.failed": "לא ניתן היה לפתוח את “{path}”. נסו שוב או סגרו את ההודעה הזו.",
   "fileOpen.retry": "נסו שוב",
   "fileOpen.title": "לא ניתן היה לפתוח את הקובץ",
+  "menu.addToChat": "הוסף לשיחה",
+  "menu.addToChatFailed": "לא ניתן הוסיף את הקובץ. חזור לשיחה ונסה שוב.",
   "section.files": "קבצים ותיקיות",
   "section.sessions": "הפעלות",
   "section.subagents": "סוכני משנה",

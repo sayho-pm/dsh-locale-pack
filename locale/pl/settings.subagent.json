@@ -19,7 +19,7 @@
   "subagentMaxActive": "Limit równoległości podagentów",
   "subagentMaxDepth": "Maksymalna głębokość rekurencji",
   "subagentModelSelectionAllowed": "Modele, które mogą wybierać agenci",
-  "subagentModelSelectionChoose": "Po włączeniu agenci mogą wybierać dostawcę, model i nakład rozumowania dla każdego podagenta spośród autoryzowanych modeli poniżej. Dotyczy tylko nowych sesji.",
+  "subagentModelSelectionChoose": "Gdy jest włączone, agenci mogą wybrać dostawcę, model oraz stopień wysiłku analitycznego dla każdego Subagenta spośród poniższych autoryzowanych modeli. Zmiany mają natychmiastowe zastosowanie we wszystkich sesjach.",
   "subagentModelSelectionConflict": "Ustawienia zostały zmienione w innym miejscu. Odrzuć wersję roboczą i spróbuj ponownie.",
   "subagentModelSelectionEmpty": "Aktualnie żaden dostawca modeli nie oferuje modelu.",
   "subagentModelSelectionLoadFailed": "Nie udało się załadować modeli.",

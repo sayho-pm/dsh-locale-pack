@@ -1,0 +1,9 @@
+{
+  "panel.name": "Panel sesji",
+  "project.actions": "Działania katalogu roboczego",
+  "project.label": "Katalog roboczy",
+  "section.environment": "Środowisko",
+  "toggle.hide": "Ukryj panel sesji",
+  "toggle.show": "Pokaż panel sesji",
+  "toggle.unavailable": "Przejdź do widoku czatu aby pokazać panel sesji"
+}

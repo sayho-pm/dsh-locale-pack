@@ -7,7 +7,6 @@
   "dialog.session": "جلسه: {sessionId}",
   "dialog.successDescription": "مرورگر در حال دانلود فایل ZIP نشست است.",
   "dialog.successTitle": "دانلود نشست آغاز شد",
-  "header.more": "اقدامات بیشتر",
   "menu.copyMarkdown": "جلسه را به صورت Markdown کپی کنید",
   "menu.download": "دانلود گزارش نشست",
   "menu.feedback": "بازخورد",

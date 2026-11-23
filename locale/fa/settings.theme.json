@@ -14,9 +14,6 @@
   "fontSize.code.description": "برای بلوک‌های کد، کد درون‌خطی و خروجی ابزارها استفاده می‌شود",
   "fontSize.code.increase": "اندازه فونت کد را افزایش دهید",
   "fontSize.code.title": "اندازه فونت کد",
-  "fontSize.decrease": "کاهش اندازه قلم",
-  "fontSize.description": "فقط بر محتوای گفتگو اثر می‌گذارد",
-  "fontSize.increase": "افزایش اندازه قلم",
   "fontSize.more": "تنظیمات بیشتر فونت",
   "fontSize.terminal.decrease": "اندازه فونت ترمینال را کاهش دهید",
   "fontSize.terminal.description": "برای ترمینال سمت چپ صفحه استفاده می‌شود",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "فقط بر محتوای گفتگو تأثیر می‌گذارد",
   "fontSize.text.increase": "افزایش اندازه قلم",
   "fontSize.text.title": "اندازه فونت",
-  "fontSize.title": "اندازه قلم",
   "fontSize.unit": "px"
 }

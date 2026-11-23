@@ -1,8 +1,5 @@
 {
-  "apiKey": "API-sleutel",
-  "apiKeyHint": "Wordt buiten het instellingenbestand opgeslagen. Laat leeg om de huidige sleutel te behouden.",
   "apiKeySet": "Er is een sleutel geconfigureerd.",
-  "apiKeyUnset": "Er is geen sleutel geconfigureerd; alleen gesprekken met een DeepSeek Account-model kunnen zoeken via het standaardeindpunt.",
   "apiKeyUnsetApi": "Er is geen sleutel gedefinieerd.",
   "baseUrl": "Base URL",
   "baseUrlHint": "Voeg het API prefix toe. Laat leeg om het officiële adres te gebruiken. De provider voegt {path} toe.",
@@ -30,7 +27,7 @@
   "providerAuto": "Automatisch",
   "providerDeepSeek": "DeepSeek Search API",
   "providerDeepSeekFetch": "DeepSeek Fetch API",
-  "providerLegacy": "DeepSeek (legacy)",
+  "providerLegacy": "DeepSeek zoekoplossing aan de serverkant",
   "providerLocal": "Directe WebFetch",
   "providerMissing": "{id} (niet geladen)",
   "providersFailed": "De lijst met providers kon niet worden geladen, dus dit menu kan onvolledig zijn.",
@@ -40,13 +37,10 @@
   "save": "Opslaan",
   "saveFailed": "De implementatie heeft deze waarden niet geaccepteerd; ze zijn blijven staan zodat u ze kunt corrigeren.",
   "saving": "Opslaan…",
-  "searchApiBaseUrl": "Base URL van de Search / Fetch API",
-  "searchApiBaseUrlHint": "Voeg het API prefix toe, bijvoorbeeld https://api.deepseek.com/v1/tools. De provider voegt /search of /fetch toe. Laat leeg om de standaardwaarde te behouden.",
+  "searchAutoHint": "Houdt rekening met het model van het gesprek: DeepSeek modellen maken gebruik van DeepSeek zoekoplossing aan de serverkant zonder extra kosten per zoekopdracht; andere modellen maken gebruik van DeepSeek Search API.",
   "searchGuide": "Gids voor zoeken en ophalen",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Provider voor websearch",
   "title": "Websearch en WebFetch",
-  "unavailable": "Deze plug-in is niet geladen, dus deze kan nu niet worden geconfigureerd.",
-  "useSearchApi": "Gebruik de nieuwe Web Search API",
-  "useSearchApiHint": "Standaard uitgeschakeld: zoeken verloopt via DeepSeek Messages. Voor de functies en prijzen van de nieuwe Web Search API, zie de "
+  "unavailable": "Deze plug-in is niet geladen, dus deze kan nu niet worden geconfigureerd."
 }

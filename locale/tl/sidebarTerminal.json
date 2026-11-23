@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "Natapos ang koneksyon ng Terminal. Muling kumonekta upang magpatuloy.",
   "badge.agent": "Ahente",
+  "badge.agentHint": "Binuksan ng ahente. Kapag nagtype ka rito, ito ang kokontrol; maaari na lamang itong basahin ng ahente.",
   "badge.readOnlyHint": "Ang mga utos ay tumatakbo sa read-only sandbox ng ahente, kabilang ang mga utos na iyong isinusulat dito.",
   "badge.sandbox": "Sandbox",
   "badge.workspaceWriteHint": "Ang mga utos ay tumatakbo sa workspace sandbox ng ahente, kabilang ang mga utos na iyong isinusulat dito.",

@@ -1,9 +1,8 @@
 {
-  "failed": "Această imagine nu a putut fi afișată.",
+  "failed": "Nu se poate afișa PDF-ul: {message}",
   "loading": "Se randează documentul...",
   "pageImage": "Pagină PDF {page}",
   "password": "Acest PDF necesită o parolă; previzualizările protejate prin parolă nu sunt acceptate.",
-  "preview": "Prévisualizare a imaginii: {name}",
   "rendering": "Se randează pagina…",
   "retry": "Reîncercare",
   "title": "Imagine",

@@ -8,7 +8,6 @@
   "preview.expired": "انتهت صلاحية هذه المعاينة المؤقتة للخطة. أعد فتحها من بطاقة المراجعة المعلقة.",
   "preview.failed": "تعذّر تحميل الخطة",
   "preview.full": "عرض الخطة الكاملة",
-  "preview.historyUnavailable": "سجل الجلسة غير متوفر",
   "preview.invalidAddress": "عنوان الخطة غير صالح",
   "preview.loading": "جارٍ تحميل الخطة…",
   "preview.notFound": "لم يتم العثور على هذه الخطة",

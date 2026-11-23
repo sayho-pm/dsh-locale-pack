@@ -1,0 +1,7 @@
+{
+  "action.cancel": "Скасувати",
+  "activation.later": "Пізніше",
+  "close": "Закрити",
+  "failure.details": "Діагностика: {details}",
+  "notice.action-failed": "Дія не завершилася. Спробуйте ще раз."
+}

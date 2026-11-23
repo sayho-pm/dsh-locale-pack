@@ -1,11 +1,8 @@
 {
   "code.copied": "Nakopya",
   "code.copy": "Kopyahin",
-  "failed": "Hindi maipakita ang larawang ito.",
   "footnotes": "Mga talababa",
-  "loading": "Ipinoproseso ang dokumento...",
-  "preview": "Preview ng larawan: {name}",
-  "title": "Larawan",
-  "unsupported": "Kailangan ang buong nilalaman ng file para sa preview ng larawan.",
+  "summary.expired": "Hindi na available ang preview na ito. Ang nilalaman mula sa nakaraang bintana ay hindi na nananatili matapos i-reload.",
+  "summary.title": "Buod ng konteksto",
   "viewer.label": "Markdown"
 }

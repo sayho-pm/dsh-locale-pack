@@ -14,9 +14,6 @@
   "fontSize.code.description": "Використовується для блоків коду, вбудованого коду та результатів роботи інструментів",
   "fontSize.code.increase": "Збільшити розмір шрифту коду",
   "fontSize.code.title": "Розмір шрифту коду",
-  "fontSize.decrease": "Зменшити розмір шрифту",
-  "fontSize.description": "Впливає лише на вміст розмови",
-  "fontSize.increase": "Збільшити розмір шрифту",
   "fontSize.more": "Ще налаштувань шрифту",
   "fontSize.terminal.decrease": "Зменшити розмір шрифту терміналу",
   "fontSize.terminal.description": "Використовується для терміналу у бічній панелі",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Впливає лише на контент розмови",
   "fontSize.text.increase": "Збільшити розмір шрифту",
   "fontSize.text.title": "Розмір шрифту",
-  "fontSize.title": "Розмір шрифту",
   "fontSize.unit": "px"
 }

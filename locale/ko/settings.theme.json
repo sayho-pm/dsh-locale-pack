@@ -14,9 +14,6 @@
   "fontSize.code.description": "코드 블록과 인라인 코드 그리고 도구 출력에 사용됩니다",
   "fontSize.code.increase": "코드 글꼴 크기를 키우기",
   "fontSize.code.title": "코드 글꼴 크기",
-  "fontSize.decrease": "글자 크기 줄이기",
-  "fontSize.description": "대화 내용에만 적용됩니다",
-  "fontSize.increase": "글자 크기 키우기",
   "fontSize.more": "더 많은 글꼴 설정",
   "fontSize.terminal.decrease": "터미널 글꼴 크기를 줄이기",
   "fontSize.terminal.description": "사이드바에 있는 터미널에 사용됩니다",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "대화 내용에만 영향을 줍니다",
   "fontSize.text.increase": "글꼴 크기를 키우기",
   "fontSize.text.title": "글꼴 크기",
-  "fontSize.title": "글자 크기",
   "fontSize.unit": "px"
 }

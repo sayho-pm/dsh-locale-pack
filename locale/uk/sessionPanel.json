@@ -1,0 +1,9 @@
+{
+  "panel.name": "Панель сеансу",
+  "project.actions": "Дії з папкою роботи",
+  "project.label": "Папка роботи",
+  "section.environment": "Середовище",
+  "toggle.hide": "Сховати панель сеансу",
+  "toggle.show": "Показати панель сеансу",
+  "toggle.unavailable": "Перейдіть у режим чату щоб показати панель сеансу"
+}

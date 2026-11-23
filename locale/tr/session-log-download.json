@@ -7,7 +7,6 @@
   "dialog.session": "Oturum: {sessionId}",
   "dialog.successDescription": "Tarayıcı, Oturum ZIP dosyasını indiriyor.",
   "dialog.successTitle": "Oturum indirme başladı",
-  "header.more": "Daha fazla işlem",
   "menu.copyMarkdown": "Seansı Markdown olarak kopyala",
   "menu.download": "Oturum günlüğünü indir",
   "menu.feedback": "Geri bildirim",

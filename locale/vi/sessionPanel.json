@@ -1,0 +1,9 @@
+{
+  "panel.name": "Bảng điều khiển phiên làm việc",
+  "project.actions": "Các thao tác đối với thư mục làm việc",
+  "project.label": "Thư mục làm việc",
+  "section.environment": "Môi trường",
+  "toggle.hide": "Ẩn bảng điều khiển phiên làm việc",
+  "toggle.show": "Hiển thị bảng điều khiển phiên làm việc",
+  "toggle.unavailable": "Chuyển sang chế độ Trò chuyện để hiển thị bảng điều khiển phiên làm việc"
+}

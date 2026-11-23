@@ -19,7 +19,7 @@
   "subagentMaxActive": "Giới hạn chạy song song Tác tử phụ",
   "subagentMaxDepth": "Độ sâu đệ quy tối đa",
   "subagentModelSelectionAllowed": "Các mô hình mà tác tử có thể chọn",
-  "subagentModelSelectionChoose": "Khi được bật, các tác tử có thể chọn nhà cung cấp, mô hình và mức nỗ lực suy luận cho từng Tác tử phụ từ các mô hình được phép bên dưới. Chỉ áp dụng cho các phiên mới.",
+  "subagentModelSelectionChoose": "Khi được bật các agent có thể chọn nhà cung cấp mô hình và mức độ nỗ lực suy luận cho từng Subagent từ danh sách mô hình được phép dưới đây. Những thay đổi sẽ được áp dụng ngay lập tức cho mọi phiên làm việc.",
   "subagentModelSelectionConflict": "Cài đặt đã thay đổi ở nơi khác. Hủy bản nháp của bạn và thử lại.",
   "subagentModelSelectionEmpty": "Hiện không có nhà cung cấp mô hình nào cung cấp mô hình.",
   "subagentModelSelectionLoadFailed": "Không thể tải các mô hình.",

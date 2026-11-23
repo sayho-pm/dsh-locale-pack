@@ -1,8 +1,5 @@
 {
-  "apiKey": "API 金鑰",
-  "apiKeyHint": "儲存在設定檔之外。留白以保留目前的金鑰。",
   "apiKeySet": "已設定金鑰。",
-  "apiKeyUnset": "尚未設定金鑰，僅使用深度求索帳號模型的對話可透過預設端點搜尋。",
   "apiKeyUnsetApi": "尚未設定任何金鑰。",
   "baseUrl": "基底 URL",
   "baseUrlHint": "請包含 API 前綴。若留空則會使用官方地址。提供者會在該地址後面加上 {path}。",
@@ -30,7 +27,7 @@
   "providerAuto": "自動模式",
   "providerDeepSeek": "DeepSeek 搜尋 API",
   "providerDeepSeekFetch": "DeepSeek 取資 API",
-  "providerLegacy": "DeepSeek（舊版）",
+  "providerLegacy": "DeepSeek伺服器端搜尋",
   "providerLocal": "直接取資",
   "providerMissing": "{id}（尚未載入）",
   "providersFailed": "無法載入提供者清單，因此此選單可能不完整。",
@@ -40,13 +37,10 @@
   "save": "儲存",
   "saveFailed": "此部署未接受這些值，已保留供您修正。",
   "saving": "儲存中…",
-  "searchApiBaseUrl": "搜尋 / 擷取 API 基礎 URL",
-  "searchApiBaseUrlHint": "請包含API的前綴，例如https://api.deepseek.com/v1/tools。提供服務的應用程式會在後面加上/search或/fetch。若留空則會恢復預設值。",
+  "searchAutoHint": "會依照對話中的模型類型來決定：DeepSeek模型使用DeepSeek伺服器端搜尋，此方式不會產生每次搜尋的額外費用；其他模型則使用DeepSeek Search API。",
   "searchGuide": "搜尋與取回資料的指南",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "網路搜尋提供者",
   "title": "網路搜尋與取資",
-  "unavailable": "此外掛尚未載入，因此目前無法設定。",
-  "useSearchApi": "使用新的網路搜尋API",
-  "useSearchApiHint": "預設為關閉：搜尋會透過DeepSeek Messages來執行。如需了解新網路搜尋API的功能與定價，請參閱"
+  "unavailable": "此外掛尚未載入，因此目前無法設定。"
 }

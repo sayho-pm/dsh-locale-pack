@@ -19,7 +19,7 @@
   "subagentMaxActive": "Parallellimiet voor Subagent",
   "subagentMaxDepth": "Maximale recursiediepte",
   "subagentModelSelectionAllowed": "Modellen die agents mogen kiezen",
-  "subagentModelSelectionChoose": "Wanneer ingeschakeld, kunnen agents een provider, model en redeneerinspanning voor elke Subagent kiezen uit de geautoriseerde modellen hieronder. Geldt alleen voor nieuwe sessies.",
+  "subagentModelSelectionChoose": "Wanneer dit is geactiveerd kunnen agents een provider een model en een inspanningsniveau voor redeneren kiezen voor elke Subagent uit de hieronder opgesomde geautoriseerde modellen. De veranderingen worden onmiddellijk toegepast op elke sessie.",
   "subagentModelSelectionConflict": "Instellingen zijn elders gewijzigd. Verwijder je concept en probeer het opnieuw.",
   "subagentModelSelectionEmpty": "Geen enkele modelprovider biedt momenteel een model aan.",
   "subagentModelSelectionLoadFailed": "Modellen konden niet worden geladen.",

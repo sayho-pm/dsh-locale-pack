@@ -14,9 +14,6 @@
   "fontSize.code.description": "Dùng cho khối mã, mã nội tuyến và đầu ra của công cụ",
   "fontSize.code.increase": "Tăng kích thước phông chữ mã nguồn",
   "fontSize.code.title": "Kích thước phông chữ mã nguồn",
-  "fontSize.decrease": "Giảm cỡ chữ",
-  "fontSize.description": "Chỉ ảnh hưởng đến nội dung cuộc trò chuyện",
-  "fontSize.increase": "Tăng cỡ chữ",
   "fontSize.more": "Thêm cài đặt phông chữ",
   "fontSize.terminal.decrease": "Giảm kích thước phông chữ terminal",
   "fontSize.terminal.description": "Được sử dụng cho terminal ở thanh bên",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Chỉ ảnh hưởng đến nội dung cuộc trò chuyện",
   "fontSize.text.increase": "Tăng kích thước phông chữ",
   "fontSize.text.title": "Kích thước phông chữ",
-  "fontSize.title": "Cỡ chữ",
   "fontSize.unit": "px"
 }

@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "Anslutningen till Terminal avslutades. Återanslut för att fortsätta.",
   "badge.agent": "Agent",
+  "badge.agentHint": "Öppnades av agenten. Att skriva här tar över; agenten kan sedan endast läsa det.",
   "badge.readOnlyHint": "Kommandon körs i agentens endast läsbara sandbox inklusive de kommandon du skriver här.",
   "badge.sandbox": "Sandbox",
   "badge.workspaceWriteHint": "Kommandon körs i agentens arbetsplats sandbox inklusive de kommandon du skriver här.",

@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "Koneksi Terminal berakhir. Sambungkan ulang untuk melanjutkan.",
   "badge.agent": "Agen",
+  "badge.agentHint": "Dibuka oleh agen. Jika mengetik di sini maka kendali akan dialihkan; agen hanya bisa membacanya setelahnya.",
   "badge.readOnlyHint": "Perintah dijalankan di sandbox read-only agen termasuk perintah yang Anda ketik di sini.",
   "badge.sandbox": "Sandbox",
   "badge.workspaceWriteHint": "Perintah dijalankan di sandbox workspace agen termasuk perintah yang Anda ketik di sini.",

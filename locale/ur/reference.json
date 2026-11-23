@@ -5,6 +5,8 @@
   "fileOpen.failed": "“{path}” کو کھولنے میں ناکامی ہوئی۔ دوبارہ کوشش کریں یا یہ پیغام بند کریں۔",
   "fileOpen.retry": "دوبارہ کوشش کریں",
   "fileOpen.title": "فائل کھولی نہیں جا سکی",
+  "menu.addToChat": "چیٹ میں شامل کریں",
+  "menu.addToChatFailed": "فائل شامل نہیں ہو سکی۔ چیٹ پر واپس جا کر دوبارہ کوشش کریں۔",
   "section.files": "فائلیں اور فولڈرز",
   "section.sessions": "سیشنز",
   "section.subagents": "ذیلی ایجنٹس",

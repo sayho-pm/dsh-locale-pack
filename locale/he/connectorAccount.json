@@ -1,0 +1,7 @@
+{
+  "action.cancel": "לבטל",
+  "activation.later": "מאוחר יותר",
+  "close": "לסגור",
+  "failure.details": "אבחון: {details}",
+  "notice.action-failed": "הפעולה לא הסתיימה. נסו שוב."
+}

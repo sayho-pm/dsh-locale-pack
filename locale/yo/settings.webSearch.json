@@ -1,8 +1,5 @@
 {
-  "apiKey": "Kọ́kọ́rọ́ API",
-  "apiKeyHint": "A fi ọ́ sílẹ̀ kúrò fáìlì ìṣètò náà. Fi sísí fún un láti tẹ́síwájú lò kọ́kọ́rọ́ tí ó wà báyìí.",
   "apiKeySet": "A ti ṣètò kọ́kọ́rọ́ kan.",
-  "apiKeyUnset": "Kò sí kọ́kọ́rọ́ tí a ti ṣètò; àwọn ìbánisọ̀rọ̀ tó ń lo àpẹẹrẹ DeepSeek Account nìkan ló lè wákiri, nípasẹ̀ ìbáṣepọ̀ àkọ́kọ́.",
   "apiKeyUnsetApi": "Kò tó yoo ṣe àwọn orílẹ-èdè àwọn.",
   "baseUrl": "URL ìpìlẹ̀",
   "baseUrlHint": "Wà àwọn orílẹ-èdè àwọn API. Maa bá àwọn orílẹ-èdè àwọn orílẹ-èdè àwọn orílẹ-èdè. Àwọn ọ̀sẹ́ àwọn app tó yoo ṣe àwọn {path}.",
@@ -30,7 +27,7 @@
   "providerAuto": "Àwọn orílẹ-èdè àwọn",
   "providerDeepSeek": "DeepSeek Search API",
   "providerDeepSeekFetch": "DeepSeek Fetch API",
-  "providerLegacy": "DeepSeek (àwọn orílẹ-èdè àwọn)",
+  "providerLegacy": "Iṣẹ́ ẹjọ́ òfin DeepSeek nípa ọdún òfin",
   "providerLocal": "Àwọn orílẹ-èdè tó yoo ṣe àwọn orílẹ-èdè lọ sí ọ̀sẹ́",
   "providerMissing": "{id} (kò tó yoo ṣe àwọn orílẹ-èdè)",
   "providersFailed": "Kò tó yoo ṣe àwọn orílẹ-èdè àwọn àwọn ọ̀sẹ́, nítorí àwọn menu kó tó yoo ṣe àwọn orílẹ-èdè.",
@@ -40,13 +37,10 @@
   "save": "Fìpamọ́",
   "saveFailed": "Ìfìsílẹ̀ náà kò gbà àwọn ìníyẹ̀ wọ̀nyí; à fì wọ́n sílẹ̀ fún ọ́ láti ṣé àtúnṣé.",
   "saving": "Ń fi sílẹ̀…",
-  "searchApiBaseUrl": "URL ìpìlẹ̀ API Ìwárí / Ìgbàpadà",
-  "searchApiBaseUrlHint": "Fì ìbẹ̀rẹ̀ API kún, bíí https://api.deepseek.com/v1/tools. Òlùpèsè náà yóò fì /search tàbí /fetch kún. Fì òfò sílẹ̀ láti mú ìbẹ̀rẹ̀ padà.",
+  "searchAutoHint": "Ó ṣe ìlú àti àwọn ọdún òfin àti àwọn ọdún òfin DeepSeek: Àwọn ọdún òfin DeepSeek wà nípa ọdún òfin DeepSeek nípa ọdún òfin, àti kò ni ọdún òfin àti ọdún òfin; àwọn ọdún òfin ìkọ̀wá wà nípa API ọdún òfin DeepSeek.",
   "searchGuide": "Ìtọ́sọ́nà ìwádìí àti fífẹ́",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Àwọn ọ̀sẹ́ tó yoo ṣe àwọn orílẹ-èdè láti àwọn intanẹẹt",
   "title": "Web search àti WebFetch",
-  "unavailable": "A kò tíì kó plọ́gìnì yìí wá, nítorí náà kò lè ṣètò rẹ̀ báyìí.",
-  "useSearchApi": "Lò API Ìwárí Àyélújárá tútún",
-  "useSearchApiHint": "Ní ìbẹ̀rẹ̀, à tì pá á: ìwádìí ń ṣiṣẹ́ nípa DeepSeek Messages. Fún àwọn ẹ̀yà àti ìdíyélé Web Search API tùntùn, wò "
+  "unavailable": "A kò tíì kó plọ́gìnì yìí wá, nítorí náà kò lè ṣètò rẹ̀ báyìí."
 }

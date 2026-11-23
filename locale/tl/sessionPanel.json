@@ -1,0 +1,9 @@
+{
+  "panel.name": "Panel ng sesyon",
+  "project.actions": "Mga aksyon sa folder ng trabaho",
+  "project.label": "Folder ng trabaho",
+  "section.environment": "Entorno",
+  "toggle.hide": "Itago ang panel ng sesyon",
+  "toggle.show": "Ipakita ang panel ng sesyon",
+  "toggle.unavailable": "Lumipat sa view ng Chat upang maipakita ang panel ng sesyon"
+}

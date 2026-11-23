@@ -20,11 +20,5 @@
   "section.commands": "Kommandon",
   "status.applying": "Tillämpar…",
   "status.empty": "Inga alternativ",
-  "status.loading": "Laddar alternativ…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Laddar alternativ…"
 }

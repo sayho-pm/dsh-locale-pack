@@ -1,0 +1,7 @@
+{
+  "action.cancel": "বাতিল করুন",
+  "activation.later": "পরে",
+  "close": "বন্ধ করুন",
+  "failure.details": "ডায়াগনস্টিক: {details}",
+  "notice.action-failed": "এই অ্যাকশনটি সম্পন্ন হয়নি। আবার চেষ্টা করুন।"
+}

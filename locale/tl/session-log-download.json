@@ -7,7 +7,6 @@
   "dialog.session": "Session: {sessionId}",
   "dialog.successDescription": "Dina-download ng browser ang ZIP ng sesyon.",
   "dialog.successTitle": "Nagsimula na ang pag-download ng sesyon",
-  "header.more": "Higit pang mga aksyon",
   "menu.copyMarkdown": "Kopyahin ang Sesyon bilang Markdown",
   "menu.download": "I-download ang log ng sesyon",
   "menu.feedback": "Puna",

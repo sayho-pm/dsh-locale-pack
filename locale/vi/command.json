@@ -20,11 +20,5 @@
   "section.commands": "Lệnh",
   "status.applying": "Đang áp dụng…",
   "status.empty": "Không có tùy chọn",
-  "status.loading": "Đang tải các tùy chọn…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Đang tải các tùy chọn…"
 }

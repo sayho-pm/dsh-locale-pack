@@ -2,7 +2,5 @@
   "failed": "Bu görüntü gösterilemedi.",
   "frame": "HTML belge önizlemesi",
   "loading": "Belge oluşturuluyor...",
-  "preview": "Görüntü önizlemesi: {name}",
-  "title": "Görüntü",
-  "unsupported": "Görüntü önizlemesi için dosyanın tam içeriği gereklidir."
+  "title": "Görüntü"
 }

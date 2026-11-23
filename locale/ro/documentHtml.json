@@ -2,7 +2,5 @@
   "failed": "Această imagine nu a putut fi afișată.",
   "frame": "Previzualizare document HTML",
   "loading": "Se randează documentul...",
-  "preview": "Previsualizare a imaginii: {name}",
-  "title": "Imagine",
-  "unsupported": "Previsualizarea imaginii necesită conținutul complet al fișierului."
+  "title": "Imagine"
 }

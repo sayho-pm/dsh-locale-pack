@@ -19,7 +19,7 @@
   "subagentMaxActive": "Limite di parallelismo dei subagenti",
   "subagentMaxDepth": "Profondità massima di ricorsione",
   "subagentModelSelectionAllowed": "Modelli che gli agenti possono scegliere",
-  "subagentModelSelectionChoose": "Quando è attivata, gli agenti possono scegliere un fornitore, un modello e un livello di ragionamento per ciascun subagente tra i modelli autorizzati di seguito. Si applica solo alle nuove sessioni.",
+  "subagentModelSelectionChoose": "Quando attivato gli agenti possono scegliere un fornitore un modello e uno sforzo di ragionamento per ciascun Subagent tra i modelli autorizzati elencati di seguito. Le modifiche vengono applicate immediatamente in ogni sessione.",
   "subagentModelSelectionConflict": "Impostazioni modificate altrove. Scarta la bozza e riprova.",
   "subagentModelSelectionEmpty": "Nessun provider di modelli offre attualmente un modello.",
   "subagentModelSelectionLoadFailed": "Impossibile caricare i modelli.",

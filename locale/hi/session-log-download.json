@@ -7,7 +7,6 @@
   "dialog.session": "सत्र: {sessionId}",
   "dialog.successDescription": "ब्राउज़र सत्र ZIP डाउनलोड कर रहा है।",
   "dialog.successTitle": "सत्र डाउनलोड शुरू हो गया",
-  "header.more": "अधिक क्रियाएं",
   "menu.copyMarkdown": "सत्र को मार्कडाउन के रूप में कॉपी करें",
   "menu.download": "सत्र लॉग डाउनलोड करें",
   "menu.feedback": "प्रतिक्रिया",

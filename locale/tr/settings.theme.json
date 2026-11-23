@@ -14,9 +14,6 @@
   "fontSize.code.description": "Kod blokları için kullanılır ayrıca satır içi kod ve araç çıktıları için de kullanılır",
   "fontSize.code.increase": "Kod yazı tipi boyutunu artır",
   "fontSize.code.title": "Kod yazı tipi boyutu",
-  "fontSize.decrease": "Yazı boyutunu azalt",
-  "fontSize.description": "Yalnızca konuşma içeriğini etkiler",
-  "fontSize.increase": "Yazı boyutunu artır",
   "fontSize.more": "Daha fazla yazı tipi ayarı",
   "fontSize.terminal.decrease": "Terminal yazı tipi boyutunu azalt",
   "fontSize.terminal.description": "Kenar çubuğundaki terminal için kullanılır",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Yalnızca sohbet içeriğini etkiler",
   "fontSize.text.increase": "Yazı tipi boyutunu artır",
   "fontSize.text.title": "Yazı tipi boyutu",
-  "fontSize.title": "Yazı boyutu",
   "fontSize.unit": "px"
 }

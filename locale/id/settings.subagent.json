@@ -19,7 +19,7 @@
   "subagentMaxActive": "Batas paralelisme Subagen",
   "subagentMaxDepth": "Kedalaman rekursi maksimum",
   "subagentModelSelectionAllowed": "Model yang dapat dipilih agen",
-  "subagentModelSelectionChoose": "Jika diaktifkan, agen dapat memilih penyedia, model, dan upaya penalaran untuk setiap Subagen dari model yang diizinkan di bawah. Berlaku hanya untuk sesi baru.",
+  "subagentModelSelectionChoose": "Ketika diaktifkan agen dapat memilih penyedia model dan tingkat usaha penalaran untuk setiap Subagent dari model model yang telah disetujui di bawah ini. Perubahan akan langsung berlaku untuk setiap sesi.",
   "subagentModelSelectionConflict": "Pengaturan berubah di tempat lain. Buang draf Anda dan coba lagi.",
   "subagentModelSelectionEmpty": "Tidak ada penyedia model yang saat ini menawarkan model.",
   "subagentModelSelectionLoadFailed": "Model tidak dapat dimuat.",

@@ -1,6 +1,7 @@
 {
   "attachmentEnded": "Conexiunea Terminal s-a încheiat. Reconectați-vă pentru a continua.",
   "badge.agent": "Agent",
+  "badge.agentHint": "Deschis de agent. Tipărirea aici preia controlul; agentul poate apoi doar să-l citească.",
   "badge.readOnlyHint": "Comenziile se execută în sandboxul doar pentru citire al agentului, inclusiv comenziile pe care le introduceți aici.",
   "badge.sandbox": "Sandbox",
   "badge.workspaceWriteHint": "Comenziile se execută în sandboxul spațiului de lucru al agentului, inclusiv comenziile pe care le introduceți aici.",

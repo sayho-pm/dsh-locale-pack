@@ -2,7 +2,5 @@
   "failed": "Questa immagine non può essere visualizzata.",
   "frame": "Anteprima del documento HTML",
   "loading": "Visualizzazione del documento...",
-  "preview": "Anteprima immagine: {name}",
-  "title": "Immagine",
-  "unsupported": "Lanteprima dellimmagine richiede i contenuti completi del file."
+  "title": "Immagine"
 }

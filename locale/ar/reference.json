@@ -5,6 +5,8 @@
   "fileOpen.failed": "لم يتسن فتح “{path}”. جرب مرة أخرى أو أغلق هذه الرسالة.",
   "fileOpen.retry": "إعادة المحاولة",
   "fileOpen.title": "لم يتسن فتح الملف",
+  "menu.addToChat": "إضافة إلى الدردشة",
+  "menu.addToChatFailed": "لم يتسن إضافة الملف. عد إلى الدردشة وجرب مرة أخرى.",
   "section.files": "الملفات والمجلدات",
   "section.sessions": "الجلسات",
   "section.subagents": "الوكلاء الفرعيون",

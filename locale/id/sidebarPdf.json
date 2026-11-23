@@ -1,9 +1,8 @@
 {
-  "failed": "Gambar ini tidak dapat ditampilkan.",
+  "failed": "Tidak dapat menampilkan PDF: {message}",
   "loading": "Merender dokumen...",
   "pageImage": "Halaman PDF {page}",
   "password": "PDF ini memerlukan kata sandi; pratinjau yang dilindungi kata sandi tidak didukung.",
-  "preview": "Pratinjau gambar: {name}",
   "rendering": "Merender halaman…",
   "retry": "Coba lagi",
   "title": "Gambar",

@@ -1,8 +1,5 @@
 {
-  "apiKey": "API কী",
-  "apiKeyHint": "সেটিংস ফাইলের বাইরে সংরক্ষিত। বর্তমান কী রাখতে ফাঁকা রাখুন।",
   "apiKeySet": "একটি কী কনফিগার করা আছে।",
-  "apiKeyUnset": "কোনো কী কনফিগার করা নেই; শুধু DeepSeek অ্যাকাউন্ট মডেল ব্যবহার করা কথোপকথন ডিফল্ট এন্ডপয়েন্টের মাধ্যমে অনুসন্ধান করতে পারে।",
   "apiKeyUnsetApi": "কোনো কী কনফিগার করা হয়নি।",
   "baseUrl": "বেস URL",
   "baseUrlHint": "API প্রিফিক্স অন্তর্ভুক্ত করুন। অফিসিয়াল ঠিকানা ব্যবহার করতে খালি রাখুন। প্রদানকারী {path} যোগ করবে।",
@@ -30,7 +27,7 @@
   "providerAuto": "স্বয়ংক্রিয়",
   "providerDeepSeek": "DeepSeek Search API",
   "providerDeepSeekFetch": "DeepSeek Fetch API",
-  "providerLegacy": "DeepSeek (লেগাসি)",
+  "providerLegacy": "DeepSeek সার্ভার-সাইড সার্চ",
   "providerLocal": "সরাসরি ফেচ",
   "providerMissing": "{id} (লোড করা হয়নি)",
   "providersFailed": "প্রদানকারীদের তালিকা লোড করা যায়নি, তাই এই মেনুটি অসম্পূর্ণ থাকতে পারে।",
@@ -40,13 +37,10 @@
   "save": "সংরক্ষণ করুন",
   "saveFailed": "ডিপ্লয়মেন্ট এই মানগুলো গ্রহণ করেনি; আপনার সংশোধনের জন্য সেগুলো রেখে দেওয়া হয়েছে।",
   "saving": "সংরক্ষণ করা হচ্ছে…",
-  "searchApiBaseUrl": "Search / Fetch API-এর বেস URL",
-  "searchApiBaseUrlHint": "API প্রিফিক্সটি অন্তর্ভুক্ত করুন, যেমন https://api.deepseek.com/v1/tools। প্রদানকারী অ্যাপটি /search বা /fetch যোগ করে। ডিফল্ট রাখতে খালি রাখুন।",
+  "searchAutoHint": "কনভারসেশনের মডেল অনুসরণ করা হয়: DeepSeek মডেলগুলো DeepSeek সার্ভার-সাইড সার্চ ব্যবহার করে যার জন্য প্রতি সার্চে কোনো চার্জ নেই; অন্যান্য মডেলগুলো DeepSeek Search API ব্যবহার করে।",
   "searchGuide": "সার্চ ও ফেচ গাইড",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "ওয়েব সার্চ প্রদানকারী",
   "title": "ওয়েব সার্চ এবং ফেচ",
-  "unavailable": "এই প্লাগইন লোড হয়নি, তাই এখন এটি কনফিগার করা যাবে না।",
-  "useSearchApi": "নতুন Web Search API ব্যবহার করুন",
-  "useSearchApiHint": "ডিফল্টভাবে বন্ধ: অনুসন্ধান DeepSeek Messages এর মাধ্যমে চলে। নতুন Web Search API এর বৈশিষ্ট্য এবং মূল্য জানতে দেখুন "
+  "unavailable": "এই প্লাগইন লোড হয়নি, তাই এখন এটি কনফিগার করা যাবে না।"
 }

@@ -1,9 +1,5 @@
 {
   "copied": "Gekopieerd",
   "copy": "Kopiëren",
-  "failed": "Deze afbeelding kan niet worden getoond.",
-  "loading": "Document wordt weergegeven...",
-  "preview": "Voorbeeldafbeelding: {name}",
-  "title": "Afbeelding",
-  "unsupported": "Voorbeeldafbeelding vereist de volledige inhoud van het bestand."
+  "title": "Afbeelding"
 }

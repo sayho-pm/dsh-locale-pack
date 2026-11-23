@@ -1,0 +1,7 @@
+{
+  "action.cancel": "إلغاء",
+  "activation.later": "لاحقًا",
+  "close": "إغلاق",
+  "failure.details": "تشخيص: {details}",
+  "notice.action-failed": "لم تنتهِ العملية. جرب مرة أخرى."
+}

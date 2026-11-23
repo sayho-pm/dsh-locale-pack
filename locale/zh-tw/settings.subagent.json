@@ -19,7 +19,7 @@
   "subagentMaxActive": "子代理並行數量上限",
   "subagentMaxDepth": "最大遞迴深度",
   "subagentModelSelectionAllowed": "代理可選擇的模型",
-  "subagentModelSelectionChoose": "啟用後，代理可從下方已授權的模型中，為每個子代理選擇提供者、模型及推理投入程度。僅適用於新的工作階段。",
+  "subagentModelSelectionChoose": "當此功能開啟時，代理人可從下方列出的授權模型中，為每個子代理人選擇供應商、模型以及推理所需投入的精力。相關變更會立即應用於所有會話中。",
   "subagentModelSelectionConflict": "設定已在其他地方變更。請捨棄草稿後再試一次。",
   "subagentModelSelectionEmpty": "目前沒有模型提供者提供模型。",
   "subagentModelSelectionLoadFailed": "無法載入模型。",

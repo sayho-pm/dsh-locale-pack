@@ -14,9 +14,6 @@
   "fontSize.code.description": "Usado para blocos de código, código embutido e saída de ferramentas",
   "fontSize.code.increase": "Aumentar tamanho da fonte de código",
   "fontSize.code.title": "Tamanho da fonte de código",
-  "fontSize.decrease": "Diminuir tamanho da fonte",
-  "fontSize.description": "Afeta apenas o conteúdo da conversa",
-  "fontSize.increase": "Aumentar tamanho da fonte",
   "fontSize.more": "Mais configurações de fonte",
   "fontSize.terminal.decrease": "Diminuir tamanho da fonte do terminal",
   "fontSize.terminal.description": "Usado para o terminal na barra lateral",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "Afeta apenas o conteúdo da conversa",
   "fontSize.text.increase": "Aumentar tamanho da fonte",
   "fontSize.text.title": "Tamanho da fonte",
-  "fontSize.title": "Tamanho da fonte",
   "fontSize.unit": "px"
 }

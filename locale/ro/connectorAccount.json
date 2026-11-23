@@ -1,0 +1,7 @@
+{
+  "action.cancel": "Anulează",
+  "activation.later": "Mai târziu",
+  "close": "Închide",
+  "failure.details": "Diagnostic: {details}",
+  "notice.action-failed": "Acțiunea nu a fost finalizată. Încercați din nou."
+}

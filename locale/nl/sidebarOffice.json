@@ -8,12 +8,10 @@
   "missingFontsCount": "Lettertypen: {count}",
   "missingFontsDescription": "Deze lettertypen zijn niet beschikbaar voor deze preview. Tekst en opmaak kunnen afwijken van het oorspronkelijke document.",
   "missingFontsTitle": "Ontbrekende lettertypen",
-  "preview": "Voorbeeld van de afbeelding: {name}",
   "retry": "Opnieuw proberen",
   "timeout": "Time-out bij Office-conversie. Probeer het opnieuw.",
   "title": "Afbeelding",
   "tooLarge": "Het Office-bestand of de geconverteerde PDF overschrijdt de groottelimiet voor previews. Verklein het bestand of pas de previewconfiguratie aan.",
   "unavailable": "Office-previews zijn niet beschikbaar. Schakel de documentpreviewservice in op de computer waarop DeepSeek Harness wordt uitgevoerd.",
-  "unsupported": "Voor een voorbeeld van de afbeelding zijn de gehele bestandsinhoud nodig.",
   "viewMissingFonts": "Ontbrekende lettertypen: {count}. Klik om weer te geven."
 }

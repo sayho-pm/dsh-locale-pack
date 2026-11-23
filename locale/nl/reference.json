@@ -5,6 +5,8 @@
   "fileOpen.failed": "Het bestand “{path}” kon niet worden geopend. Probeer het opnieuw of sluit deze melding.",
   "fileOpen.retry": "Opnieuw proberen",
   "fileOpen.title": "Bestand kon niet worden geopend",
+  "menu.addToChat": "Voeg toe aan chat",
+  "menu.addToChatFailed": "Kon bestand niet toevoegen. Ga terug naar de chat en probeer het opnieuw.",
   "section.files": "Bestanden & mappen",
   "section.sessions": "Sessies",
   "section.subagents": "Subagenten",

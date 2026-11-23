@@ -14,9 +14,6 @@
   "fontSize.code.description": "یہ کوڈ بلاکس، ان لائن کوڈ اور ٹول کے آؤٹ پٹ کے لیے استعمال ہوتا ہے",
   "fontSize.code.increase": "کوڈ کے فونٹ کا سائز بڑھائیں",
   "fontSize.code.title": "کوڈ کا فونٹ سائز",
-  "fontSize.decrease": "فونٹ کا سائز کم کریں",
-  "fontSize.description": "صرف گفتگو کے مواد پر اثر ہوتا ہے",
-  "fontSize.increase": "فونٹ کا سائز بڑھائیں",
   "fontSize.more": "مزید فونٹ سیٹنگز",
   "fontSize.terminal.decrease": "ٹرمینل کے فونٹ کا سائز کم کریں",
   "fontSize.terminal.description": "یہ سائڈ بار کے ٹرمینل کے لیے استعمال ہوتا ہے",
@@ -26,6 +23,5 @@
   "fontSize.text.description": "یہ صرف گفتگو کے متن پر اثر انداز ہوتا ہے",
   "fontSize.text.increase": "فونٹ کا سائز بڑھائیں",
   "fontSize.text.title": "فونٹ کا سائز",
-  "fontSize.title": "فونٹ کا سائز",
   "fontSize.unit": "px"
 }

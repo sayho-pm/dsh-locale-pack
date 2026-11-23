@@ -20,11 +20,5 @@
   "section.commands": "Komutlar",
   "status.applying": "Uygulanıyor…",
   "status.empty": "Seçenek yok",
-  "status.loading": "Seçenekler yükleniyor…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Seçenekler yükleniyor…"
 }

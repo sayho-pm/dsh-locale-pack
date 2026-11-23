@@ -1,9 +1,8 @@
 {
-  "failed": "Deze afbeelding kan niet worden weergegeven.",
+  "failed": "Het is niet mogelijk om de PDF weer te geven: {message}",
   "loading": "Document renderen...",
   "pageImage": "PDF-pagina {page}",
   "password": "Deze PDF vereist een wachtwoord; met een wachtwoord beveiligde voorvertoningen worden niet ondersteund.",
-  "preview": "Voorafbeelding van de afbeelding: {name}",
   "rendering": "Pagina renderen…",
   "retry": "Opnieuw proberen",
   "title": "Afbeelding",

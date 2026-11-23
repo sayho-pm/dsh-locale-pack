@@ -5,6 +5,8 @@
   "fileOpen.failed": "“{path}” खोला नहीं जा सका। पुनः प्रयास करें या इस संदेश को बंद करें।",
   "fileOpen.retry": "पुनः प्रयास करें",
   "fileOpen.title": "फ़ाइल खोली नहीं जा सकी",
+  "menu.addToChat": "चैट में जोड़ें",
+  "menu.addToChatFailed": "फ़ाइल जोड़ी नहीं जा सकी। चैट में वापस जाकर पुनः प्रयास करें।",
   "section.files": "फ़ाइलें और फ़ोल्डर",
   "section.sessions": "सत्र",
   "section.subagents": "सबएजेंट",

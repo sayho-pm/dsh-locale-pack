@@ -1,11 +1,8 @@
 {
   "code.copied": "Kopierat",
   "code.copy": "Kopiera",
-  "failed": "Denna bild kunde inte visas.",
   "footnotes": "Fotnoter",
-  "loading": "Man bearbetar dokumentet...",
-  "preview": "Förhandsvisning av bild: {name}",
-  "title": "Bild",
-  "unsupported": "Förhandsvisning av bild kräver hela filinnehållet.",
+  "summary.expired": "Denna förhandsvisning finns inte längre tillgänglig. Innehåll från en tidigare fönster behålls inte efter omladdning.",
+  "summary.title": "Sammanfattning av kontext",
   "viewer.label": "Markdown"
 }

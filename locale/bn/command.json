@@ -20,11 +20,5 @@
   "section.commands": "কমান্ড",
   "status.applying": "প্রয়োগ করা হচ্ছে…",
   "status.empty": "কোনো বিকল্প নেই",
-  "status.loading": "বিকল্প লোড হচ্ছে…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "বিকল্প লোড হচ্ছে…"
 }

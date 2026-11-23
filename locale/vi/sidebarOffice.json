@@ -8,12 +8,10 @@
   "missingFontsCount": "Phông chữ: {count}",
   "missingFontsDescription": "Các phông chữ này không khả dụng cho bản xem trước này. Văn bản và bố cục có thể khác với tài liệu gốc.",
   "missingFontsTitle": "Phông chữ bị thiếu",
-  "preview": "Xem trước hình ảnh: {name}",
   "retry": "Thử lại",
   "timeout": "Quá trình chuyển đổi Office đã hết thời gian chờ. Thử lại.",
   "title": "Hình ảnh",
   "tooLarge": "Tệp Office hoặc PDF đã chuyển đổi vượt quá giới hạn kích thước xem trước. Giảm kích thước tệp hoặc điều chỉnh cấu hình xem trước.",
   "unavailable": "Bản xem trước Office không khả dụng. Bật dịch vụ xem trước tài liệu trên máy tính đang chạy DeepSeek Harness.",
-  "unsupported": "Việc xem trước hình ảnh đòi hỏi toàn bộ nội dung của tệp.",
   "viewMissingFonts": "Thiếu phông chữ: {count}. Nhấp để xem."
 }

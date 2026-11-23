@@ -19,7 +19,7 @@
   "subagentMaxActive": "Kikomo cha uendeshaji sambamba cha mawakala wasaidizi",
   "subagentMaxDepth": "Kina cha juu zaidi cha kujirudia",
   "subagentModelSelectionAllowed": "Modeli ambazo mawakala wanaweza kuchagua",
-  "subagentModelSelectionChoose": "Inapowashwa, mawakala wanaweza kuchagua mtoa huduma, modeli, na bidii ya kuwaza kwa kila wakala msaidizi kutoka kwenye modeli zilizoidhinishwa hapa chini. Inatumika kwa vipindi vipya pekee.",
+  "subagentModelSelectionChoose": "Ukiwa umewekwa, wageni wanaweza kuchagua mtumiaji, mfumo, na juhudi za utafiti kwa kila Subagent kutoka kwa mifumo iliyoruhusiwa chini. Mabadiliko yanatumika mara moja kwa kila sesi.",
   "subagentModelSelectionConflict": "Mipangilio imebadilishwa mahali pengine. Tupa rasimu yako na ujaribu tena.",
   "subagentModelSelectionEmpty": "Hakuna mtoa modeli anayetangaza modeli kwa sasa.",
   "subagentModelSelectionLoadFailed": "Modeli hazikuweza kupakiwa.",

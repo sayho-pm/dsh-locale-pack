@@ -7,7 +7,6 @@
   "dialog.session": "Сесія: {sessionId}",
   "dialog.successDescription": "Браузер завантажує ZIP-архів сеансу.",
   "dialog.successTitle": "Завантаження сеансу розпочато",
-  "header.more": "Більше дій",
   "menu.copyMarkdown": "Копіювати сеанс у форматі Markdown",
   "menu.download": "Завантажити журнал сеансу",
   "menu.feedback": "Зворотний зв'язок",

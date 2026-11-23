@@ -1,8 +1,5 @@
 {
-  "apiKey": "Susi ng API",
-  "apiKeyHint": "Iniimbak sa labas ng file ng setting. Iwanan itong blangko upang panatilihin ang kasalukuyang susi.",
   "apiKeySet": "May nakatakdang susi.",
-  "apiKeyUnset": "Walang nakatakdang susi; mga pag-uusap lang na gumagamit ng modelong DeepSeek Account ang makakapaghanap, sa pamamagitan ng default na endpoint.",
   "apiKeyUnsetApi": "Walang key na na-configure.",
   "baseUrl": "Base URL",
   "baseUrlHint": "Isama ang prefix ng API. Hayaang blangko upang gamitin ang opisyal na adres. Idaragdag ng provider ang {path}.",
@@ -30,7 +27,7 @@
   "providerAuto": "Awtomatiko",
   "providerDeepSeek": "DeepSeek Search API",
   "providerDeepSeekFetch": "DeepSeek Fetch API",
-  "providerLegacy": "DeepSeek (legacy)",
+  "providerLegacy": "Paghahanap sa panig ng server ng DeepSeek",
   "providerLocal": "Direktang fetch",
   "providerMissing": "{id} (hindi na-load)",
   "providersFailed": "Hindi na-load ang listahan ng provider, kaya maaaring hindi kumpleto ang menu na ito.",
@@ -40,13 +37,10 @@
   "save": "I-save",
   "saveFailed": "Hindi tinanggap ng deployment ang mga halagang ito; iniwan ang mga ito para maitama mo.",
   "saving": "Nagse-save…",
-  "searchApiBaseUrl": "Base URL ng Search / Fetch API",
-  "searchApiBaseUrlHint": "Isama ang prefix ng API, tulad ng https://api.deepseek.com/v1/tools. Idinaragdag ng provider ang /search o /fetch. Iwanan itong blangko upang ibalik ang default.",
+  "searchAutoHint": "Sumusunod sa modelo ng pag-uusap: ginagamit ng mga modelo ng DeepSeek ang paghahanap sa panig ng server ng DeepSeek na walang singil bawat paghahanap; ginagamit naman ng ibang mga modelo ang DeepSeek Search API.",
   "searchGuide": "Gabay sa Search & Fetch",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Provider para sa web search",
   "title": "Web search at fetch",
-  "unavailable": "Hindi naka-load ang plugin na ito, kaya hindi ito mai-configure sa ngayon.",
-  "useSearchApi": "Gamitin ang bagong Web Search API",
-  "useSearchApiHint": "Naka-off bilang default: tumatakbo ang paghahanap sa pamamagitan ng DeepSeek Messages. Para sa mga feature at pagpepresyo ng bagong Web Search API, tingnan ang "
+  "unavailable": "Hindi naka-load ang plugin na ito, kaya hindi ito mai-configure sa ngayon."
 }

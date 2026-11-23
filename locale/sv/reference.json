@@ -5,6 +5,8 @@
   "fileOpen.failed": "Kunde inte öppna “{path}”. Försök igen eller stäng det här meddelandet.",
   "fileOpen.retry": "Försök igen",
   "fileOpen.title": "Kunde inte öppna filen",
+  "menu.addToChat": "Lägg till i chatten",
+  "menu.addToChatFailed": "Kunde inte lägga till filen. Gå tillbaka till chatten och försök igen.",
   "section.files": "Filer & mappar",
   "section.sessions": "Sessioner",
   "section.subagents": "Subagenter",

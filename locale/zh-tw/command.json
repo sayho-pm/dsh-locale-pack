@@ -20,11 +20,5 @@
   "section.commands": "指令",
   "status.applying": "正在套用…",
   "status.empty": "沒有選項",
-  "status.loading": "正在載入選項…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "正在載入選項…"
 }

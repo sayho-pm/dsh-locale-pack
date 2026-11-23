@@ -1,8 +1,5 @@
 {
-  "apiKey": "Chiave API",
-  "apiKeyHint": "Archiviata al di fuori del file delle impostazioni. Lascia vuoto per mantenere la chiave attuale.",
   "apiKeySet": "È configurata una chiave.",
-  "apiKeyUnset": "Nessuna chiave configurata; solo le conversazioni che usano un modello DeepSeek Account possono effettuare ricerche tramite l'endpoint predefinito.",
   "apiKeyUnsetApi": "Non è stata configurata alcuna chiave.",
   "baseUrl": "URL di base",
   "baseUrlHint": "Includere il prefisso API. Lasciare vuoto per utilizzare l'indirizzo ufficiale. L'app fornitore aggiunge {path}.",
@@ -30,7 +27,7 @@
   "providerAuto": "Automatico",
   "providerDeepSeek": "API di ricerca DeepSeek",
   "providerDeepSeekFetch": "API di WebFetch DeepSeek",
-  "providerLegacy": "DeepSeek (versione vecchia)",
+  "providerLegacy": "Ricerca sul lato server di DeepSeek",
   "providerLocal": "WebFetch diretto",
   "providerMissing": "{id} (non caricato)",
   "providersFailed": "Non è stato possibile caricare l'elenco dei fornitori, pertanto questo menu potrebbe essere incompleto.",
@@ -40,13 +37,10 @@
   "save": "Salva",
   "saveFailed": "La distribuzione non ha accettato questi valori; sono stati lasciati invariati per consentirti di correggerli.",
   "saving": "Salvataggio in corso…",
-  "searchApiBaseUrl": "URL di base dell API di ricerca e recupero dati",
-  "searchApiBaseUrlHint": "Includere il prefisso dell API, ad esempio https://api.deepseek.com/v1/tools. L applicazione fornitrice aggiunge /search o /fetch. Lasciare vuoto per ripristinare il valore predefinito.",
+  "searchAutoHint": "Segue il modello della conversazione: i modelli DeepSeek utilizzano la ricerca sul lato server di DeepSeek che non prevede costi per ricerca; gli altri modelli utilizzano l API di ricerca DeepSeek.",
   "searchGuide": "Guida alla ricerca e al recupero dati",
   "searchGuideUrl": "https://api-docs.deepseek.com/guides/search",
   "searchSection": "Fornitore di ricerca web",
   "title": "Ricerca web e WebFetch",
-  "unavailable": "Questo plugin non è caricato, quindi non può essere configurato al momento.",
-  "useSearchApi": "Utilizzare la nuova API di ricerca web",
-  "useSearchApiHint": "Disattivato per impostazione predefinita: la ricerca avviene tramite DeepSeek Messages. Per conoscere le funzionalità e i prezzi della nuova API di ricerca web, consultare il "
+  "unavailable": "Questo plugin non è caricato, quindi non può essere configurato al momento."
 }

@@ -20,11 +20,5 @@
   "section.commands": "Opdrachten",
   "status.applying": "Toepassen…",
   "status.empty": "Geen opties",
-  "status.loading": "Opties laden…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "Opties laden…"
 }

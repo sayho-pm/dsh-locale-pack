@@ -2,7 +2,5 @@
   "failed": "Denna bild kunde inte visas.",
   "frame": "Förhandsvisning av HTML-dokument",
   "loading": "Renderar dokument...",
-  "preview": "Bildpreview: {name}",
-  "title": "Bild",
-  "unsupported": "Bildpreview kräver hela filens innehåll."
+  "title": "Bild"
 }

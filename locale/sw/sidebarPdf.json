@@ -1,9 +1,8 @@
 {
-  "failed": "Picha hii haiwezi kuonyeshwa.",
+  "failed": "Hakuna uwezo wa kuonyesha PDF: {message}",
   "loading": "Inachora hati...",
   "pageImage": "Ukurasa {page} wa PDF",
   "password": "PDF hii inahitaji nenosiri; mionekano ya awali yenye nenosiri haitumiki.",
-  "preview": "Miongozo ya picha: {name}",
   "rendering": "Inachora ukurasa...",
   "retry": "Jaribu tena",
   "title": "Picha",

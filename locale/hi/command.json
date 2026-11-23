@@ -20,11 +20,5 @@
   "section.commands": "कमांड",
   "status.applying": "लागू हो रहा है…",
   "status.empty": "कोई विकल्प नहीं",
-  "status.loading": "विकल्प लोड हो रहे हैं…",
-  "token.compact": "compact",
-  "token.export": "export",
-  "token.feedback": "feedback",
-  "token.goal": "goal",
-  "token.permission": "permission",
-  "token.plan": "plan"
+  "status.loading": "विकल्प लोड हो रहे हैं…"
 }
