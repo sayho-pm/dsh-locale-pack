@@ -143,4 +143,4 @@ node tools/build-client.mjs --langs ko,ja   # 한국어와 일본어만
 
 MIT
 
-<!-- pack-facts: version=0.10.0 dsh=0.2.3-alpha.2 languages=23 keys=4,729 entries=108,767 bundle="7.9 MB" -->
+<!-- pack-facts: version=0.10.1 dsh=0.2.3-alpha.2 languages=23 keys=4,729 entries=108,767 bundle="7.9 MB" -->

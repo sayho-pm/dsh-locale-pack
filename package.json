@@ -1,7 +1,7 @@
 {
   "name": "dsh-locale-pack",
   "description": "23 languages",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
