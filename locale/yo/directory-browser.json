@@ -1,15 +1,15 @@
 {
-  "browser.cancel": "Kàtọ́",
-  "browser.create": "Tuntun",
-  "browser.createIn": "Àwọn ọdún àwọn àwọn ọjọ́ mẹjọ́ lọ sí \"{name}\"",
-  "browser.editPath": "I ṣe ọdún ìjọba",
-  "browser.folderName": "Ìpinnu àwọn ọdún àwọn àwọn ọjọ́",
-  "browser.home": "Ibà",
-  "browser.loading": "A ṣe ọdún…",
-  "browser.newFolder": "Àwọn ọdún àwọn àwọn ọjọ́ mẹjọ́",
-  "browser.open": "O kọ́",
-  "browser.showHidden": "I ṣe ọdún àwọn àwọn tó kò wá",
-  "browser.title": "Tuntun ọdún àwọn ọjọ́ àti àwọn ọdún àwọn àwọn ọjọ́",
-  "browser.truncated": "Ọdún ìjọba nítorípọ; ọdún àwọn ọdún àwọn àwọn tó wá lọ.",
-  "browser.untitledFolder": "Àwọn ọdún àwọn àwọn ọjọ́ tó kò tuntun"
+  "browser.cancel": "Fagilé",
+  "browser.create": "Ṣẹ̀dá",
+  "browser.createIn": "Fọ́ldà tuntun nínú \"{name}\"",
+  "browser.editPath": "Ṣàtúnṣe ọ̀nà",
+  "browser.folderName": "Orúkọ fọ́ldà",
+  "browser.home": "Ilé",
+  "browser.loading": "Ń kó...",
+  "browser.newFolder": "Fọ́ldà tuntun",
+  "browser.open": "Ṣí",
+  "browser.showHidden": "Fi àwọn fáìlì aṣírí hàn",
+  "browser.title": "Yán Àfẹnusọ Àgbègbè Iṣẹ́",
+  "browser.truncated": "Àwọn fódà púpọ̀ jù mọ́ láti tẹ́ sílẹ̀; àkọ́kọ́ náà ni a fi hàn.",
+  "browser.untitledFolder": "Fọ́ldà tí kò ní orúkọ"
 }

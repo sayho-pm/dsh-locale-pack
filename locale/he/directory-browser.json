@@ -1,15 +1,15 @@
 {
   "browser.cancel": "ביטול",
-  "browser.create": "יצירה",
-  "browser.createIn": "תיקייה חדשה בתוך \"{name}\"",
-  "browser.editPath": "לערוך את המסלול",
-  "browser.folderName": "שם התיקייה",
+  "browser.create": "יצור",
+  "browser.createIn": "תיקייה חדשה ב\"{name}\"",
+  "browser.editPath": "ערוך מסלול",
+  "browser.folderName": "שם תיקייה",
   "browser.home": "בית",
-  "browser.loading": "טורנדו של טעינה…",
+  "browser.loading": "טוען…",
   "browser.newFolder": "תיקייה חדשה",
-  "browser.open": "לפתוח",
-  "browser.showHidden": "להציג קבצים נסתרים",
-  "browser.title": "בחר תיקיית מקום העבודה",
+  "browser.open": "פתח",
+  "browser.showHidden": "הצג קבצים נסתרים",
+  "browser.title": "בחר תיקיית מרחב עבודה",
   "browser.truncated": "יש יותר מדי תיקיות לרשימה; מוצג רק החלק הראשון.",
   "browser.untitledFolder": "תיקייה ללא שם"
 }

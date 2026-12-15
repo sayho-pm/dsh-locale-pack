@@ -39,7 +39,7 @@
   "controlUnavailable": "المهمة غير موجودة في الخطة بعد الآن",
   "controlUnconfirmedHint": "الحالة غير مؤكدة. تحقق من المحادثة والرد المحفوظ قبل إرسال طلب آخر.",
   "controlWaiting": "في انتظار التأكيد",
-  "controlWaitingHint": "يتم الانتظار حتى تحديث الخطة.",
+  "controlWaitingHint": "في انتظار تحديث المخطط.",
   "copyCheckpoint": "أنشئ نسخة أخرى إذا تم الاستيراد بالفعل.",
   "coveredWork": "وقت عمل العامل",
   "deleteTree": "حذف شجرة المهام",

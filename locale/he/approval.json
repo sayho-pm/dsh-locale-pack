@@ -4,7 +4,7 @@
   "detail.aria": "פרטי האישור",
   "escalation": "הכלי {toolName} מבקש הרצה עם הרשאות מורחבות",
   "reject": "דחה",
-  "rememberChoice": "לזכור את הבחירה שלי",
-  "rememberChoiceForApp": "לזכור את הבחירה שלי עבור אפליקציה זו",
+  "rememberChoice": "זכור את הבחירה שלי",
+  "rememberChoiceForApp": "זכור את הבחירה שלי עבור אפליקציה זו",
   "waiting": "ממתין לאישור"
 }

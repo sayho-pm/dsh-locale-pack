@@ -185,7 +185,7 @@
   "reasonUnsupportedPlatform": "Questo plugin non supporta questo sistema operativo.",
   "reasonUnsupportedPlatformList": "Questo plugin supporta solo {platforms}.",
   "refresh": "Aggiorna",
-  "refreshChecking": "Verifica delle aggiornamenti {current}/{total}",
+  "refreshChecking": "Controllo aggiornamenti {current}/{total}",
   "refreshCount": "{current}/{total}",
   "refreshError": "Aggiornamento non riuscito. Riprova.",
   "registryCustom": "Indirizzo personalizzato",

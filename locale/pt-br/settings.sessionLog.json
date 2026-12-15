@@ -2,5 +2,5 @@
   "description": "Ajude a melhorar os modelos e produtos DeepSeek.",
   "failed": "Não foi possível salvar a preferência",
   "saved": "Preferência salva",
-  "title": "Carregar o log da sessão ao usar a API oficial do modelo"
+  "title": "Enviar log de sessão ao usar a API oficial do modelo"
 }

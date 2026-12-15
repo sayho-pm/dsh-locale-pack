@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(без cwd)",
   "crumb.root": "Робоча область",
-  "drop.reference": "Посилатися на цю сесію",
-  "drop.referenceFailed": "Не вдалося посилатися на цю сесію. Спробуйте ще раз.",
+  "drop.reference": "Посилатися на цей сеанс",
+  "drop.referenceFailed": "Не вдалося посилатися на цей сеанс. Спробуйте ще раз.",
   "fileOpen.close": "Закрити",
   "fileOpen.failed": "Не вдалося відкрити “{path}”. Спробуйте ще раз або закрийте це повідомлення.",
   "fileOpen.retry": "Спробувати знову",

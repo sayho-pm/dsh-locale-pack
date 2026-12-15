@@ -4,12 +4,12 @@
   "browser.createIn": "สร้างโฟลเดอร์ใหม่ใน \"{name}\"",
   "browser.editPath": "แก้ไขเส้นทาง",
   "browser.folderName": "ชื่อโฟลเดอร์",
-  "browser.home": "บ้าน",
+  "browser.home": "หน้าแรก",
   "browser.loading": "กำลังโหลด…",
   "browser.newFolder": "โฟลเดอร์ใหม่",
   "browser.open": "เปิด",
   "browser.showHidden": "แสดงไฟล์ที่ซ่อนอยู่",
   "browser.title": "เลือกไดเรกทอรีพื้นที่ทำงาน",
-  "browser.truncated": "มีโฟลเดอร์จำนวนมากเกินไปที่จะแสดง แสดงเพียงส่วนต้นเท่านั้น",
-  "browser.untitledFolder": "โฟลเดอร์ที่ไม่มีชื่อ"
+  "browser.truncated": "โฟลเดอร์มีจำนวนมากเกินไปสำหรับการแสดงรายการ; แสดงเพียงส่วนต้นเท่านั้น",
+  "browser.untitledFolder": "โฟลเดอร์ไม่มีชื่อ"
 }

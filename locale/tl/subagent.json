@@ -14,7 +14,7 @@
   "duration.seconds": "{seconds}s",
   "duration.years": "~{years}y",
   "duration.yearsMonths": "~{years}y {months}mo",
-  "hover.from": "Pinagmulan: {path}",
+  "hover.from": "Mula sa: {path}",
   "hover.name": "Pangalan: {name}",
   "load.error": "Hindi ma-load ang mga subagent",
   "load.idle": "Hindi na-load ang mga subagent",

@@ -9,7 +9,7 @@
   "subagentCapacityHelpLabel": "Về giới hạn chạy song song Tác tử phụ",
   "subagentCapacityInvalid": "Nhập một số nguyên từ 1 trở lên.",
   "subagentDefaultModel": "Mô hình Subagent mặc định",
-  "subagentDefaultModelHint": "Được sử dụng khi một agent khởi động Subagent mà không chọn mô hình nào. Công cụ ủy quyền có mô hình được cấu hình riêng sẽ giữ nguyên mô hình đó",
+  "subagentDefaultModelHint": "Được dùng khi một agent khởi tạo Subagent mà không chọn mô hình. Công cụ phân quyền có mô hình được cấu hình riêng sẽ giữ nguyên mô hình đó.",
   "subagentDefaultModelInherit": "Giống như agent cha",
   "subagentDepthHelp": "Giới hạn số cấp Tác tử phụ mà một Tác tử có thể tạo.",
   "subagentDepthHelpLabel": "Về độ sâu đệ quy tối đa",

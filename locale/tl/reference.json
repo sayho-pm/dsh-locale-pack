@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(walang cwd)",
   "crumb.root": "Lugar ng trabaho",
-  "drop.reference": "Gumamit ng sanggunian para sa sesyong ito",
-  "drop.referenceFailed": "Hindi maaaring gamitin ang sanggunian para sa sesyong ito. Subukan muli.",
+  "drop.reference": "Sanggunianin ang sesyong ito",
+  "drop.referenceFailed": "Hindi maisanggunian ang sesyong ito. Subukang muli.",
   "fileOpen.close": "Isara",
   "fileOpen.failed": "Hindi mabuksan ang “{path}”. Subukan muli o isara ang mensaheng ito.",
   "fileOpen.retry": "Subukan muli",

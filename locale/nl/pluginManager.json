@@ -185,7 +185,7 @@
   "reasonUnsupportedPlatform": "Deze plugin ondersteunt dit besturingssysteem niet.",
   "reasonUnsupportedPlatformList": "Deze plugin ondersteunt alleen {platforms}.",
   "refresh": "Vernieuwen",
-  "refreshChecking": "Controleer of er updates zijn {current}/{total}",
+  "refreshChecking": "Controleert op updates {current}/{total}",
   "refreshCount": "{current}/{total}",
   "refreshError": "Vernieuwen is mislukt. Probeer het opnieuw.",
   "registryCustom": "Aangepast adres",

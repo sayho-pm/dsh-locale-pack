@@ -4,7 +4,7 @@
   "detail.aria": "Dettagli dell'approvazione",
   "escalation": "Lo strumento {toolName} richiede esecuzione con privilegi",
   "reject": "Rifiuta",
-  "rememberChoice": "Memorizzare la mia scelta",
-  "rememberChoiceForApp": "Memorizzare la mia scelta per questa applicazione",
+  "rememberChoice": "Ricorda la mia scelta",
+  "rememberChoiceForApp": "Ricorda la mia scelta per questa app",
   "waiting": "In attesa di approvazione"
 }

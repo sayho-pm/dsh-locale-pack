@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(بدون cwd)",
   "crumb.root": "فضای کاری",
-  "drop.reference": "به این جلسه مراجعه کنید",
-  "drop.referenceFailed": "نتوانستیم به این جلسه مراجعه کنیم. دوباره امتحان کنید.",
+  "drop.reference": "مرجع این جلسه را ذخیره کن",
+  "drop.referenceFailed": "نتوانستم مرجع این جلسه را ذخیره کنم. دوباره تلاش کن.",
   "fileOpen.close": "ببندید",
   "fileOpen.failed": "نتوانستیم «{path}» را باز کنیم. لطفاً دوباره امتحان کنید یا این پیام را ببندید.",
   "fileOpen.retry": "دوباره امتحان کنید",

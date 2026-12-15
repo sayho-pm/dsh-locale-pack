@@ -14,7 +14,7 @@
   "duration.seconds": "{seconds}s",
   "duration.years": "~{years}y",
   "duration.yearsMonths": "~{years}y {months}mo",
-  "hover.from": "উৎস: {path}",
+  "hover.from": "থেকে: {path}",
   "hover.name": "নাম: {name}",
   "load.error": "সাবএজেন্ট লোড করা যাচ্ছে না",
   "load.idle": "সাবএজেন্টস লোড হয়নি",

@@ -1,11 +1,11 @@
 {
-  "active": "Iṣẹlẹ",
-  "close": "Ṣe ọjọọ {name}",
-  "failureCapture": "Awọn ọkọlọlú kò le ṣe awọn iṣẹlẹ",
-  "failureDisplay": "Ile-ẹjọ ọja ọja bá kò tún sọ",
-  "failureScreenRecordingRequired": "Aje ọjọọ enkọweta ekran fun DSH Computer Use lati ṣe awọn ọkọlọlú",
-  "failureUnavailable": "Awọn ọkọlọlú lọwọ lọwọ kò tọ ni Desktop naa",
-  "openPermissions": "Ṣe ọjọọ ẹjọ",
-  "retry": "Tẹlẹfún",
-  "title": "Ijọba ọja"
+  "active": "Ń Ṣiṣẹ́",
+  "close": "Tí {name} sí",
+  "failureCapture": "Àfihàn náà kò lè bẹ̀rẹ̀",
+  "failureDisplay": "A kò lè fi àwòrán ìṣàyẹ̀wò hàn",
+  "failureScreenRecordingRequired": "Fàyẹ̀gba Ìkọ̀wé Àpótí fún DSH Computer Use láti fihàn àwọn wíndò kí ṣe",
+  "failureUnavailable": "Kò sí àfihàn alàyé nínú ìpínlẹ̀ yìí",
+  "openPermissions": "Ṣí àwọn àṣẹ",
+  "retry": "Gbìyànjú lẹ́ẹ̀kan sí i",
+  "title": "Àfihàn ohun èlò"
 }

@@ -4,7 +4,7 @@
   "detail.aria": "Godkännandedetaljer",
   "escalation": "Verktyget {toolName} begär privilegierad körning",
   "reject": "Avvisa",
-  "rememberChoice": "Kom ihåg min val",
-  "rememberChoiceForApp": "Kom ihåg min val för denna app",
+  "rememberChoice": "Kom ihåg mitt val",
+  "rememberChoiceForApp": "Kom ihåg mitt val för denna app",
   "waiting": "Väntar på godkännande"
 }

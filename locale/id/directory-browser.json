@@ -1,15 +1,15 @@
 {
-  "browser.cancel": "Batal",
+  "browser.cancel": "Batalkan",
   "browser.create": "Buat",
-  "browser.createIn": "Buat folder baru di \"{name}\"",
-  "browser.editPath": "Ubah jalur",
+  "browser.createIn": "Folder baru di \"{name}\"",
+  "browser.editPath": "Sunting jalur",
   "browser.folderName": "Nama folder",
-  "browser.home": "Rumah",
+  "browser.home": "Beranda",
   "browser.loading": "Memuat…",
   "browser.newFolder": "Folder baru",
   "browser.open": "Buka",
   "browser.showHidden": "Tampilkan file tersembunyi",
-  "browser.title": "Pilih direktori workspace",
+  "browser.title": "Pilih Direktori Ruang Kerja",
   "browser.truncated": "Terlalu banyak folder untuk ditampilkan; hanya bagian awal yang ditunjukkan.",
   "browser.untitledFolder": "Folder tanpa judul"
 }

@@ -1,11 +1,11 @@
 {
-  "active": "کارکردن",
+  "active": "فعال",
   "close": "بستن {name}",
-  "failureCapture": "نتوانست مشاهده اولیه را راه‌اندازی کند",
-  "failureDisplay": "تصویر نمایش اولیه قابل نمایش نبود",
-  "failureScreenRecordingRequired": "اجازه ضبط صفحه نمایش برای استفاده از DSH Computer جهت مشاهده اولیه پنجره‌ها را فراهم کنید",
-  "failureUnavailable": "مشاهده‌های زنده در این دسکتاپ در دسترس نیستند",
+  "failureCapture": "پیش‌نمایش نتوانست شروع شود",
+  "failureDisplay": "تصویر پیش‌نمایش قابل نمایش نبود",
+  "failureScreenRecordingRequired": "اجازه ضبط صفحه برای استفاده از DSH روی رایانه را بدهید تا پنجره‌ها پیش‌نمایش شوند",
+  "failureUnavailable": "پیش‌نمایش‌های زنده در این دسکتاپ در دسترس نیستند",
   "openPermissions": "باز کردن مجوزها",
-  "retry": "تلاش مجدد",
-  "title": "گروه برنامه‌ها"
+  "retry": "تکرار",
+  "title": "مجموعه برنامه"
 }

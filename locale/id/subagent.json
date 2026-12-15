@@ -14,7 +14,7 @@
   "duration.seconds": "{seconds}s",
   "duration.years": "~{years}y",
   "duration.yearsMonths": "~{years}y {months}mo",
-  "hover.from": "Asal: {path}",
+  "hover.from": "Dari: {path}",
   "hover.name": "Nama: {name}",
   "load.error": "Tidak dapat memuat subagen",
   "load.idle": "Subagent belum dimuat",

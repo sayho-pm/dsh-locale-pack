@@ -8,8 +8,8 @@
   "browser.loading": "Đang tải…",
   "browser.newFolder": "Thư mục mới",
   "browser.open": "Mở",
-  "browser.showHidden": "Hiển thị các tệp ẩn",
+  "browser.showHidden": "Hiển thị tệp ẩn",
   "browser.title": "Chọn thư mục không gian làm việc",
-  "browser.truncated": "Có quá nhiều thư mục để liệt kê; chỉ hiển thị phần đầu thôi.",
+  "browser.truncated": "Quá nhiều thư mục để liệt kê; chỉ hiển thị phần đầu.",
   "browser.untitledFolder": "Thư mục chưa đặt tên"
 }

@@ -1,11 +1,11 @@
 {
-  "active": "Nagpapatakbo",
+  "active": "Gumagana",
   "close": "Isara ang {name}",
-  "failureCapture": "Hindi makapag-umpisa ang preview",
-  "failureDisplay": "Hindi maipakita ang larawan ng preview",
-  "failureScreenRecordingRequired": "Pahintulutan ang Pagrekord ng Screen para sa Paggamit ng DSH Computer upang makita ang mga bintana",
-  "failureUnavailable": "Ang mga live preview ay hindi available sa Desktop na ito",
+  "failureCapture": "Hindi nagawa ang pagsisimula ng preview",
+  "failureDisplay": "Hindi maipakita ang larawang pang-preview",
+  "failureScreenRecordingRequired": "Payagan ang Pag-record ng Screen para sa Paggamit ng DSH Computer upang makita ang mga bintana",
+  "failureUnavailable": "Hindi available ang mga live na preview sa Desktop na ito",
   "openPermissions": "Buksan ang mga pahintulot",
   "retry": "Subukang muli",
-  "title": "Pagpili ng aplikasyon"
+  "title": "Cast ng aplikasyon"
 }

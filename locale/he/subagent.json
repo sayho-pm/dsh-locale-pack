@@ -14,7 +14,7 @@
   "duration.seconds": "{seconds}s",
   "duration.years": "~{years}y",
   "duration.yearsMonths": "~{years}y {months}mo",
-  "hover.from": "ממקור: {path}",
+  "hover.from": "מתוך: {path}",
   "hover.name": "שם: {name}",
   "load.error": "לא ניתן לטעון סוכני משנה",
   "load.idle": "הסובסוכנים לא טוענו",

@@ -131,7 +131,7 @@
   "loadOlder.done": "Naabot na ang simula ng kasaysayan",
   "loadOlder.failed": "Bumigo ang paglo-load, subukang muli",
   "loadOlder.loading": "Naglo-load ng mas naunang mga item…",
-  "options.toggle": "Ipinapakita ang mga opsyon",
+  "options.toggle": "Ipakita ang mga opsyon",
   "partial": "May {count} tawag sa tool na wala pang resulta; ito ang pinakamababang oras na alam",
   "state.aborted": "hindi natapos",
   "state.aborted.title": "Natapos ang hakbang nang walang natapos na sagot (karaniwang kinansela o bumigo)",

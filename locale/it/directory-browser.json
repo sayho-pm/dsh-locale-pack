@@ -3,13 +3,13 @@
   "browser.create": "Crea",
   "browser.createIn": "Nuova cartella in \"{name}\"",
   "browser.editPath": "Modifica percorso",
-  "browser.folderName": "Nome della cartella",
-  "browser.home": "Inizio",
-  "browser.loading": "In carico…",
+  "browser.folderName": "Nome cartella",
+  "browser.home": "Home",
+  "browser.loading": "Caricamento…",
   "browser.newFolder": "Nuova cartella",
   "browser.open": "Apri",
   "browser.showHidden": "Mostra file nascosti",
-  "browser.title": "Seleziona la directory del workspace",
-  "browser.truncated": "Ci sono troppi folder da elencare; viene mostrata solo la parte iniziale.",
+  "browser.title": "Seleziona directory dello spazio di lavoro",
+  "browser.truncated": "Troppe cartelle da elencare; viene mostrato solo l'inizio.",
   "browser.untitledFolder": "Cartella senza nome"
 }

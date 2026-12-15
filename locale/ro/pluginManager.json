@@ -185,7 +185,7 @@
   "reasonUnsupportedPlatform": "Acest plugin nu suportă acest sistem de operare.",
   "reasonUnsupportedPlatformList": "Acest plugin suportă doar {platforms}.",
   "refresh": "Reîmprospătare",
-  "refreshChecking": "Verificare a actualizărilor {current}/{total}",
+  "refreshChecking": "Verificare pentru actualizări {current}/{total}",
   "refreshCount": "{current}/{total}",
   "refreshError": "Reîmprospătarea a eșuat. Încercați din nou.",
   "registryCustom": "Adresă personalizată",

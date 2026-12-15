@@ -4,12 +4,12 @@
   "browser.createIn": "{name} میں نیا فولڈر بنائیں",
   "browser.editPath": "راستہ ترمیم کریں",
   "browser.folderName": "فولڈر کا نام",
-  "browser.home": "گھر",
+  "browser.home": "ہوم",
   "browser.loading": "لوڈ ہو رہا ہے…",
   "browser.newFolder": "نیا فولڈر",
   "browser.open": "کھولیں",
-  "browser.showHidden": "چھپے ہوئے فائلیں دکھائیں",
-  "browser.title": "ورکسپیس ڈائرکٹری منتخب کریں",
-  "browser.truncated": "فولڈرز بہت زیادہ ہیں؛ صرف آغاز دکھایا جا رہا ہے۔",
-  "browser.untitledFolder": "بغیر عنوان کا فولڈر"
+  "browser.showHidden": "چھپے فائلیں دکھائیں",
+  "browser.title": "ورک اسپیس ڈائریکٹری منتخب کریں",
+  "browser.truncated": "فولڈرز بہت زیادہ ہیں فہرست کرنے کے لیے؛ صرف شروعات دکھائی جا رہی ہے۔",
+  "browser.untitledFolder": "بے عنوان فولڈر"
 }

@@ -39,7 +39,7 @@
   "controlUnavailable": "Sarcina nu mai face parte din plan",
   "controlUnconfirmedHint": "Starea nu a fost confirmată. Verificați conversația și răspunsul salvat înainte de a trimite o altă cerere.",
   "controlWaiting": "Așteptăm confirmare",
-  "controlWaitingHint": "Așteptând actualizare a planului.",
+  "controlWaitingHint": "Așteptând actualizarea planului.",
   "copyCheckpoint": "Creați o altă copie dacă a fost deja importat",
   "coveredWork": "Timpul de lucru al agentului",
   "deleteTree": "Șterge copilul de sarcini",

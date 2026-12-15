@@ -170,7 +170,7 @@
   "showShort": "Mostrar",
   "taskCompleted": "Concluído",
   "taskControls": "Controles de tarefa",
-  "taskControlsHint": "Será tratado após a etapa atual.",
+  "taskControlsHint": "Processado após a etapa atual.",
   "taskCount": "Tarefas: {count}",
   "taskHistory": "Histórico de alterações",
   "taskPrompt": "Orientações para escrever tarefas",

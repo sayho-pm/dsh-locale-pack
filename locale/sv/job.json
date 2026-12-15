@@ -1,7 +1,7 @@
 {
-  "hover.title.bash": "Bash-uppgift",
-  "hover.title.other": "{kind} uppgift",
-  "hover.title.pwsh": "PowerShell-uppgift",
+  "hover.title.bash": "Bash-jobb",
+  "hover.title.other": "{kind} jobb",
+  "hover.title.pwsh": "PowerShell-jobb",
   "list.aria": "Bakgrundsjobb",
   "output.error": "liveutdataström avbruten: {error}",
   "output.gap": "… tidigare utdata borttagen …",

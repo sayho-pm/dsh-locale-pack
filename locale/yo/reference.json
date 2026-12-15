@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(kò sí cwd)",
   "crumb.root": "Ààyè iṣẹ́",
-  "drop.reference": "Iwọ̀ ní ìwé òun tó wọ́n nípa àwọn ọjọ́ ìjọba òun.",
-  "drop.referenceFailed": "Kò sí iwe òun tó wọ́n nípa àwọn ọjọ́ ìjọba òun. Bá fún ọ̀fà tóún.",
+  "drop.reference": "Tọ́ká sí ìgbà yìí",
+  "drop.referenceFailed": "Kò lè tọ́ká sí ìgbà yìí. Tún gbìyànjú.",
   "fileOpen.close": "Tì",
   "fileOpen.failed": "Kò lè ṣí “{path}”. Tún gbìyànjú tàbí tì ìránṣẹ́ yìí.",
   "fileOpen.retry": "Tún gbìyànjú",

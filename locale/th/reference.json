@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(ไม่มี cwd)",
   "crumb.root": "พื้นที่ทำงาน",
-  "drop.reference": "อ้างอิงการประชุมนี้",
-  "drop.referenceFailed": "ไม่สามารถอ้างอิงการประชุมนี้ได้ กรุณาลองอีกครั้ง",
+  "drop.reference": "อ้างอิงเซสชันนี้",
+  "drop.referenceFailed": "ไม่สามารถอ้างอิงเซสชันนี้ได้ โปรดลองอีกครั้ง",
   "fileOpen.close": "ปิด",
   "fileOpen.failed": "ไม่สามารถเปิด “{path}” ได้ กรุณาลองอีกครั้งหรือปิดข้อความนี้",
   "fileOpen.retry": "ลองอีกครั้ง",

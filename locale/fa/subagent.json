@@ -14,7 +14,7 @@
   "duration.seconds": "{seconds}s",
   "duration.years": "~{years}y",
   "duration.yearsMonths": "~{years}y {months}mo",
-  "hover.from": "منبع: {path}",
+  "hover.from": "از: {path}",
   "hover.name": "نام: {name}",
   "load.error": "امکان بارگذاری ساب‌ایجنت‌ها وجود ندارد",
   "load.idle": "زیر‌عوامل بارگذاری نشده‌اند",

@@ -1,6 +1,6 @@
 {
   "hover.title.bash": "งาน Bash",
-  "hover.title.other": "งาน {kind}",
+  "hover.title.other": "{kind} งาน",
   "hover.title.pwsh": "งาน PowerShell",
   "list.aria": "งานเบื้องหลัง",
   "output.error": "ผลลัพธ์แบบสดถูกขัดจังหวะ: {error}",

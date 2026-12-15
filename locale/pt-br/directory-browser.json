@@ -9,7 +9,7 @@
   "browser.newFolder": "Nova pasta",
   "browser.open": "Abrir",
   "browser.showHidden": "Mostrar arquivos ocultos",
-  "browser.title": "Selecionar diretório do workspace",
-  "browser.truncated": "Há muitas pastas para listar; apenas o início é exibido.",
+  "browser.title": "Selecionar Diretório de Espaço de Trabalho",
+  "browser.truncated": "Muitas pastas para listar; apenas o início é exibido.",
   "browser.untitledFolder": "Pasta sem nome"
 }

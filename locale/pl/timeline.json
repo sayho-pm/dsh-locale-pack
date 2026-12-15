@@ -170,7 +170,7 @@
   "showShort": "Pokazać",
   "taskCompleted": "Ukończone",
   "taskControls": "Kontrola zadań",
-  "taskControlsHint": "Zostanie obsłużone po obecnym kroku.",
+  "taskControlsHint": "Zostało obsłużone po bieżącym kroku.",
   "taskCount": "Zadania: {count}",
   "taskHistory": "Historia zmian",
   "taskPrompt": "Wskazówki dotyczące pisania zadań",

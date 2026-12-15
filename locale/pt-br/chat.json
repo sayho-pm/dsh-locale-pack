@@ -130,7 +130,7 @@
   "message.systemPromptSections": "{count} seções",
   "message.systemPromptUpdate": "Atualização do prompt do sistema",
   "message.systemSection.added": "Adicionado {name}",
-  "message.systemSection.cleared": "Esvaziado {name}",
+  "message.systemSection.cleared": "Limpo {name}",
   "message.systemSection.removed": "Removido {name}",
   "message.systemSection.reordered": "Reorganizado {name}",
   "message.systemSection.unchanged": "Inalterado {name}",

@@ -170,7 +170,7 @@
   "showShort": "Hiển thị",
   "taskCompleted": "Đã hoàn thành",
   "taskControls": "Các công cụ điều khiển công việc",
-  "taskControlsHint": "Được xử lý sau bước hiện tại.",
+  "taskControlsHint": "Đã xử lý sau bước hiện tại.",
   "taskCount": "Các nhiệm vụ: {count}",
   "taskHistory": "Lịch sử thay đổi",
   "taskPrompt": "Hướng dẫn viết nhiệm vụ",

@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(geen cwd)",
   "crumb.root": "Werkruimte",
-  "drop.reference": "Verwijst naar deze sessie",
-  "drop.referenceFailed": "Kon niet naar deze sessie verwijzen. Probeer het opnieuw.",
+  "drop.reference": "Verwijs naar deze sessie",
+  "drop.referenceFailed": "Kon niet naar deze sessie verwijzen. Probeer opnieuw.",
   "fileOpen.close": "Sluiten",
   "fileOpen.failed": "Het bestand “{path}” kon niet worden geopend. Probeer het opnieuw of sluit deze melding.",
   "fileOpen.retry": "Opnieuw proberen",

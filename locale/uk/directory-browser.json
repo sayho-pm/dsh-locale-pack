@@ -2,14 +2,14 @@
   "browser.cancel": "Скасувати",
   "browser.create": "Створити",
   "browser.createIn": "Створити нову папку в \"{name}\"",
-  "browser.editPath": "Змінити шлях",
+  "browser.editPath": "Редагувати шлях",
   "browser.folderName": "Назва папки",
-  "browser.home": "Домашній",
+  "browser.home": "Головна",
   "browser.loading": "Завантаження…",
   "browser.newFolder": "Нова папка",
   "browser.open": "Відкрити",
   "browser.showHidden": "Показати приховані файли",
-  "browser.title": "Виберіть каталог робочого простору",
-  "browser.truncated": "Занадто багато папок для відображення; показано лише початок.",
-  "browser.untitledFolder": "Папка без назви"
+  "browser.title": "Вибрати каталог робочого простору",
+  "browser.truncated": "Занадто багато папок для переліку; показано лише початок.",
+  "browser.untitledFolder": "Неназвана папка"
 }

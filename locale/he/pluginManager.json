@@ -185,7 +185,7 @@
   "reasonUnsupportedPlatform": "התוסף הזה אינו תומך במערכת ההפעלה הזו.",
   "reasonUnsupportedPlatformList": "התוסף הזה תומך רק ב- {platforms}.",
   "refresh": "רענן",
-  "refreshChecking": "בדיקה לאיתור עדכונים {current}/{total}",
+  "refreshChecking": "בדיקה לעדכונים {current}/{total}",
   "refreshCount": "{current}/{total}",
   "refreshError": "הרענון נכשל. נסה שוב.",
   "registryCustom": "כתובת מותאמת אישית",

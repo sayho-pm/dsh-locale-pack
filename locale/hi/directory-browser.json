@@ -1,15 +1,15 @@
 {
   "browser.cancel": "रद्द करें",
   "browser.create": "बनाएँ",
-  "browser.createIn": "{name} में नया फोल्डर",
+  "browser.createIn": "{name} में नया फ़ोल्डर",
   "browser.editPath": "पथ संपादित करें",
-  "browser.folderName": "फोल्डर का नाम",
+  "browser.folderName": "फ़ोल्डर का नाम",
   "browser.home": "होम",
   "browser.loading": "लोड हो रहा है…",
-  "browser.newFolder": "नया फोल्डर",
+  "browser.newFolder": "नया फ़ोल्डर",
   "browser.open": "खोलें",
   "browser.showHidden": "छिपे हुए फ़ाइलें दिखाएँ",
   "browser.title": "वर्कस्पेस डायरेक्टरी चुनें",
-  "browser.truncated": "सूचीबद्ध करने हेतु बहुत सारे फोल्डर हैं; केवल शुरुआती हिस्सा ही दिख रहा है।",
-  "browser.untitledFolder": "बिना नाम वाला फोल्डर"
+  "browser.truncated": "सूचीबद्ध करने के लिए बहुत सारे फ़ोल्डर हैं; केवल शुरुआत दिखाई गई है।",
+  "browser.untitledFolder": "बिना नाम का फ़ोल्डर"
 }

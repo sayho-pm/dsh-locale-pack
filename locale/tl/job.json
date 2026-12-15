@@ -1,6 +1,6 @@
 {
   "hover.title.bash": "Trabaho sa Bash",
-  "hover.title.other": "Trabaho ng {kind}",
+  "hover.title.other": "{kind} trabaho",
   "hover.title.pwsh": "Trabaho sa PowerShell",
   "list.aria": "Mga trabaho sa background",
   "output.error": "nahinto ang live output stream: {error}",

@@ -102,12 +102,16 @@ CHAIN = [
 
 BATCH = 25  # --batch 로 바꿀 수 있다
 
-# 로컬 Hy-MT2 (Tencent Hunyuan-MT2 7B, Q4_K_M) — llama-server 를 18081 포트로
+# 로컬 Hy-MT3 (Tencent Hunyuan-MT3 7B, Q4_K_M) — llama-server 를 18081 포트로
 # 띄워 두고 쓴다. 서버 기동:
-#   llama-server -m ~/models/Hy-MT2/Hy-MT2-7B-Q4_K_M.gguf \
-#                --port 18081 --host 127.0.0.1 -c 8192 -ngl 999 --alias hy-mt2-7b
-LOCAL_CHAIN = ("local-hy-mt2", "http://127.0.0.1:18081/v1/chat/completions",
-               "", "hy-mt2-7b", "chat")
+#   llama-server -m ~/models/Hy-MT3/Hy-MT3-7B-Q4_K_M.gguf \
+#                --port 18081 --host 127.0.0.1 -c 8192 -ngl 99 --alias hy-mt3-7b
+LOCAL_CHAIN = ("local-hy-mt3", "http://127.0.0.1:18081/v1/chat/completions",
+               "", "hy-mt3-7b", "chat")
+
+# 로컬 모델이 망가뜨리는 언어는 처음부터 클라우드 사슬로 돌린다.
+# yo는 Hy-MT2·Hy-MT3 모두 Jev 의미 0.35로 실패했고, sw는 MT3에서 0.71로 내려갔다.
+CLOUD_FIRST_LANGS = {"yo", "sw"}
 # OpenCode Go는 x-opencode-session 헤더가 없으면 라우팅을 거부한다(MissingSessionID).
 # 안정적인 값 하나를 써서 프롬프트 캐시를 타게 한다.
 SESSION_ID = "5f0d2c1a-7b3e-4c62-9a15-8d4b2f6e7c30"
@@ -415,14 +419,14 @@ def main() -> int:
     ap.add_argument("--all", action="store_true", help="대상 언어 전부")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--cloud", action="store_true",
-                    help="클라우드 사슬로 돌린다. 기본은 로컬 Hy-MT2다(2026-10-18 세호 지시: 번역은 항상 로컬)")
+                    help="클라우드 사슬로 돌린다. 기본은 로컬 Hy-MT3다(2026-10-18 세호 지시: 번역은 항상 로컬)")
     ap.add_argument("--batch", type=int, help="배치 크기(기본 25). 여러 줄 값이 섞이면 줄여서 쓴다")
     args = ap.parse_args()
 
     load_env_keys()
+    cloud_chain = CHAIN[:]
     if not args.cloud:
-        CHAIN[:] = [LOCAL_CHAIN]
-        print(f"[{now_iso()}] 로컬 Hy-MT2 사용: {LOCAL_CHAIN[1]}", flush=True)
+        print(f"[{now_iso()}] 로컬 Hy-MT3 사용: {LOCAL_CHAIN[1]}", flush=True)
     else:
         print(f"[{now_iso()}] 클라우드 사슬 사용(--cloud): {len(CHAIN)}단계", flush=True)
     if args.batch:
@@ -441,6 +445,13 @@ def main() -> int:
     print(f"[{now_iso()}] 대상 언어 {len(lang_ids)}개, 네임스페이스 {len(namespaces)}개, 배치 크기 {BATCH}", flush=True)
 
     for lang_id in lang_ids:
+        # 이 언어는 로컬을 건너뛰고 처음부터 클라우드 사슬로 돌린다.
+        if args.cloud or lang_id in CLOUD_FIRST_LANGS:
+            CHAIN[:] = cloud_chain
+            if not args.cloud:
+                print(f"{lang_id}: 클라우드 사슬로 돈다 (처음부터)", flush=True)
+        else:
+            CHAIN[:] = [LOCAL_CHAIN]
         started = time.time()
         jobs = []
         for ns in namespaces:

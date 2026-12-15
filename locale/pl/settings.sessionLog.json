@@ -2,5 +2,5 @@
   "description": "Pomóż ulepszyć modele i produkty DeepSeek.",
   "failed": "Nie udało się zapisać preferencji",
   "saved": "Preferencja zapisana",
-  "title": "Zapisz log sesji przy przesyłaniu danych przy użyciu oficjalnej API modelu"
+  "title": "Prześlij dziennik sesji podczas korzystania z oficjalnej API modelu"
 }

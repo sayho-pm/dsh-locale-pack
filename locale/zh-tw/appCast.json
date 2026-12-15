@@ -1,11 +1,11 @@
 {
   "active": "運作中",
   "close": "關閉 {name}",
-  "failureCapture": "無法啟動預覽功能",
-  "failureDisplay": "無法顯示預覽圖片",
-  "failureScreenRecordingRequired": "需允許進行螢幕錄製以便在 DSH 電腦上預覽視窗",
-  "failureUnavailable": "此桌面環境不支援即時預覽",
+  "failureCapture": "無法啟動預覽",
+  "failureDisplay": "預覽圖片無法顯示",
+  "failureScreenRecordingRequired": "允許 DSH 電腦使用之螢幕錄影，以預覽視窗",
+  "failureUnavailable": "此桌面版無法使用即時預覽",
   "openPermissions": "開啟權限",
-  "retry": "重新嘗試",
-  "title": "應用程式畫面"
+  "retry": "重試",
+  "title": "應用程式投射"
 }

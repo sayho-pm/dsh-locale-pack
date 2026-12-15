@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(ingen cwd)",
   "crumb.root": "Arbetsyta",
-  "drop.reference": "Referera till denna session",
-  "drop.referenceFailed": "Kunde inte referera till denna session. Försök igen.",
+  "drop.reference": "Referera till den här sessionen",
+  "drop.referenceFailed": "Kunde inte referera till den här sessionen. Försök igen.",
   "fileOpen.close": "Stäng",
   "fileOpen.failed": "Kunde inte öppna “{path}”. Försök igen eller stäng det här meddelandet.",
   "fileOpen.retry": "Försök igen",

@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(אין תיקיית עבודה)",
   "crumb.root": "סביבת עבודה",
-  "drop.reference": "הפנה לסשן זה",
-  "drop.referenceFailed": "לא ניתן היה להפנות לסשן זה. נסה שוב.",
+  "drop.reference": "הפנה למפגש זה",
+  "drop.referenceFailed": "לא ניתן היה להפנות למפגש זה. נסה שוב.",
   "fileOpen.close": "סגור",
   "fileOpen.failed": "לא ניתן היה לפתוח את “{path}”. נסו שוב או סגרו את ההודעה הזו.",
   "fileOpen.retry": "נסו שוב",

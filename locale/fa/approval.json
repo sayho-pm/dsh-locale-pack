@@ -4,7 +4,7 @@
   "detail.aria": "جزئیات تأیید",
   "escalation": "ابزار {toolName} درخواست اجرا با دسترسی ویژه دارد",
   "reject": "رد",
-  "rememberChoice": "انتخاب من را به خاطر بسپارید",
-  "rememberChoiceForApp": "انتخاب من را برای این برنامه به خاطر بسپارید",
+  "rememberChoice": "انتخاب من را به خاطر بسپار",
+  "rememberChoiceForApp": "انتخاب من را برای این برنامه به خاطر بسپار",
   "waiting": "در انتظار تأیید"
 }

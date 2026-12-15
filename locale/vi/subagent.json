@@ -14,7 +14,7 @@
   "duration.seconds": "{seconds}s",
   "duration.years": "~{years}y",
   "duration.yearsMonths": "~{years}y {months}mo",
-  "hover.from": "Nguồn: {path}",
+  "hover.from": "Từ: {path}",
   "hover.name": "Tên: {name}",
   "load.error": "Không thể tải các tác nhân phụ",
   "load.idle": "Các phụ đại lý chưa được tải",

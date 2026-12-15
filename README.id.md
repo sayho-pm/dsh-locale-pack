@@ -140,4 +140,4 @@ Pengelola yang menjalankan alur terjemahan dapat menemukan perintahnya di [MAINT
 MIT
 
 
-<!-- pack-facts: version=0.11.0 dsh=0.3.0-rc.2 languages=23 keys=5,598 entries=128,754 bundle="9.5 MB" -->
+<!-- pack-facts: version=0.11.0 dsh=0.3.0-rc.2 languages=23 keys=5,598 entries=128,754 bundle="9.4 MB" -->

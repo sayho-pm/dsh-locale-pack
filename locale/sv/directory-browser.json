@@ -2,14 +2,14 @@
   "browser.cancel": "Avbryt",
   "browser.create": "Skapa",
   "browser.createIn": "Ny mapp i \"{name}\"",
-  "browser.editPath": "Redigera väg",
-  "browser.folderName": "Mapps namn",
+  "browser.editPath": "Redigera sökväg",
+  "browser.folderName": "Mappsnamn",
   "browser.home": "Hem",
   "browser.loading": "Laddar…",
   "browser.newFolder": "Ny mapp",
   "browser.open": "Öppna",
   "browser.showHidden": "Visa dolda filer",
-  "browser.title": "Välj arbetsplatsmapp",
-  "browser.truncated": "För många mappar att lista; endast början visas.",
-  "browser.untitledFolder": "Obetitlad mapp"
+  "browser.title": "Välj arbetsytskatalog",
+  "browser.truncated": "För många mappar för att lista; endast början visas.",
+  "browser.untitledFolder": "Otitlad mapp"
 }

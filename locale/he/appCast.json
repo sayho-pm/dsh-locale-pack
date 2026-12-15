@@ -1,11 +1,11 @@
 {
   "active": "פועל",
-  "close": "לסגור {name}",
-  "failureCapture": "לא ניתן היה להתחיל את ההצגה",
-  "failureDisplay": "לא ניתן היה להציג את התמונה של התצוגה המקדימה",
-  "failureScreenRecordingRequired": "אפשרו הקלטת מסך לשימוש במחשב DSH כדי לצפות בחלונות",
-  "failureUnavailable": "הצגות חיות אינן זמינות במחשב השולחני הזה",
-  "openPermissions": "לפתוח רשאויות",
-  "retry": "לנסות שוב",
-  "title": "הצגת היישום"
+  "close": "סגור {name}",
+  "failureCapture": "ההצגה לא הצליחה להתחיל",
+  "failureDisplay": "לא ניתן היה להציג את תמונת התצוגה המקדימה",
+  "failureScreenRecordingRequired": "אפשר הקלטת מסך לשימוש במחשב DSH כדי לצפות בחלונות",
+  "failureUnavailable": "הצגות חיות אינן זמינות בשולחן העבודה הזה",
+  "openPermissions": "פתח הרשאות",
+  "retry": "נסה שוב",
+  "title": "הקצאת אפליקציה"
 }

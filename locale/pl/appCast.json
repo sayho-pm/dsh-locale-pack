@@ -1,11 +1,11 @@
 {
-  "active": "Działa",
-  "close": "Zamknąć {name}",
+  "active": "Działający",
+  "close": "Zamknij {name}",
   "failureCapture": "Nie udało się uruchomić przeglądu",
-  "failureDisplay": "Nie udało się wyświetlić obrazka w przeglądarce",
-  "failureScreenRecordingRequired": "Zezwalaj na nagrywanie ekranu podczas używania DSH w celu przeglądania okien",
-  "failureUnavailable": "Przeglądy na żywo nie są dostępne w tej wersji aplikacji",
-  "openPermissions": "Utwórz uprawnienia",
+  "failureDisplay": "Nie udało się wyświetlić obrazka podglądu",
+  "failureScreenRecordingRequired": "Zezwól na nagrywanie ekranu w celu korzystania z komputera DSH, aby przeglądać okna",
+  "failureUnavailable": "Przeglądy na żywo nie są dostępne w tej aplikacji desktopowej",
+  "openPermissions": "Otwórz uprawnienia",
   "retry": "Spróbuj ponownie",
-  "title": "Zestaw aplikacji"
+  "title": "Przekształcenie aplikacji"
 }

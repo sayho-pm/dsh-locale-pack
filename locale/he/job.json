@@ -1,7 +1,7 @@
 {
-  "hover.title.bash": "עבודה ב‑Bash",
-  "hover.title.other": "עבודה של {kind}",
-  "hover.title.pwsh": "עבודה ב‑PowerShell",
+  "hover.title.bash": "משימת Bash",
+  "hover.title.other": "{kind} משימה",
+  "hover.title.pwsh": "משימת PowerShell",
   "list.aria": "משימות רקע",
   "output.error": "זרם הפלט החי נקטע: {error}",
   "output.gap": "… פלט קודם הושמט …",

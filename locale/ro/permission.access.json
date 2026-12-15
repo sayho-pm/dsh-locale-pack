@@ -9,6 +9,6 @@
   "preset.fullAccess": "Acces complet",
   "preset.readOnly": "Doar citire",
   "preset.workspaceWrite": "Scriere în spațiul de lucru",
-  "title": "Permisii sesiunii default",
+  "title": "Permisie sesiune implicită",
   "unavailable": "Nedostupabil"
 }

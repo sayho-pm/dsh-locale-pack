@@ -1,7 +1,7 @@
 {
-  "hover.title.bash": "Bash 任務",
-  "hover.title.other": "{kind} 任務",
-  "hover.title.pwsh": "PowerShell 任務",
+  "hover.title.bash": "Bash 工作",
+  "hover.title.other": "{kind} 工作",
+  "hover.title.pwsh": "PowerShell 工作",
   "list.aria": "背景工作",
   "output.error": "即時輸出串流已中斷：{error}",
   "output.gap": "… 較早輸出已略去 …",

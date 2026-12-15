@@ -170,7 +170,7 @@
   "showShort": "แสดง",
   "taskCompleted": "เสร็จสมบูรณ์",
   "taskControls": "ควบคุมงาน",
-  "taskControlsHint": "จะดำเนินการหลังจากขั้นตอนปัจจุบันแล้ว",
+  "taskControlsHint": "จัดการหลังขั้นตอนปัจจุบันแล้ว",
   "taskCount": "งานทั้งหมด: {count}",
   "taskHistory": "ประวัติการเปลี่ยนแปลง",
   "taskPrompt": "คำแนะนำในการเขียนงาน",

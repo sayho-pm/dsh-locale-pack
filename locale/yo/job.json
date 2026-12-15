@@ -1,7 +1,7 @@
 {
-  "hover.title.bash": "Iṣẹlẹ Bash",
-  "hover.title.other": "{kind} iṣẹlẹ",
-  "hover.title.pwsh": "Iṣẹlẹ PowerShell",
+  "hover.title.bash": "Iṣẹ́ Bash",
+  "hover.title.other": "Iṣẹ́ {kind}",
+  "hover.title.pwsh": "Iṣẹ́ PowerShell",
   "list.aria": "Àwọ̀n ìṣẹ́ ẹ̀yìn",
   "output.error": "ìṣàn àbájáde lọ́wọ́ ti dẹ́kùn: {error}",
   "output.gap": "… àbájáde tẹ́lẹ̀ ti sọnù …",

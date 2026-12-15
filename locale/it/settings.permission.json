@@ -9,6 +9,6 @@
   "preset.fullAccess": "Accesso completo",
   "preset.readOnly": "Read Only",
   "preset.workspaceWrite": "Workspace Write",
-  "title": "Permessi della sessione predefinita",
+  "title": "Permessi sessione predefiniti",
   "unavailable": "Non disponibile"
 }

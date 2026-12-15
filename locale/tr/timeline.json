@@ -39,7 +39,7 @@
   "controlUnavailable": "Görev artık planda yer almıyor",
   "controlUnconfirmedHint": "Durum onaylanmadı. Başka bir istek göndermeden önce sohbeti ve kaydedilen yanıtı kontrol edin.",
   "controlWaiting": "Onay bekleniyor",
-  "controlWaitingHint": "Plan güncellemesini bekliyor.",
+  "controlWaitingHint": "Plan güncellemesi bekleniyor.",
   "copyCheckpoint": "Zaten içe aktarılmışsa başka bir kopya oluşturun.",
   "coveredWork": "Ajanın çalışma süresi",
   "deleteTree": "Görev ağacını sil",

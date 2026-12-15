@@ -1,7 +1,7 @@
 {
-  "hover.title.bash": "Pekerjaan Bash",
-  "hover.title.other": "Pekerjaan {kind}",
-  "hover.title.pwsh": "Pekerjaan PowerShell",
+  "hover.title.bash": "Job Bash",
+  "hover.title.other": "{kind} job",
+  "hover.title.pwsh": "Job PowerShell",
   "list.aria": "Tugas latar belakang",
   "output.error": "aliran output langsung terputus: {error}",
   "output.gap": "… output sebelumnya dibuang …",

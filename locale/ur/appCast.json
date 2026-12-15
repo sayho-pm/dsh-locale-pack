@@ -1,9 +1,9 @@
 {
   "active": "چل رہا ہے",
-  "close": "{name} کو بند کریں",
+  "close": "{name} بند کریں",
   "failureCapture": "پیش نظارہ شروع نہیں ہو سکا",
-  "failureDisplay": "پیش نظارہ کی تصویر دکھائی نہیں دے سکی",
-  "failureScreenRecordingRequired": "ونڈوز کی پیش نظارہ کے لیے DSH کمپیوٹر استعمال کے دوران اسکرین ریکارڈنگ کی اجازت دیں",
+  "failureDisplay": "پریویو تصویر دکھائی نہیں جا سکی",
+  "failureScreenRecordingRequired": "DSH کمپیوٹر استعمال کے لیے اسکرین ریکارڈنگ کی اجازت دیں تاکہ ونڈوز کا پیش نظارہ کیا جا سکے",
   "failureUnavailable": "اس ڈیسک ٹاپ میں لائیو پیش نظارے دستیاب نہیں ہیں",
   "openPermissions": "اجازتیں کھولیں",
   "retry": "دوبارہ کوشش کریں",

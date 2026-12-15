@@ -9,6 +9,6 @@
   "preset.fullAccess": "Acesso total",
   "preset.readOnly": "Somente leitura",
   "preset.workspaceWrite": "Escrita no Workspace",
-  "title": "Permissão da sessão padrão",
+  "title": "Permissão de sessão padrão",
   "unavailable": "Indisponível"
 }

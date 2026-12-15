@@ -1,11 +1,11 @@
 {
   "active": "Đang hoạt động",
   "close": "Đóng {name}",
-  "failureCapture": "Không thể khởi động chức năng xem trước",
-  "failureDisplay": "Hình ảnh xem trước không thể được hiển thị",
-  "failureScreenRecordingRequired": "Cho phép ghi màn hình để sử dụng trên máy DSH nhằm xem trước các cửa sổ",
-  "failureUnavailable": "Không thể xem trước trực tiếp trên máy tính này",
-  "openPermissions": "Mở quyền truy cập",
+  "failureCapture": "Không thể khởi động xem trước",
+  "failureDisplay": "Không thể hiển thị hình ảnh xem trước",
+  "failureScreenRecordingRequired": "Cho phép Ghi màn hình cho Việc sử dụng máy tính DSH để xem trước cửa sổ",
+  "failureUnavailable": "Xem trước trực tiếp không khả dụng trong Máy tính để bàn này",
+  "openPermissions": "Mở quyền",
   "retry": "Thử lại",
-  "title": "Danh sách ứng dụng"
+  "title": "Phạm vi ứng dụng"
 }

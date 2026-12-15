@@ -170,7 +170,7 @@
   "showShort": "দেখান",
   "taskCompleted": "সম্পন্ন",
   "taskControls": "কাজের নিয়ন্ত্রণ",
-  "taskControlsHint": "বর্তমান ধাপের পরে এটি সামলানো হবে।",
+  "taskControlsHint": "বর্তমান ধাপের পরে পরিচালিত হবে।",
   "taskCount": "টাস্কসমূহ: {count}",
   "taskHistory": "পরিবর্তনের ইতিহাস",
   "taskPrompt": "টাস্ক লেখার জন্য নির্দেশনা",

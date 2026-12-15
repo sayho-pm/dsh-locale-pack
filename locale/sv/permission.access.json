@@ -9,6 +9,6 @@
   "preset.fullAccess": "Full åtkomst",
   "preset.readOnly": "Skrivskyddad",
   "preset.workspaceWrite": "Skriv i arbetsyta",
-  "title": "Standardsessionens tillåtnader",
+  "title": "Standardsessionstillstånd",
   "unavailable": "Ogilligt"
 }

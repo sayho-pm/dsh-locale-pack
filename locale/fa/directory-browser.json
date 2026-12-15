@@ -1,15 +1,15 @@
 {
-  "browser.cancel": "لغو کردن",
-  "browser.create": "ایجاد کردن",
+  "browser.cancel": "لغو",
+  "browser.create": "ایجاد",
   "browser.createIn": "پوشه جدید در \"{name}\"",
-  "browser.editPath": "مسیر را ویرایش کردن",
+  "browser.editPath": "ویرایش مسیر",
   "browser.folderName": "نام پوشه",
   "browser.home": "خانه",
-  "browser.loading": "در حال بارگذاری…",
+  "browser.loading": "بارگذاری…",
   "browser.newFolder": "پوشه جدید",
   "browser.open": "باز کردن",
-  "browser.showHidden": "فایل‌های پنهان را نمایش دادن",
-  "browser.title": "انتخاب مسیر پوشه کاری",
-  "browser.truncated": "تعداد پوشه‌ها برای فهرست‌بندی بیش از حد است؛ فقط بخش ابتدایی نمایش داده می‌شود.",
+  "browser.showHidden": "فایل‌های پنهان را نمایش ده",
+  "browser.title": "انتخاب مسیر فضای کاری",
+  "browser.truncated": "پوشه‌های بیش از حد برای فهرست‌بندی؛ تنها بخش آغازین نمایش داده می‌شود.",
   "browser.untitledFolder": "پوشه بدون عنوان"
 }

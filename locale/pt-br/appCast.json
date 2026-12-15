@@ -1,11 +1,11 @@
 {
-  "active": "Em funcionamento",
+  "active": "Em operação",
   "close": "Fechar {name}",
-  "failureCapture": "A visualização não pôde ser iniciada",
-  "failureDisplay": "A imagem de visualização não pôde ser exibida",
-  "failureScreenRecordingRequired": "Permitir gravação de tela para uso no computador DSH a fim de visualizar janelas",
-  "failureUnavailable": "As visualizações ao vivo não estão disponíveis neste ambiente de desktop",
+  "failureCapture": "A pré-visualização não pôde ser iniciada",
+  "failureDisplay": "A imagem de pré-visualização não pôde ser exibida",
+  "failureScreenRecordingRequired": "Permitir Gravação de Tela para Uso do Computador com DSH a fim de pré-visualizar janelas",
+  "failureUnavailable": "As pré-visualizações ao vivo não estão disponíveis neste Desktop",
   "openPermissions": "Abrir permissões",
   "retry": "Tentar novamente",
-  "title": "Seleção de aplicativo"
+  "title": "Cast da aplicação"
 }

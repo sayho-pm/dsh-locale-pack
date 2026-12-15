@@ -9,6 +9,6 @@
   "preset.fullAccess": "وصول كامل",
   "preset.readOnly": "قراءة فقط",
   "preset.workspaceWrite": "الكتابة في مساحة العمل",
-  "title": "إذن الجلسة الافتراضي",
+  "title": "صلاحية الجلسة الافتراضية",
   "unavailable": "غير متاح"
 }

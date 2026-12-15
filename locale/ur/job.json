@@ -1,7 +1,7 @@
 {
-  "hover.title.bash": "بَش کام",
-  "hover.title.other": "{kind} کام",
-  "hover.title.pwsh": "پاورشیل کام",
+  "hover.title.bash": "باش جاب",
+  "hover.title.other": "{kind} جاب",
+  "hover.title.pwsh": "پاورشیل جاب",
   "list.aria": "پس منظر کے کام",
   "output.error": "براہ راست آؤٹ پٹ سلسلہ منقطع ہو گیا: {error}",
   "output.gap": "… پہلے والا آؤٹ پٹ چھوڑ دیا گیا …",

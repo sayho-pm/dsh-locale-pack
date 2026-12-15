@@ -1,7 +1,7 @@
 {
-  "hover.title.bash": "وظيفة Bash",
-  "hover.title.other": "وظيفة {kind}",
-  "hover.title.pwsh": "وظيفة PowerShell",
+  "hover.title.bash": "مهمة Bash",
+  "hover.title.other": "{kind} مهمة",
+  "hover.title.pwsh": "مهمة PowerShell",
   "list.aria": "المهام الخلفية",
   "output.error": "انقطع دفق المخرجات المباشرة: {error}",
   "output.gap": "… تم تجاهل المخرجات السابقة …",

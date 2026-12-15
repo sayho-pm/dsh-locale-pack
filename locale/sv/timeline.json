@@ -170,7 +170,7 @@
   "showShort": "Visa",
   "taskCompleted": "Slutfört",
   "taskControls": "Arbetskontroller",
-  "taskControlsHint": "Hanteras efter den nuvarande steget.",
+  "taskControlsHint": "Hanteras efter den aktuella steget.",
   "taskCount": "Uppgifter: {count}",
   "taskHistory": "Ändringshistorik",
   "taskPrompt": "Riktlinjer för att skriva uppgifter",

@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(cwd yok)",
   "crumb.root": "Çalışma alanı",
-  "drop.reference": "Bu oturumu referans alın",
-  "drop.referenceFailed": "Bu oturumu referans alınamadı. Tekrar deneyin.",
+  "drop.reference": "Bu oturuma atıf yap",
+  "drop.referenceFailed": "Bu oturuma atıf yapılamadı. Tekrar dene.",
   "fileOpen.close": "Kapat",
   "fileOpen.failed": "“{path}” dosyası açılamadı. Tekrar deneyin veya bu mesajı kapatın.",
   "fileOpen.retry": "Yeniden deneyin",

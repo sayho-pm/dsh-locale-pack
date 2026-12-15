@@ -14,7 +14,7 @@
   "duration.seconds": "{seconds}s",
   "duration.years": "~{years}y",
   "duration.yearsMonths": "~{years}y {months}mo",
-  "hover.from": "ماخذ: {path}",
+  "hover.from": "سے: {path}",
   "hover.name": "نام: {name}",
   "load.error": "ذیلی ایجنٹس لوڈ کرنے میں ناکام",
   "load.idle": "زیریں ایجنٹس لوڈ نہیں ہوئے",

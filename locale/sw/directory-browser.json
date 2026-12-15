@@ -1,15 +1,15 @@
 {
-  "browser.cancel": "Kutolea",
-  "browser.create": "Kuunda",
-  "browser.createIn": "Folderi mpya katika \"{name}\"",
-  "browser.editPath": "Andika njia",
-  "browser.folderName": "Jina la folderi",
+  "browser.cancel": "Ghairi",
+  "browser.create": "Unda",
+  "browser.createIn": "Folda mpya katika \"{name}\"",
+  "browser.editPath": "Hariri njia",
+  "browser.folderName": "Jina la folda",
   "browser.home": "Nyumbani",
-  "browser.loading": "Kutumia…",
-  "browser.newFolder": "Folderi mpya",
+  "browser.loading": "Inapakia…",
+  "browser.newFolder": "Folda mpya",
   "browser.open": "Fungua",
-  "browser.showHidden": "Onyesha faili zilizokufunga",
-  "browser.title": "Chagua mkao wa eneo la kazi",
-  "browser.truncated": "Kuna makao mengi sana kwa kuonyesha; tu kuanza tu inaonyeshwa.",
-  "browser.untitledFolder": "Folderi isiyo na jina"
+  "browser.showHidden": "Onyesha mafaili yaliyofichwa",
+  "browser.title": "Chagua Saraka ya Nafasi ya Kazi",
+  "browser.truncated": "Saraka nyingi mno kuorodheshwa; mwanzo pekee unaonyeshwa.",
+  "browser.untitledFolder": "Folda bila jina"
 }

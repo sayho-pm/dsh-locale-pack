@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(hakuna cwd)",
   "crumb.root": "Eneo la kazi",
-  "drop.reference": "Tazama mchakato huu kama marejeleo",
-  "drop.referenceFailed": "Hakufai kuzingatia mchakato huu kama marejeleo. Jaribu tena.",
+  "drop.reference": "Rejelea kipindi hiki",
+  "drop.referenceFailed": "Imeshindwa kurejelea kipindi hiki. Jaribu tena.",
   "fileOpen.close": "Funga",
   "fileOpen.failed": "Imeshindikana kufungua “{path}”. Jaribu tena au funga ujumbe huu.",
   "fileOpen.retry": "Jaribu tena",

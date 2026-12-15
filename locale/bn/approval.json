@@ -4,7 +4,7 @@
   "detail.aria": "অনুমোদনের বিবরণ",
   "escalation": "টুল {toolName} বিশেষ অনুমতি নিয়ে চালানোর অনুরোধ করছে",
   "reject": "প্রত্যাখ্যান করুন",
-  "rememberChoice": "আমার নির্বাচন মনে রাখুন",
-  "rememberChoiceForApp": "এই অ্যাপের জন্য আমার নির্বাচন মনে রাখুন",
+  "rememberChoice": "আমার পছন্দ মনে রাখুন",
+  "rememberChoiceForApp": "এই অ্যাপের জন্য আমার পছন্দ মনে রাখুন",
   "waiting": "অনুমোদনের অপেক্ষায়"
 }

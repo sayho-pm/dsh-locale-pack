@@ -1,7 +1,7 @@
 {
-  "hover.title.bash": "Tarefa Bash",
-  "hover.title.other": "Tarefa {kind}",
-  "hover.title.pwsh": "Tarefa PowerShell",
+  "hover.title.bash": "Job do Bash",
+  "hover.title.other": "{kind} job",
+  "hover.title.pwsh": "Job do PowerShell",
   "list.aria": "Tarefas em segundo plano",
   "output.error": "fluxo de saída ao vivo interrompido: {error}",
   "output.gap": "… saída anterior descartada …",

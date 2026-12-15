@@ -1,6 +1,6 @@
 {
   "hover.title.bash": "کار Bash",
-  "hover.title.other": "کار {kind}",
+  "hover.title.other": "{kind} کار",
   "hover.title.pwsh": "کار PowerShell",
   "list.aria": "کارهای پس‌زمینه",
   "output.error": "جریان خروجی زنده قطع شد: {error}",

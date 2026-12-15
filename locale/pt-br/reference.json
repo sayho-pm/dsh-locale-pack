@@ -1,8 +1,8 @@
 {
   "candidate.noCwd": "(sem cwd)",
   "crumb.root": "Espaço de trabalho",
-  "drop.reference": "Faça referência a esta sessão",
-  "drop.referenceFailed": "Não foi possível fazer referência a esta sessão. Tente novamente.",
+  "drop.reference": "Referenciar esta sessão",
+  "drop.referenceFailed": "Não foi possível referenciar esta sessão. Tente novamente.",
   "fileOpen.close": "Fechar",
   "fileOpen.failed": "Não foi possível abrir “{path}”. Tente novamente ou feche esta mensagem.",
   "fileOpen.retry": "Tentar novamente",

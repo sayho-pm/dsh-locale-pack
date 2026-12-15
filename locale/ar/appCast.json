@@ -1,11 +1,11 @@
 {
-  "active": "يعمل",
-  "close": "إغلاق {name}",
-  "failureCapture": "لم يتمكن عرض التخيل من البدء",
-  "failureDisplay": "لم يتسن عرض صورة المعاينة",
-  "failureScreenRecordingRequired": "السماح بتسجيل الشاشة لاستخدام جهاز DSH من أجل عرض نوافذ مسبقًا",
-  "failureUnavailable": "لا تتوفر عروض التخيل المباشرة في هذا السطح المكتبي",
-  "openPermissions": "فتح الصلاحيات",
-  "retry": "إعادة المحاولة",
-  "title": "تشكيل التطبيق"
+  "active": "جارٍ التشغيل",
+  "close": "أغلق {name}",
+  "failureCapture": "لم تتمكن المعاينة من البدء",
+  "failureDisplay": "لم يتسنّ عرض صورة المعاينة",
+  "failureScreenRecordingRequired": "سمح بتسجيل الشاشة لاستخدام DSH على الكمبيوتر لمعاينة النوافذ",
+  "failureUnavailable": "المعاينات المباشرة غير متاحة في سطح المكتب هذا",
+  "openPermissions": "افتح الصلاحيات",
+  "retry": "أعد المحاولة",
+  "title": "تجميع التطبيق"
 }
