@@ -70,6 +70,31 @@ function replaceAll(text, from, to) {
 }
 
 const files = readdirSync(root).filter((f) => /^README(\.[\w-]+)?\.md$/.test(f));
+
+// 언어 바(맨 위 <p align="right">)는 각 파일에서 자기 언어가 굵게 표시되고 자기 파일로
+// 링크가 걸리지 않아야 한다. README.md를 복사해 만든 파일에서 이 부분을 안 고치면
+// 들어가도 위쪽 바가 영어로 남는다.
+const NAV_LABELS = {
+  'README.md': 'English',
+  'README.ko.md': '한국어',
+  'README.zh-TW.md': '繁體中文',
+  'README.id.md': 'Bahasa Indonesia',
+  'README.vi.md': 'Tiếng Việt',
+  'README.tr.md': 'Türkçe',
+};
+
+function navProblems(file, text) {
+  const want = NAV_LABELS[file];
+  if (!want) return [];
+  const block = (text.match(/<p align="right">[\s\S]*?<\/p>/) || [''])[0];
+  if (!block) return ['언어 바 없음'];
+  const out = [];
+  const strong = (block.match(/<strong>([^<]*)<\/strong>/) || [])[1];
+  if (strong !== want) out.push(`언어 바 자기 표시 "${strong || '없음'}" (기대 "${want}")`);
+  if (file !== 'README.md' && block.includes(`href="${file}"`)) out.push('언어 바에 자기 파일 링크');
+  return out;
+}
+
 let stale = 0;
 
 for (const file of files) {
@@ -87,10 +112,12 @@ for (const file of files) {
   // 확인한다. 본문에 어떤 낡은 값이 있을지는 도구가 알 수 없으므로 '현행 값이 실제로
   // 들어 있는가'만 검사한다.
   const bodyMissing = [facts.keys, facts.entries, facts.dsh].filter((v) => !text.includes(v));
-  if (!diffs.length && !bodyMissing.length) continue;
+  const nav = navProblems(file, text);
+  if (!diffs.length && !bodyMissing.length && !nav.length) continue;
 
   const report = [...diffs.map((k) => `${k} ${old[k]} → ${facts[k]}`),
-                 ...bodyMissing.map((v) => `본문에 ${v} 없음`)];
+                 ...bodyMissing.map((v) => `본문에 ${v} 없음`),
+                 ...nav];
   if (check) {
     console.log(`${file}: ${report.join(', ')}`);
     stale += 1;

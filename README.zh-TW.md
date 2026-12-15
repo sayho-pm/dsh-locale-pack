@@ -1,6 +1,6 @@
 # dsh-locale-pack
 
-<p align="right"><strong>English</strong> | <a href="README.ko.md">한국어</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="README.id.md">Bahasa Indonesia</a> | <a href="README.vi.md">Tiếng Việt</a> | <a href="README.tr.md">Türkçe</a></p>
+<p align="right"><a href="README.md">English</a> | <a href="README.ko.md">한국어</a> | <strong>繁體中文</strong> | <a href="README.id.md">Bahasa Indonesia</a> | <a href="README.vi.md">Tiếng Việt</a> | <a href="README.tr.md">Türkçe</a></p>
 
 <p align="center"><img src="docs/pack-overview.png" alt="dsh-locale-pack overview: 23 language dictionaries, 128,754 translated entries, DeepSeek Harness 0.3.0-rc.2, the supported languages, and the git clone install command" width="100%"></p>
 
