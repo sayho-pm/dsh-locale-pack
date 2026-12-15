@@ -131,6 +131,7 @@
   "loadOlder.done": "Begin van de geschiedenis bereikt",
   "loadOlder.failed": "Laden is mislukt, probeer opnieuw",
   "loadOlder.loading": "Eerder laden in uitvoering…",
+  "options.toggle": "Opties weergeven",
   "partial": "Er zijn {count} oproepen aan het hulpprogramma nog zonder resultaat; dit is de ondergrens van de bekende tijd",
   "state.aborted": "onafgemaakt",
   "state.aborted.title": "De stap is afgesloten zonder een afgeronde reactie (meestal geannuleerd of mislukt)",

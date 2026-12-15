@@ -1,0 +1,23 @@
+{
+  "all": "Seleziona tutte le corrispondenze",
+  "close": "Chiudi la ricerca",
+  "copied": "Copiato",
+  "copy": "Copiare",
+  "copyFailed": "La copia è fallita. Provare di nuovo.",
+  "currentMatch": "Corrispondenza attuale",
+  "editor": "Code",
+  "find": "Cercare",
+  "highlightFailed": "Non è stato possibile caricare l’highlighting della sintassi.",
+  "loading": "Si sta elaborando il documento...",
+  "matchCase": "Corrispondenza casuale",
+  "next": "Successivo",
+  "onLine": "Online",
+  "partial": "La ricerca include solo i contenuti caricati",
+  "previous": "Precedente",
+  "regexp": "Espressione regolare",
+  "search": "Cercare nel file",
+  "selectionLimited": "Sono stati selezionati solo i primi {count} risultati.",
+  "settings.error": "Non è stato possibile salvare questa impostazione. Provare di nuovo.",
+  "settings.title": "Abilita la visualizzazione preliminare dei nuovi file",
+  "wholeWord": "Parola intera"
+}

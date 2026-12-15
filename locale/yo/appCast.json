@@ -1,0 +1,11 @@
+{
+  "active": "Iṣẹlẹ",
+  "close": "Ṣe ọjọọ {name}",
+  "failureCapture": "Awọn ọkọlọlú kò le ṣe awọn iṣẹlẹ",
+  "failureDisplay": "Ile-ẹjọ ọja ọja bá kò tún sọ",
+  "failureScreenRecordingRequired": "Aje ọjọọ enkọweta ekran fun DSH Computer Use lati ṣe awọn ọkọlọlú",
+  "failureUnavailable": "Awọn ọkọlọlú lọwọ lọwọ kò tọ ni Desktop naa",
+  "openPermissions": "Ṣe ọjọọ ẹjọ",
+  "retry": "Tẹlẹfún",
+  "title": "Ijọba ọja"
+}

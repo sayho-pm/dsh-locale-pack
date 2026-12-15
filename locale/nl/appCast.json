@@ -1,0 +1,11 @@
+{
+  "active": "In gebruik",
+  "close": "Sluiten {name}",
+  "failureCapture": "De preview kon niet worden gestart",
+  "failureDisplay": "De voorbeeldafbeelding kon niet worden weergegeven",
+  "failureScreenRecordingRequired": "Stem toestemming voor schermschrijving in om vensters van DSH Computer Use te bekijken",
+  "failureUnavailable": "Live previews zijn niet beschikbaar in deze Desktop",
+  "openPermissions": "Openen toestemmingen",
+  "retry": "Opnieuw proberen",
+  "title": "Toepassingscast"
+}

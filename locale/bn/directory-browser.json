@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "বাতিল করুন",
+  "browser.create": "তৈরি করুন",
+  "browser.createIn": "{name} এ নতুন ফোল্ডার তৈরি করুন",
+  "browser.editPath": "পথ সংশোধন করুন",
+  "browser.folderName": "ফোল্ডারের নাম",
+  "browser.home": "হোম",
+  "browser.loading": "লোডিং…",
+  "browser.newFolder": "নতুন ফোল্ডার",
+  "browser.open": "খুলুন",
+  "browser.showHidden": "লুকানো ফাইলগুলো দেখান",
+  "browser.title": "ওয়ার্কস্পেস ডিরেক্টরি নির্বাচন করুন",
+  "browser.truncated": "তালিকাভুক্ত করার জন্য খুব বেশি ফোল্ডার রয়েছে; শুধুমাত্র শুরুর অংশটি দেখানো হচ্ছে।",
+  "browser.untitledFolder": "শিরোনামহীন ফোল্ডার"
+}

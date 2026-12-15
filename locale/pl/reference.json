@@ -1,6 +1,8 @@
 {
   "candidate.noCwd": "(brak cwd)",
   "crumb.root": "Obszar roboczy",
+  "drop.reference": "Odwołaj się do tej sesji",
+  "drop.referenceFailed": "Nie udało się odwołać się do tej sesji. Spróbuj ponownie.",
   "fileOpen.close": "Zamknij",
   "fileOpen.failed": "Nie udało się otworzyć „{path}”. Spróbuj ponownie albo zamknij to powiadomienie.",
   "fileOpen.retry": "Spróbuj ponownie",

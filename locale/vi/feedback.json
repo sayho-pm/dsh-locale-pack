@@ -16,7 +16,6 @@
   "dialog.title": "Gửi phản hồi",
   "error.conflict": "Phản hồi này đã thay đổi ở nơi khác; trạng thái mới nhất đang hiển thị",
   "error.generic": "Không thể lưu phản hồi",
-  "error.load": "Không thể tải phản hồi",
   "error.noteTooLarge": "Mô tả quá dài; hãy rút ngắn rồi gửi lại",
   "toast.recorded": "Cảm ơn bạn đã gửi phản hồi"
 }

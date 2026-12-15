@@ -1,14 +1,14 @@
 {
-  "confirm.acknowledge": "위험을 이해했으며 계속합니다",
-  "confirm.cancel": "취소",
-  "confirm.description": "완전한 접근 권한을 가지면 새로운 세션에서 확인 단계를 줄이고 민감한 작업이나 파일 변경 혹은 외부 명령과 같은 다양한 작업을 직접 수행할 수 있습니다. 후속 작업들을 신뢰할 때에만 이 기능을 사용해 주십시오.",
-  "confirm.enable": "전체 액세스 켜기",
-  "confirm.title": "전체 액세스를 켤까요?",
-  "description": "새로운 세션에 적용할 기본 권한 모드를 선택해 주십시오",
-  "loading": "로딩 중",
-  "preset.fullAccess": "전체 액세스",
-  "preset.readOnly": "읽기 전용",
-  "preset.workspaceWrite": "워크스페이스 쓰기",
-  "title": "권한",
-  "unavailable": "사용할 수 없음"
+ "confirm.acknowledge": "위험을 이해했으며 계속합니다",
+ "confirm.cancel": "취소",
+ "confirm.description": "완전한 접근 권한을 가지면 새로운 세션에서 확인 단계를 줄이고 민감한 작업이나 파일 변경 혹은 외부 명령과 같은 다양한 작업을 직접 수행할 수 있습니다. 후속 작업들을 신뢰할 때에만 이 기능을 사용해 주십시오.",
+ "confirm.enable": "전체 액세스 켜기",
+ "confirm.title": "전체 액세스를 켤까요?",
+ "description": "새로운 세션에 적용할 기본 권한 모드를 선택해 주십시오",
+ "loading": "로딩 중",
+ "preset.fullAccess": "전체 액세스",
+ "preset.readOnly": "읽기 전용",
+ "preset.workspaceWrite": "워크스페이스 쓰기",
+ "title": "기본 세션 권한 설정",
+ "unavailable": "사용할 수 없음"
 }

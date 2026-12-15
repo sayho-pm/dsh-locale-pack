@@ -1,0 +1,15 @@
+{
+ "browser.cancel": "취소",
+ "browser.create": "만들기",
+ "browser.createIn": "{name}에 새 폴더 생성",
+ "browser.editPath": "경로 수정",
+ "browser.folderName": "폴더 이름",
+ "browser.home": "홈",
+ "browser.loading": "로딩 중…",
+ "browser.newFolder": "새 폴더",
+ "browser.open": "열기",
+ "browser.showHidden": "숨겨진 파일 표시",
+ "browser.title": "작업 공간 디렉터리 선택",
+ "browser.truncated": "표시할 폴더가 너무 많아서 처음 부분만 보입니다.",
+ "browser.untitledFolder": "제목이 없는 폴더"
+}

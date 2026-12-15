@@ -131,6 +131,7 @@
   "loadOlder.done": "Am ajuns la începutul istoricului",
   "loadOlder.failed": "Încărcarea a eșuat, reîncerca",
   "loadOlder.loading": "Se încarcă datele mai vechi…",
+  "options.toggle": "Afișare opțiuni",
   "partial": "Au fost făcute {count} apeluri la instrumente fără rezultat până acum; acesta este limita inferioară a timpului cunoscut",
   "state.aborted": "necrezut",
   "state.aborted.title": "Pasul a fost închis fără un răspuns cert, de obicei pentru că a fost anulat sau a eșuat",

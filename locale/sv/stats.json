@@ -131,6 +131,7 @@
   "loadOlder.done": "Historikens början har nåts",
   "loadOlder.failed": "Laddningen misslyckades, försök igen",
   "loadOlder.loading": "Laddning av tidigare data…",
+  "options.toggle": "Visa alternativ",
   "partial": "{count} verktygsanrop har ännu inget resultat; detta är den lägsta tidsgränsen som känd är",
   "state.aborted": "oklart",
   "state.aborted.title": "Stegen stängdes utan ett klart svar (vanligtvis ställts in eller misslyckades)",

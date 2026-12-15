@@ -9,6 +9,6 @@
   "preset.fullAccess": "Повний доступ",
   "preset.readOnly": "Лише читання",
   "preset.workspaceWrite": "Запис у робочу область",
-  "title": "Дозволи",
+  "title": "Дозволи стандартної сесії",
   "unavailable": "Недоступно"
 }

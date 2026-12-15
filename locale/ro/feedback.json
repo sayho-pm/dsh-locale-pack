@@ -16,7 +16,6 @@
   "dialog.title": "Trimite feedback",
   "error.conflict": "Acest feedback a fost modificat în altă parte; este afișată cea mai recentă stare",
   "error.generic": "Feedbackul nu a putut fi salvat",
-  "error.load": "Feedbackul nu a putut fi încărcat",
   "error.noteTooLarge": "Descrierea este prea lungă; scurteaz-o și trimite din nou",
   "toast.recorded": "Mulțumim pentru feedback"
 }

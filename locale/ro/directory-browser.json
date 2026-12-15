@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Anulează",
+  "browser.create": "Crea",
+  "browser.createIn": "Folder nou în \"{name}\"",
+  "browser.editPath": "Editează calea",
+  "browser.folderName": "Numele folderului",
+  "browser.home": "Acasă",
+  "browser.loading": "Se încarcă…",
+  "browser.newFolder": "Folder nou",
+  "browser.open": "Deschide",
+  "browser.showHidden": "Afișează fișierele ascunse",
+  "browser.title": "Selecta directorul spațiului de lucru",
+  "browser.truncated": "Există prea multe foldere pentru a fi listate; se afișează doar partea de start.",
+  "browser.untitledFolder": "Folder fără nume"
+}

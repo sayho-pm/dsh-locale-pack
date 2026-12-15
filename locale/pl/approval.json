@@ -1,9 +1,10 @@
 {
   "allow": "Zezwolić",
-  "allowAlways": "Zawsze zezwolić",
   "allowOnce": "Zezwól raz",
   "detail.aria": "Szczegóły zatwierdzenia",
   "escalation": "Narzędzie {toolName} prosi o uprzywilejowane wykonanie",
   "reject": "Odrzuć",
+  "rememberChoice": "Zapamiętaj moją decyzję",
+  "rememberChoiceForApp": "Zapamiętaj moją decyzję dla tej aplikacji",
   "waiting": "Oczekiwanie na zatwierdzenie"
 }

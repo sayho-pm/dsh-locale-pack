@@ -1,0 +1,11 @@
+{
+  "active": "Berjalan",
+  "close": "Tutup {name}",
+  "failureCapture": "Pratinjau tidak dapat dimulai",
+  "failureDisplay": "Gambar pratinjau tidak dapat ditampilkan",
+  "failureScreenRecordingRequired": "Izinkan Perekaman Layar untuk Penggunaan DSH agar dapat melihat pratinjau jendela",
+  "failureUnavailable": "Pratinjau langsung tidak tersedia di Desktop ini",
+  "openPermissions": "Buka izin",
+  "retry": "Coba lagi",
+  "title": "Pemilihan aplikasi"
+}

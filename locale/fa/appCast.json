@@ -1,0 +1,11 @@
+{
+  "active": "کارکردن",
+  "close": "بستن {name}",
+  "failureCapture": "نتوانست مشاهده اولیه را راه‌اندازی کند",
+  "failureDisplay": "تصویر نمایش اولیه قابل نمایش نبود",
+  "failureScreenRecordingRequired": "اجازه ضبط صفحه نمایش برای استفاده از DSH Computer جهت مشاهده اولیه پنجره‌ها را فراهم کنید",
+  "failureUnavailable": "مشاهده‌های زنده در این دسکتاپ در دسترس نیستند",
+  "openPermissions": "باز کردن مجوزها",
+  "retry": "تلاش مجدد",
+  "title": "گروه برنامه‌ها"
+}

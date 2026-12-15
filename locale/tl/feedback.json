@@ -16,7 +16,6 @@
   "dialog.title": "Isumite ang puna",
   "error.conflict": "Nagbago ang punang ito sa ibang lugar; ipinapakita ang pinakabagong estado",
   "error.generic": "Hindi ma-save ang puna",
-  "error.load": "Hindi ma-load ang puna",
   "error.noteTooLarge": "Masyadong mahaba ang paglalarawan; paikliin ito at isumite muli",
   "toast.recorded": "Salamat sa iyong puna"
 }

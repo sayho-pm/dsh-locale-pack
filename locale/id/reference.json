@@ -1,6 +1,8 @@
 {
   "candidate.noCwd": "(tanpa cwd)",
   "crumb.root": "Ruang kerja",
+  "drop.reference": "Referensikan sesi ini",
+  "drop.referenceFailed": "Tidak dapat merujuk pada sesi ini. Cobalah lagi.",
   "fileOpen.close": "Tutup",
   "fileOpen.failed": "Tidak dapat membuka \"{path}\". Cobalah lagi atau tutup pesan ini.",
   "fileOpen.retry": "Coba lagi",

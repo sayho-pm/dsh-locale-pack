@@ -1,0 +1,11 @@
+{
+  "active": "פועל",
+  "close": "לסגור {name}",
+  "failureCapture": "לא ניתן היה להתחיל את ההצגה",
+  "failureDisplay": "לא ניתן היה להציג את התמונה של התצוגה המקדימה",
+  "failureScreenRecordingRequired": "אפשרו הקלטת מסך לשימוש במחשב DSH כדי לצפות בחלונות",
+  "failureUnavailable": "הצגות חיות אינן זמינות במחשב השולחני הזה",
+  "openPermissions": "לפתוח רשאויות",
+  "retry": "לנסות שוב",
+  "title": "הצגת היישום"
+}

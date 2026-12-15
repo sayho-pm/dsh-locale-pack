@@ -1,0 +1,23 @@
+{
+  "all": "Wybrać wszystkie dopasowania",
+  "close": "Zamknąć wyszukiwanie",
+  "copied": "Zostało skopiowane",
+  "copy": "Skopiuj",
+  "copyFailed": "Nie udało się skopiować. Spróbuj ponownie.",
+  "currentMatch": "Obecne dopasowanie",
+  "editor": "Kod",
+  "find": "Znajdź",
+  "highlightFailed": "Wyróżnianie składni nie udało się załadować.",
+  "loading": "Przetwarzanie dokumentu...",
+  "matchCase": "Dopasowanie wielkości liter",
+  "next": "Następny",
+  "onLine": "W trybie online",
+  "partial": "Szukanie obejmuje tylko załadowany treść",
+  "previous": "Poprzedni",
+  "regexp": "Wyrażenie regularne",
+  "search": "Znajdź w pliku",
+  "selectionLimited": "Wybrano tylko pierwsze {count} wyników.",
+  "settings.error": "Nie udało się zapisać tej ustawienia. Spróbuj ponownie.",
+  "settings.title": "Włącz przeglądanie nowych plików",
+  "wholeWord": "Całe słowo"
+}

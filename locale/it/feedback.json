@@ -16,7 +16,6 @@
   "dialog.title": "Invia feedback",
   "error.conflict": "Questo feedback è stato modificato altrove; viene mostrato lo stato più recente",
   "error.generic": "Impossibile salvare il feedback",
-  "error.load": "Impossibile caricare il feedback",
   "error.noteTooLarge": "La descrizione è troppo lunga; abbreviala e inviala di nuovo",
   "toast.recorded": "Grazie per il feedback"
 }

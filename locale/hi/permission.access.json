@@ -9,6 +9,6 @@
   "preset.fullAccess": "पूर्ण पहुंच",
   "preset.readOnly": "केवल पढ़ें",
   "preset.workspaceWrite": "कार्यक्षेत्र में लिखें",
-  "title": "अनुमति",
+  "title": "डिफ़ॉल्ट सत्र अनुमति",
   "unavailable": "उपलब्ध नहीं"
 }

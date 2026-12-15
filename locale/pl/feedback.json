@@ -16,7 +16,6 @@
   "dialog.title": "Prześlij opinię",
   "error.conflict": "Ta opinia została zmieniona w innym miejscu; wyświetlono najnowszy stan",
   "error.generic": "Nie można zapisać opinii",
-  "error.load": "Nie można wczytać opinii",
   "error.noteTooLarge": "Opis jest zbyt długi; skróć go i prześlij ponownie",
   "toast.recorded": "Dziękujemy za opinię"
 }

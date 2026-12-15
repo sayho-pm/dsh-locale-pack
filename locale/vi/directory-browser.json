@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Hủy",
+  "browser.create": "Tạo",
+  "browser.createIn": "Tạo thư mục mới trong \"{name}\"",
+  "browser.editPath": "Chỉnh sửa đường dẫn",
+  "browser.folderName": "Tên thư mục",
+  "browser.home": "Trang chủ",
+  "browser.loading": "Đang tải…",
+  "browser.newFolder": "Thư mục mới",
+  "browser.open": "Mở",
+  "browser.showHidden": "Hiển thị các tệp ẩn",
+  "browser.title": "Chọn thư mục không gian làm việc",
+  "browser.truncated": "Có quá nhiều thư mục để liệt kê; chỉ hiển thị phần đầu thôi.",
+  "browser.untitledFolder": "Thư mục chưa đặt tên"
+}

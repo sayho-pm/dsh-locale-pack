@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Annulla",
+  "browser.create": "Crea",
+  "browser.createIn": "Nuova cartella in \"{name}\"",
+  "browser.editPath": "Modifica percorso",
+  "browser.folderName": "Nome della cartella",
+  "browser.home": "Inizio",
+  "browser.loading": "In carico…",
+  "browser.newFolder": "Nuova cartella",
+  "browser.open": "Apri",
+  "browser.showHidden": "Mostra file nascosti",
+  "browser.title": "Seleziona la directory del workspace",
+  "browser.truncated": "Ci sono troppi folder da elencare; viene mostrata solo la parte iniziale.",
+  "browser.untitledFolder": "Cartella senza nome"
+}

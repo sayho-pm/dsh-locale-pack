@@ -16,7 +16,6 @@
   "dialog.title": "Geri bildirim gönder",
   "error.conflict": "Bu geri bildirim başka bir yerde değişti; en son durum gösteriliyor",
   "error.generic": "Geri bildirim kaydedilemedi",
-  "error.load": "Geri bildirim yüklenemedi",
   "error.noteTooLarge": "Açıklama çok uzun; kısaltıp yeniden gönderin",
   "toast.recorded": "Geri bildiriminiz için teşekkürler"
 }

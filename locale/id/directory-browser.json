@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Batal",
+  "browser.create": "Buat",
+  "browser.createIn": "Buat folder baru di \"{name}\"",
+  "browser.editPath": "Ubah jalur",
+  "browser.folderName": "Nama folder",
+  "browser.home": "Rumah",
+  "browser.loading": "Memuat…",
+  "browser.newFolder": "Folder baru",
+  "browser.open": "Buka",
+  "browser.showHidden": "Tampilkan file tersembunyi",
+  "browser.title": "Pilih direktori workspace",
+  "browser.truncated": "Terlalu banyak folder untuk ditampilkan; hanya bagian awal yang ditunjukkan.",
+  "browser.untitledFolder": "Folder tanpa judul"
+}

@@ -1,0 +1,23 @@
+{
+ "all": "모든 일치 항목 선택",
+ "close": "검색 종료",
+ "copied": "복사됨",
+ "copy": "복사",
+ "copyFailed": "복사에 실패했습니다. 다시 시도해 주십시오.",
+ "currentMatch": "현재 일치 항목",
+ "editor": "코드",
+ "find": "찾기",
+ "highlightFailed": "구문 강조를 불러오지 못했습니다.",
+ "loading": "문서 렌더링 중...",
+ "matchCase": "대소문자 구분",
+ "next": "다음",
+ "onLine": "줄 번호",
+ "partial": "검색에는 로드된 내용만 포함됩니다",
+ "previous": "이전",
+ "regexp": "정규 표현식",
+ "search": "파일에서 찾기",
+ "selectionLimited": "처음 {count}개 일치 항목만 선택했습니다.",
+ "settings.error": "이 설정을 저장할 수 없습니다. 다시 시도해 주십시오",
+ "settings.title": "새 파일 미리보기 사용",
+ "wholeWord": "전체 단어"
+}

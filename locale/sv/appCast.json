@@ -1,0 +1,11 @@
+{
+  "active": "Kör",
+  "close": "Stäng {name}",
+  "failureCapture": "Förhandsvisningen kunde inte startas",
+  "failureDisplay": "Förhandsvisningen av bilden kunde inte visas",
+  "failureScreenRecordingRequired": "Låt skärminspelning för DSH Computer Use för att visa fönster i förhandsvisning",
+  "failureUnavailable": "Livsaktiga förhandsvisningar är otillgängliga i denna desktop",
+  "openPermissions": "Öppna tillstånd",
+  "retry": "Försök igen",
+  "title": "Applikationsomställning"
+}

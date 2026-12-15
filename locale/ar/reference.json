@@ -1,6 +1,8 @@
 {
   "candidate.noCwd": "(بدون مجلد عمل)",
   "crumb.root": "مساحة العمل",
+  "drop.reference": "استخدم هذه الجلسة كمرجع",
+  "drop.referenceFailed": "لم يتسنى استخدام هذه الجلسة كمرجع. جرب مرة أخرى.",
   "fileOpen.close": "إغلاق",
   "fileOpen.failed": "لم يتسن فتح “{path}”. جرب مرة أخرى أو أغلق هذه الرسالة.",
   "fileOpen.retry": "إعادة المحاولة",

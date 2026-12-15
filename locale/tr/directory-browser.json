@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "İptal",
+  "browser.create": "Oluştur",
+  "browser.createIn": "{name} içinde yeni klasör",
+  "browser.editPath": "Yolu düzenle",
+  "browser.folderName": "Klasör adı",
+  "browser.home": "Ana Sayfa",
+  "browser.loading": "Yükleme devam ediyor…",
+  "browser.newFolder": "Yeni klasör",
+  "browser.open": "Aç",
+  "browser.showHidden": "Gizli dosyaları göster",
+  "browser.title": "İş Alanı Klasörünü Seçin",
+  "browser.truncated": "Listelenmesi gereken çok fazla klasör var; sadece baş kısmı gösteriliyor.",
+  "browser.untitledFolder": "Başlık olmayan klasör"
+}

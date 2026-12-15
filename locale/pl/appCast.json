@@ -1,0 +1,11 @@
+{
+  "active": "Działa",
+  "close": "Zamknąć {name}",
+  "failureCapture": "Nie udało się uruchomić przeglądu",
+  "failureDisplay": "Nie udało się wyświetlić obrazka w przeglądarce",
+  "failureScreenRecordingRequired": "Zezwalaj na nagrywanie ekranu podczas używania DSH w celu przeglądania okien",
+  "failureUnavailable": "Przeglądy na żywo nie są dostępne w tej wersji aplikacji",
+  "openPermissions": "Utwórz uprawnienia",
+  "retry": "Spróbuj ponownie",
+  "title": "Zestaw aplikacji"
+}

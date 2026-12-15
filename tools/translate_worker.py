@@ -92,12 +92,12 @@ NATIVE = {
 }
 
 CHAIN = [
-    # (엔드포인트, 키 변수, 모델, 프로토콜) — OpenCode Go의 Muse Spark 계열은
-    # chat/completions을 거부하고 Responses API만 받는다(ModelProtocolUnsupported).
-    ("opencode-go", "https://opencode.ai/zen/go/v1/responses", "OPENCODE_GO_3WK_API_KEY", "muse-spark-1.3-contributor", "responses"),
+    # 클라우드 사슬은 전부 commandcode 한 곳으로 모은다(2026-12). opencode-go에 있던
+    # 같은 모델을 이름 그대로 옮겼고, muse-spark 계열은 추론 모델이라 max_tokens를
+    # 크게 잡아야 content가 빈다.
     ("commandcode", "https://api.commandcode.ai/provider/v1/chat/completions", "COMMANDCODE_API_KEY", "meta/muse-spark-1.3-contributor", "chat"),
-    ("opencode-go", "https://opencode.ai/zen/go/v1/responses", "OPENCODE_GO_3WK_API_KEY", "muse-spark-1.2-contributor", "responses"),
-    ("opencode-go", "https://opencode.ai/zen/go/v1/chat/completions", "OPENCODE_GO_3WK_API_KEY", "mimo-v2.6-pro", "chat"),
+    ("commandcode", "https://api.commandcode.ai/provider/v1/chat/completions", "COMMANDCODE_API_KEY", "meta/muse-spark-1.2-contributor", "chat"),
+    ("commandcode", "https://api.commandcode.ai/provider/v1/chat/completions", "COMMANDCODE_API_KEY", "xiaomi/mimo-v2.6-pro", "chat"),
 ]
 
 BATCH = 25  # --batch 로 바꿀 수 있다

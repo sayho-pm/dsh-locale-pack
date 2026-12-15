@@ -16,7 +16,6 @@
   "dialog.title": "Kirim masukan",
   "error.conflict": "Masukan ini diubah di tempat lain; status terbaru ditampilkan",
   "error.generic": "Tidak dapat menyimpan masukan",
-  "error.load": "Tidak dapat memuat masukan",
   "error.noteTooLarge": "Deskripsi terlalu panjang; persingkat lalu kirim ulang",
   "toast.recorded": "Terima kasih atas masukan Anda"
 }

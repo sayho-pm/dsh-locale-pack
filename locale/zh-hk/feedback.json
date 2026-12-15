@@ -16,7 +16,6 @@
   "dialog.title": "提交意見回饋",
   "error.conflict": "此意見回饋已於其他地方變更；現正顯示最新狀態",
   "error.generic": "無法儲存意見回饋",
-  "error.load": "無法載入意見回饋",
   "error.noteTooLarge": "描述太長；請縮短後再提交",
   "toast.recorded": "多謝你的意見回饋"
 }

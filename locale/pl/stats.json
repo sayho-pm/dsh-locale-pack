@@ -131,6 +131,7 @@
   "loadOlder.done": "Osiągnięto początek historii",
   "loadOlder.failed": "Ładowanie nie powiodło się, spróbuj ponownie",
   "loadOlder.loading": "Ładowanie wcześniejszych danych trwa…",
+  "options.toggle": "Wyświetl opcje",
   "partial": "{count} wywołań narzędzia nie ma jeszcze wyniku; to jest dolna granica znanej liczby czasu",
   "state.aborted": "niezakończone",
   "state.aborted.title": "Krok został zamknięty bez ostatecznej odpowiedzi (zwykle został anulowany lub nie powiódł się)",

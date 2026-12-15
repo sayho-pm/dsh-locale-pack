@@ -1,0 +1,23 @@
+{
+  "all": "Chagua vyote vya ujumbe",
+  "close": "Funga utafutaji",
+  "copied": "Kimepigwa",
+  "copy": "Kupiga",
+  "copyFailed": "Kupiga kimechukua. Jaribu tena.",
+  "currentMatch": "Ujumbe wa sasa",
+  "editor": "Kodi",
+  "find": "Kutafuta",
+  "highlightFailed": "Uchunguzi wa muundo usiwezi kuchukuliwa.",
+  "loading": "Kutengeneza dokumenti...",
+  "matchCase": "Uanishana wa herufi",
+  "next": "Kesha",
+  "onLine": "Imechukua mtandao",
+  "partial": "Uchunguzi unajumuisha maudhui yaliyochukuliwa tu",
+  "previous": "Mwaka wa awali",
+  "regexp": "Ushirika wa kawaida",
+  "search": "Kutafuta ndani ya faili",
+  "selectionLimited": "Tumechagua maudhui {count} ya kwanza tu.",
+  "settings.error": "Hakufai kuhifadhi tetu hii. Jaribu tena.",
+  "settings.title": "Fungua kuona mafaili mpya",
+  "wholeWord": "Neno kamili"
+}

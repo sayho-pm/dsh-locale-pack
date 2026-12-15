@@ -1,6 +1,8 @@
 {
   "candidate.noCwd": "(senza cwd)",
   "crumb.root": "Area di lavoro",
+  "drop.reference": "Fare riferimento a questa sessione",
+  "drop.referenceFailed": "Non è stato possibile fare riferimento a questa sessione. Provare di nuovo.",
   "fileOpen.close": "Chiudi",
   "fileOpen.failed": "Non è stato possibile aprire “{path}”. Provare di nuovo o chiudere questo messaggio.",
   "fileOpen.retry": "Riprova",

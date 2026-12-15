@@ -131,6 +131,7 @@
   "loadOlder.done": "Sudah mencapai awal riwayat",
   "loadOlder.failed": "Pemuatan gagal, coba lagi",
   "loadOlder.loading": "Memuat yang lebih lama sedang berlangsung…",
+  "options.toggle": "Tampilkan opsi",
   "partial": "{count} panggilan alat belum menghasilkan hasil; ini adalah batas bawah waktu yang diketahui",
   "state.aborted": "Belum selesai",
   "state.aborted.title": "Langkah ditutup tanpa jawaban yang selesai (biasanya dibatalkan atau gagal)",

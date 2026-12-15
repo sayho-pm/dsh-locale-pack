@@ -9,6 +9,6 @@
   "preset.fullAccess": "完整存取",
   "preset.readOnly": "唯讀",
   "preset.workspaceWrite": "工作區寫入",
-  "title": "權限",
+  "title": "預設會話權限",
   "unavailable": "無法使用"
 }

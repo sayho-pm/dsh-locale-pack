@@ -1,0 +1,23 @@
+{
+  "all": "Selecteer alle overeenkomsten",
+  "close": "Zoekopdracht sluiten",
+  "copied": "Is gekopieerd",
+  "copy": "Kopieer",
+  "copyFailed": "Kopieer is mislukt. Probeer het opnieuw.",
+  "currentMatch": "Huidige overeenkomst",
+  "editor": "Code",
+  "find": "Zoek",
+  "highlightFailed": "Het syntax highlighting kon niet worden geladen.",
+  "loading": "Document wordt weergegeven...",
+  "matchCase": "Overeenkomst op grootte van letters",
+  "next": "Volgende",
+  "onLine": "Online",
+  "partial": "De zoekopdracht bevat alleen geladen inhoud",
+  "previous": "Vorige",
+  "regexp": "Reguliere expressie",
+  "search": "Zoek in bestand",
+  "selectionLimited": "Er is alleen de eerste {count} overeenkomsten geselecteerd.",
+  "settings.error": "Het was niet mogelijk om deze instelling op te slaan. Probeer het opnieuw.",
+  "settings.title": "Nieuwe bestandsvoorvertoning inschakelen",
+  "wholeWord": "Hele woord"
+}

@@ -131,6 +131,7 @@
   "loadOlder.done": "Mwanzo wa historia umefikiwa",
   "loadOlder.failed": "Kusanya kuchukua, jaribu tena",
   "loadOlder.loading": "Tunakusanya za awali…",
+  "options.toggle": "Onyesha chaguo",
   "partial": "{count} maombi ya zana hayana matokeo bado; hii ni kiwango chini cha muda uliowajibika",
   "state.aborted": "haitatimika",
   "state.aborted.title": "Hatua iliyofungwa bila jibu lililotatimika (kwa kawaida iliyokatwa au iliyochukua)",

@@ -1,9 +1,10 @@
 {
   "allow": "לאפשר",
-  "allowAlways": "לאפשר תמיד",
   "allowOnce": "אפשר פעם אחת",
   "detail.aria": "פרטי האישור",
   "escalation": "הכלי {toolName} מבקש הרצה עם הרשאות מורחבות",
   "reject": "דחה",
+  "rememberChoice": "לזכור את הבחירה שלי",
+  "rememberChoiceForApp": "לזכור את הבחירה שלי עבור אפליקציה זו",
   "waiting": "ממתין לאישור"
 }

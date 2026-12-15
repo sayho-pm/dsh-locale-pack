@@ -1,0 +1,11 @@
+{
+  "active": "Funcționare",
+  "close": "Închide {name}",
+  "failureCapture": "Previsualizarea nu a putut fi pornită",
+  "failureDisplay": "Nu a putut fi afișată imaginea de previsualizare",
+  "failureScreenRecordingRequired": "Permite înregistrarea ecranului pentru utilizarea DSH Computer pentru a previsualiza ferestrele",
+  "failureUnavailable": "Previsualizările în timp real nu sunt disponibile în acest Desktop",
+  "openPermissions": "Deschide permissiunile",
+  "retry": "Reîncerca",
+  "title": "Castul aplicației"
+}

@@ -131,6 +131,7 @@
   "loadOlder.done": "Geçmişin başına ulaşıldı",
   "loadOlder.failed": "Yükleme başarısız oldu, yeniden deneyin",
   "loadOlder.loading": "Daha eski olanları yüklemek için işlem devam ediyor…",
+  "options.toggle": "Gösterim seçenekleri",
   "partial": "{count} araç çağrısının henüz sonucu yok; bu bilinen sürenin alt sınırıdır",
   "state.aborted": "kararsız",
   "state.aborted.title": "Adım kararsız bir yanıt almadan kapatıldı (genellikle iptal edildi veya başarısız oldu)",

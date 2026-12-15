@@ -1,9 +1,10 @@
 {
   "allow": "Toestaan",
-  "allowAlways": "Altijd toestaan",
   "allowOnce": "Eenmalig toestaan",
   "detail.aria": "Goedkeuringsdetails",
   "escalation": "Tool {toolName} vraagt om uitvoering met verhoogde rechten",
   "reject": "Weigeren",
+  "rememberChoice": "Mijn keuze onthouden",
+  "rememberChoiceForApp": "Mijn keuze voor deze app onthouden",
   "waiting": "Wachten op goedkeuring"
 }

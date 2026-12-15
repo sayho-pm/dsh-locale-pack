@@ -1,9 +1,10 @@
 {
   "allow": "اجازه دادن",
-  "allowAlways": "همیشه اجازه دادن",
   "allowOnce": "فقط یک بار اجازه بده",
   "detail.aria": "جزئیات تأیید",
   "escalation": "ابزار {toolName} درخواست اجرا با دسترسی ویژه دارد",
   "reject": "رد",
+  "rememberChoice": "انتخاب من را به خاطر بسپارید",
+  "rememberChoiceForApp": "انتخاب من را برای این برنامه به خاطر بسپارید",
   "waiting": "در انتظار تأیید"
 }

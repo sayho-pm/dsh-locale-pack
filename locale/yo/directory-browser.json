@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Kàtọ́",
+  "browser.create": "Tuntun",
+  "browser.createIn": "Àwọn ọdún àwọn àwọn ọjọ́ mẹjọ́ lọ sí \"{name}\"",
+  "browser.editPath": "I ṣe ọdún ìjọba",
+  "browser.folderName": "Ìpinnu àwọn ọdún àwọn àwọn ọjọ́",
+  "browser.home": "Ibà",
+  "browser.loading": "A ṣe ọdún…",
+  "browser.newFolder": "Àwọn ọdún àwọn àwọn ọjọ́ mẹjọ́",
+  "browser.open": "O kọ́",
+  "browser.showHidden": "I ṣe ọdún àwọn àwọn tó kò wá",
+  "browser.title": "Tuntun ọdún àwọn ọjọ́ àti àwọn ọdún àwọn àwọn ọjọ́",
+  "browser.truncated": "Ọdún ìjọba nítorípọ; ọdún àwọn ọdún àwọn àwọn tó wá lọ.",
+  "browser.untitledFolder": "Àwọn ọdún àwọn àwọn ọjọ́ tó kò tuntun"
+}

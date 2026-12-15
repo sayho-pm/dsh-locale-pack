@@ -131,6 +131,7 @@
   "loadOlder.done": "Si è raggiunto l'inizio della cronologia",
   "loadOlder.failed": "Il caricamento è fallito, riprovare",
   "loadOlder.loading": "Si sta caricando l'elenco degli elementi precedenti…",
+  "options.toggle": "Mostra opzioni",
   "partial": "Ci sono {count} chiamate agli strumenti senza risultato ancora; questo rappresenta il limite inferiore del tempo stimato",
   "state.aborted": "non risolto",
   "state.aborted.title": "La fase è terminata senza una risposta definitiva (di solito annullata o fallita)",

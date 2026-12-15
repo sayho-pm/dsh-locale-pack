@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Annuleren",
+  "browser.create": "Maak aan",
+  "browser.createIn": "Nieuwe map in \"{name}\"",
+  "browser.editPath": "Pad bewerken",
+  "browser.folderName": "Naam van de map",
+  "browser.home": "Thuis",
+  "browser.loading": "Laden…",
+  "browser.newFolder": "Nieuwe map",
+  "browser.open": "Openen",
+  "browser.showHidden": "Verborgen bestanden weergeven",
+  "browser.title": "Selecteer werkruimtedirectory",
+  "browser.truncated": "Er zijn te veel mappen om op te lijsten; alleen het begin wordt getoond.",
+  "browser.untitledFolder": "Ongeïnventariseerde map"
+}

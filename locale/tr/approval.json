@@ -1,9 +1,10 @@
 {
   "allow": "İzin Ver",
-  "allowAlways": "Her Zaman İzin Ver",
   "allowOnce": "Bir kez izin ver",
   "detail.aria": "Onay ayrıntıları",
   "escalation": "Araç {toolName} ayrıcalıklı yürütme istiyor",
   "reject": "Reddet",
+  "rememberChoice": "Seçimimi hatırla",
+  "rememberChoiceForApp": "Bu uygulama için seçimimi hatırla",
   "waiting": "Onay bekleniyor"
 }

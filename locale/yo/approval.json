@@ -1,9 +1,10 @@
 {
   "allow": "Gbà ààyè",
-  "allowAlways": "Gbà ààyè nígbàgbà",
   "allowOnce": "Fún láṣẹ fún ìgbà yìí",
   "detail.aria": "Àwọn àlàyé ìfọwọ́sì",
   "escalation": "irinṣẹ́ {toolName} béèrè fún ìṣiṣẹ́ pàtàkì",
   "reject": "Kọ̀",
+  "rememberChoice": "Ìwọ̀n mi àti ibeere mi lọ",
+  "rememberChoiceForApp": "Ìwọ̀n mi àti ibeere mi lọ fun ọrọlẹ̀ òun",
   "waiting": "Ń dúró fún ìfọwọ́sì"
 }

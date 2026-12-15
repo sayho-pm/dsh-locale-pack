@@ -131,6 +131,7 @@
   "loadOlder.done": "Chegou ao início da história",
   "loadOlder.failed": "O carregamento falhou, tente novamente",
   "loadOlder.loading": "Carregando o anterior está em andamento…",
+  "options.toggle": "Exibir opções",
   "partial": "{count} chamadas da ferramenta ainda não tiveram resultado; este é o limite inferior do tempo conhecido",
   "state.aborted": "inconcluso",
   "state.aborted.title": "A etapa foi encerrada sem resposta conclusiva (geralmente cancelada ou falhou)",

@@ -1,0 +1,11 @@
+{
+  "active": "Đang hoạt động",
+  "close": "Đóng {name}",
+  "failureCapture": "Không thể khởi động chức năng xem trước",
+  "failureDisplay": "Hình ảnh xem trước không thể được hiển thị",
+  "failureScreenRecordingRequired": "Cho phép ghi màn hình để sử dụng trên máy DSH nhằm xem trước các cửa sổ",
+  "failureUnavailable": "Không thể xem trước trực tiếp trên máy tính này",
+  "openPermissions": "Mở quyền truy cập",
+  "retry": "Thử lại",
+  "title": "Danh sách ứng dụng"
+}

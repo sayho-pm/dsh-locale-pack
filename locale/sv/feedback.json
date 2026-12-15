@@ -16,7 +16,6 @@
   "dialog.title": "Skicka återkoppling",
   "error.conflict": "Den här återkopplingen ändrades på annat håll; det senaste tillståndet visas",
   "error.generic": "Kunde inte spara återkoppling",
-  "error.load": "Kunde inte ladda återkoppling",
   "error.noteTooLarge": "Beskrivningen är för lång; förkorta den och skicka igen",
   "toast.recorded": "Tack för din återkoppling"
 }

@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Kutolea",
+  "browser.create": "Kuunda",
+  "browser.createIn": "Folderi mpya katika \"{name}\"",
+  "browser.editPath": "Andika njia",
+  "browser.folderName": "Jina la folderi",
+  "browser.home": "Nyumbani",
+  "browser.loading": "Kutumia…",
+  "browser.newFolder": "Folderi mpya",
+  "browser.open": "Fungua",
+  "browser.showHidden": "Onyesha faili zilizokufunga",
+  "browser.title": "Chagua mkao wa eneo la kazi",
+  "browser.truncated": "Kuna makao mengi sana kwa kuonyesha; tu kuanza tu inaonyeshwa.",
+  "browser.untitledFolder": "Folderi isiyo na jina"
+}

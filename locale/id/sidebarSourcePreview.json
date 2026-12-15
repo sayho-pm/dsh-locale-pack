@@ -1,0 +1,23 @@
+{
+  "all": "Pilih semua hasil",
+  "close": "Tutup pencarian",
+  "copied": "Telah disalin",
+  "copy": "Salin",
+  "copyFailed": "Salin gagal. Cobalah lagi.",
+  "currentMatch": "Hasil pencarian saat ini",
+  "editor": "Kode",
+  "find": "Cari",
+  "highlightFailed": "Penghighlightan sintaks gagal diunggah.",
+  "loading": "Memproses dokumen...",
+  "matchCase": "Perhatikan huruf besar kecil",
+  "next": "Selanjutnya",
+  "onLine": "Sedang online",
+  "partial": "Pencarian hanya mencakup konten yang sudah diunggah",
+  "previous": "Sebelumnya",
+  "regexp": "Ekspresi reguler",
+  "search": "Cari di file",
+  "selectionLimited": "Hanya {count} hasil pertama yang dipilih.",
+  "settings.error": "Tidak dapat menyimpan pengaturan ini. Cobalah lagi.",
+  "settings.title": "Aktifkan pratinjau berkas baru",
+  "wholeWord": "Kata lengkap"
+}

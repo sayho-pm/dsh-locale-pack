@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Скасувати",
+  "browser.create": "Створити",
+  "browser.createIn": "Створити нову папку в \"{name}\"",
+  "browser.editPath": "Змінити шлях",
+  "browser.folderName": "Назва папки",
+  "browser.home": "Домашній",
+  "browser.loading": "Завантаження…",
+  "browser.newFolder": "Нова папка",
+  "browser.open": "Відкрити",
+  "browser.showHidden": "Показати приховані файли",
+  "browser.title": "Виберіть каталог робочого простору",
+  "browser.truncated": "Занадто багато папок для відображення; показано лише початок.",
+  "browser.untitledFolder": "Папка без назви"
+}

@@ -16,7 +16,6 @@
   "dialog.title": "Feedback verzenden",
   "error.conflict": "Deze feedback is elders gewijzigd; de nieuwste status wordt weergegeven",
   "error.generic": "Feedback kon niet worden opgeslagen",
-  "error.load": "Feedback kon niet worden geladen",
   "error.noteTooLarge": "De beschrijving is te lang; maak deze korter en dien opnieuw in",
   "toast.recorded": "Bedankt voor je feedback"
 }

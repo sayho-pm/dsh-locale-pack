@@ -1,6 +1,8 @@
 {
   "candidate.noCwd": "(cwd نہیں)",
   "crumb.root": "ورک اسپیس",
+  "drop.reference": "اس سیشن کو حوالہ دیں",
+  "drop.referenceFailed": "اس سیشن کو حوالہ نہیں دیا جا سکا۔ دوبارہ کوشش کریں۔",
   "fileOpen.close": "بند کریں",
   "fileOpen.failed": "“{path}” کو کھولنے میں ناکامی ہوئی۔ دوبارہ کوشش کریں یا یہ پیغام بند کریں۔",
   "fileOpen.retry": "دوبارہ کوشش کریں",

@@ -1,0 +1,23 @@
+{
+  "all": "Selecionar todas as correspondências",
+  "close": "Fechar busca",
+  "copied": "Copiado com sucesso",
+  "copy": "Copiar",
+  "copyFailed": "Ocorreu erro ao copiar. Tente novamente.",
+  "currentMatch": "Correspondência atual",
+  "editor": "Code",
+  "find": "Localizar",
+  "highlightFailed": "O realce de sintaxe não conseguiu ser carregado.",
+  "loading": "Processando o documento...",
+  "matchCase": "Comparar maiúsculas e minúsculas",
+  "next": "Próximo",
+  "onLine": "Online",
+  "partial": "A busca inclui apenas o conteúdo carregado",
+  "previous": "Anterior",
+  "regexp": "Expressão regular",
+  "search": "Buscar no arquivo",
+  "selectionLimited": "Foram selecionadas apenas as primeiras {count} ocorrências.",
+  "settings.error": "Não foi possível salvar esta configuração. Tente novamente.",
+  "settings.title": "Ativar visualização de novo arquivo",
+  "wholeWord": "Palavra inteira"
+}

@@ -9,6 +9,6 @@
   "preset.fullAccess": "Truy cập đầy đủ",
   "preset.readOnly": "Chỉ đọc",
   "preset.workspaceWrite": "Ghi vào không gian làm việc",
-  "title": "Quyền riêng tư",
+  "title": "Quyền truy cập phiên mặc định",
   "unavailable": "Không sẵn có"
 }

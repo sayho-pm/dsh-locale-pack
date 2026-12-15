@@ -9,6 +9,6 @@
   "preset.fullAccess": "Akses penuh",
   "preset.readOnly": "Hanya Baca",
   "preset.workspaceWrite": "Tulis Ruang Kerja",
-  "title": "Izin",
+  "title": "Izin sesi default",
   "unavailable": "Tidak tersedia"
 }

@@ -1,6 +1,8 @@
 {
   "candidate.noCwd": "(fără cwd)",
   "crumb.root": "Spațiu de lucru",
+  "drop.reference": "Faceți referire la această sesiune",
+  "drop.referenceFailed": "Nu a fost posibilă referirea la această sesiune. Încercați din nou.",
   "fileOpen.close": "Închide",
   "fileOpen.failed": "Nu am putut deschide „{path}“. Încercați din nou sau închideți acest mesaj.",
   "fileOpen.retry": "Reîncercați",

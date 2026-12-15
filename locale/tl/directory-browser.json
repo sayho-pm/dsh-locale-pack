@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Ibagsak",
+  "browser.create": "Lumikha",
+  "browser.createIn": "Bagong folder sa \"{name}\"",
+  "browser.editPath": "I-edit ang path",
+  "browser.folderName": "Pangalan ng folder",
+  "browser.home": "Tahanan",
+  "browser.loading": "Naglo-load…",
+  "browser.newFolder": "Bagong folder",
+  "browser.open": "Buksan",
+  "browser.showHidden": "Ipakita ang mga nakatagong file",
+  "browser.title": "Pumili ng Direksyon ng Workspace",
+  "browser.truncated": "Masyadong maraming folder para ilista; ipinapakita lamang ang simula.",
+  "browser.untitledFolder": "Folder na walang pangalan"
+}

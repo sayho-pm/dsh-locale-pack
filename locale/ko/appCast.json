@@ -1,0 +1,11 @@
+{
+ "active": "작동 중",
+ "close": "{name} 닫기",
+ "failureCapture": "미리 보기가 시작되지 않았습니다",
+ "failureDisplay": "미리 보기 이미지를 표시할 수 없습니다",
+ "failureScreenRecordingRequired": "창 미리 보기를 위해 DSH 컴퓨터 사용 시 화면 녹화 허용하기",
+ "failureUnavailable": "이 데스크톱에서는 실시간 미리 보기가 지원되지 않습니다",
+ "openPermissions": "권한 열기",
+ "retry": "다시 시도",
+ "title": "애플리케이션 캐스팅"
+}

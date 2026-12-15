@@ -131,6 +131,7 @@
   "loadOlder.done": "Đã đến đầu danh sách lịch sử",
   "loadOlder.failed": "Việc tải thất bại, hãy thử lại",
   "loadOlder.loading": "Đang tải các mục cũ hơn…",
+  "options.toggle": "Hiển thị tùy chọn",
   "partial": "Có {count} lần gọi công cụ vẫn chưa có kết quả; đây là giới hạn thấp nhất về thời gian đã biết",
   "state.aborted": "Chưa hoàn tất",
   "state.aborted.title": "Bước này đã kết thúc mà chưa có phản hồi rõ ràng (thường là bị hủy hoặc thất bại)",

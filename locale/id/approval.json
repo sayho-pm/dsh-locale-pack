@@ -1,9 +1,10 @@
 {
   "allow": "Izinkan",
-  "allowAlways": "Izinkan selalu",
   "allowOnce": "Izinkan sekali",
   "detail.aria": "Detail persetujuan",
   "escalation": "Alat {toolName} meminta eksekusi istimewa",
   "reject": "Tolak",
+  "rememberChoice": "Ingat pilihan saya",
+  "rememberChoiceForApp": "Ingat pilihan saya untuk aplikasi ini",
   "waiting": "Menunggu persetujuan"
 }

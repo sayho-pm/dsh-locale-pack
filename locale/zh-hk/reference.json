@@ -1,6 +1,8 @@
 {
   "candidate.noCwd": "(無工作目錄)",
   "crumb.root": "工作區",
+  "drop.reference": "參考此會話",
+  "drop.referenceFailed": "無法參考此會話。請再試一次。",
   "fileOpen.close": "關閉",
   "fileOpen.failed": "無法打開「{path}」。請再試一次或關閉此訊息。",
   "fileOpen.retry": "重新嘗試",

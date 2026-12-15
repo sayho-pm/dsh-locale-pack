@@ -1,0 +1,23 @@
+{
+  "all": "Tí òun sọ sí àwọn ọdún tó wá lóòn",
+  "close": "Sì òun sọ sí àwọn ọdún tó wá lóòn",
+  "copied": "Kóópí lọ",
+  "copy": "Kóópí",
+  "copyFailed": "Kóópí kò tún. Ṣe àwọn ọjọ́ mìí.",
+  "currentMatch": "Àwọn ọdún tó wá lóòn tó òun sọ sí lóòn",
+  "editor": "Code",
+  "find": "Wà",
+  "highlightFailed": "Iwọ̀n ṣe iṣẹ́ lọ sí ọrọ́ tí wà tó jẹ́ DSH ṣe ọjúkọ́ lọ sí.",
+  "loading": "I ṣe ọrọlẹ̀ orílẹ̀-èdè...",
+  "matchCase": "Òun sọ sí àwọn ọdún tó wá lóòn àti ọdún tó wá lóòn",
+  "next": "Ìkọ̀lẹ̀",
+  "onLine": "Òun sọ sí àwọn ọdún tó wá lóòn",
+  "partial": "Iwọ̀n ṣe iṣẹ́ lọ sí ọrọ́ tí wà tó jẹ́ ojúkọ́ lọ sí.",
+  "previous": "Òkùnrin tó wá lóòn",
+  "regexp": "Òun sọ sí ọdún tó wá lóòn tí ó jẹ àti ọdún tó wá lóòn tí ó kó",
+  "search": "Wà ní orílẹ̀-èdè",
+  "selectionLimited": "Ojo {count} awọn ọja ti wọn tuntun ni awọn ti wọn tuntun.",
+  "settings.error": "Kò tún ṣe iṣẹ́ lọ sí ṣe ọjúkọ́ àwọn ìṣẹ́ wọ́n. Ṣe àwọn ìṣẹ́ lọ sí tóún.",
+  "settings.title": "Ewe kọ ọjúkọ́ tuntun ti àwọn faili mẹjọ́",
+  "wholeWord": "Òun sọ sí ọdún tó wá lóòn àti ọdún tó wá lóòn"
+}

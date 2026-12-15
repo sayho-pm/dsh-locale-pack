@@ -1,0 +1,23 @@
+{
+  "all": "Tüm eşleşmeleri seç",
+  "close": "Arama kapat",
+  "copied": "Kopyalandı",
+  "copy": "Kopyala",
+  "copyFailed": "Kopyalama başarısız oldu. Tekrar deneyin.",
+  "currentMatch": "Mevcut eşleşme",
+  "editor": "Kod",
+  "find": "Ara",
+  "highlightFailed": "Sözdizimi vurgulama yüklenemedi.",
+  "loading": "Belge oluşturuluyor...",
+  "matchCase": "Büyük küçük harfe duyarlı",
+  "next": "Sonraki",
+  "onLine": "Çevrimiçi",
+  "partial": "Arama yalnızca yüklü içerikleri kapsar",
+  "previous": "Önceki",
+  "regexp": "Düzenli ifade",
+  "search": "Dosyada ara",
+  "selectionLimited": "Yalnızca ilk {count} eşleşmeyi seçtiniz.",
+  "settings.error": "Bu ayarı kaydedemedik. Tekrar deneyin.",
+  "settings.title": "Yeni dosya önizlemesini etkinleştir",
+  "wholeWord": "Kelime tamamı"
+}

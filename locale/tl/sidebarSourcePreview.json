@@ -1,0 +1,23 @@
+{
+  "all": "Piliin ang lahat ng tugma",
+  "close": "Isara ang paghahanap",
+  "copied": "Nakopya na",
+  "copy": "Kopyahin",
+  "copyFailed": "Hindi nagtagumpay ang pagkopya. Subukan muli.",
+  "currentMatch": "Kasalukuyang tugma",
+  "editor": "Code",
+  "find": "Hanapin",
+  "highlightFailed": "Hindi nagtagumpay ang pag-highlight ng syntax sa pag-load.",
+  "loading": "Nagpoproseso ng dokumento...",
+  "matchCase": "Tugmain ang kaso",
+  "next": "Susunod",
+  "onLine": "Online",
+  "partial": "Ang paghahanap ay sumasaklaw lamang sa mga nilalang na na-load na",
+  "previous": "Naunang",
+  "regexp": "Regular na ekspresyon",
+  "search": "Hanapin sa file",
+  "selectionLimited": "Napili lamang ang unang {count} na resulta.",
+  "settings.error": "Hindi mailagay ang setting na ito. Subukan muli.",
+  "settings.title": "I-enable ang preview ng bagong file",
+  "wholeWord": "Buong salita"
+}

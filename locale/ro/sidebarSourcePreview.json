@@ -1,0 +1,23 @@
+{
+  "all": "Selecta toate corespondențele",
+  "close": "Închide căutarea",
+  "copied": "A fost copiat",
+  "copy": "Copiază",
+  "copyFailed": "Copierea a eșuat. Încercați din nou.",
+  "currentMatch": "Corespondența actuală",
+  "editor": "Code",
+  "find": "Căutați",
+  "highlightFailed": "Aspectarea sintactică nu a putut fi încărcată.",
+  "loading": "Renderizarea documentului...",
+  "matchCase": "Corectează conform caselor",
+  "next": "Următor",
+  "onLine": "Online",
+  "partial": "Căutarea include doar conținutul încărcat",
+  "previous": "Anterior",
+  "regexp": "Expresie regulară",
+  "search": "Căutați în fișier",
+  "selectionLimited": "Ați selectat doar primele {count} rezultate.",
+  "settings.error": "Nu a fost posibil să salvați această setare. Încercați din nou.",
+  "settings.title": "Activează previsualizarea fișierului nou",
+  "wholeWord": "Cuvânt complet"
+}

@@ -1,0 +1,11 @@
+{
+  "active": "Kufanya kazi",
+  "close": "Funga {name}",
+  "failureCapture": "Maonono hayawezi kuanza",
+  "failureDisplay": "Picha ya utazamaji haiwezi kuonyeshwa",
+  "failureScreenRecordingRequired": "Ruhusu kunakili skrini kwa matumizi ya kompyuta ya DSH ili kuona tafuta",
+  "failureUnavailable": "Maonono ya kwa kina hayajapatikani katika Desktop hii",
+  "openPermissions": "Fungua ruhusa",
+  "retry": "Jaribu tena",
+  "title": "Mchakato wa programu"
+}

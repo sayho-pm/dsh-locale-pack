@@ -1,6 +1,6 @@
 {
-  "title": "공식 모델 API 사용 시 세션 로그 업로드",
-  "description": "DeepSeek 모델·제품 개선에 기여합니다.",
-  "saved": "설정 저장됨",
-  "failed": "설정을 저장할 수 없습니다"
+ "description": "DeepSeek 모델·제품 개선에 기여합니다.",
+ "failed": "설정을 저장할 수 없습니다",
+ "saved": "설정 저장됨",
+ "title": "공식 모델 API를 사용할 때 세션 로그를 업로드합니다"
 }

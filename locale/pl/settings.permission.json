@@ -9,6 +9,6 @@
   "preset.fullAccess": "Pełny dostęp",
   "preset.readOnly": "Tylko do odczytu",
   "preset.workspaceWrite": "Zapis w obszarze roboczym",
-  "title": "Uprawnienie",
+  "title": "Uprawnienia sesji domyślnej",
   "unavailable": "Niedostępne"
 }

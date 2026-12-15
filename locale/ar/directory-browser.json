@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "إلغاء",
+  "browser.create": "إنشاء",
+  "browser.createIn": "إنشاء مجلد جديد في \"{name}\"",
+  "browser.editPath": "تعديل المسار",
+  "browser.folderName": "اسم المجلد",
+  "browser.home": "الصفحة الرئيسية",
+  "browser.loading": "يتم التحميل…",
+  "browser.newFolder": "مجلد جديد",
+  "browser.open": "فتح",
+  "browser.showHidden": "عرض الملفات المخفية",
+  "browser.title": "اختر دليل مساحة العمل",
+  "browser.truncated": "عدد كبير جداً من المجلدات لعرضها؛ يتم عرض الجزء الأول فقط.",
+  "browser.untitledFolder": "مجلد بدون عنوان"
+}

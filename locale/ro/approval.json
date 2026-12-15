@@ -1,9 +1,10 @@
 {
   "allow": "Permite",
-  "allowAlways": "Permite întotdeauna",
   "allowOnce": "Permite o dată",
   "detail.aria": "Detaliile aprobării",
   "escalation": "Instrumentul {toolName} solicită execuție privilegiată",
   "reject": "Respinge",
+  "rememberChoice": "Să-mi memorez alegerea",
+  "rememberChoiceForApp": "Să-mi memorez alegerea pentru această aplicație",
   "waiting": "Se așteaptă aprobarea"
 }

@@ -1,0 +1,23 @@
+{
+  "all": "選取所有匹配項目",
+  "close": "關閉搜尋",
+  "copied": "已複製",
+  "copy": "複製",
+  "copyFailed": "複製失敗。請再試一次。",
+  "currentMatch": "目前匹配項目",
+  "editor": "程式碼",
+  "find": "搜尋",
+  "highlightFailed": "語法突顯功能無法載入。",
+  "loading": "正在渲染文件...",
+  "matchCase": "區分大小寫",
+  "next": "下一個",
+  "onLine": "正在運作中",
+  "partial": "搜尋僅包含已載入的內容",
+  "previous": "上一個",
+  "regexp": "正規表達式",
+  "search": "在檔案中搜尋",
+  "selectionLimited": "僅選取了前 {count} 個匹配項目。",
+  "settings.error": "無法儲存此設定。請再試一次。",
+  "settings.title": "啟用新檔案預覽功能",
+  "wholeWord": "完整單字"
+}

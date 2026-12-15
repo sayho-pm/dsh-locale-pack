@@ -1,0 +1,11 @@
+{
+  "active": "يعمل",
+  "close": "إغلاق {name}",
+  "failureCapture": "لم يتمكن عرض التخيل من البدء",
+  "failureDisplay": "لم يتسن عرض صورة المعاينة",
+  "failureScreenRecordingRequired": "السماح بتسجيل الشاشة لاستخدام جهاز DSH من أجل عرض نوافذ مسبقًا",
+  "failureUnavailable": "لا تتوفر عروض التخيل المباشرة في هذا السطح المكتبي",
+  "openPermissions": "فتح الصلاحيات",
+  "retry": "إعادة المحاولة",
+  "title": "تشكيل التطبيق"
+}

@@ -131,6 +131,7 @@
   "loadOlder.done": "已到達歷史記錄的開頭",
   "loadOlder.failed": "載入失敗，請重新嘗試",
   "loadOlder.loading": "正在載入更早的資料中…",
+  "options.toggle": "顯示選項",
   "partial": "已有 {count} 次工具呼叫尚未得到結果；此為已知時間的下限",
   "state.aborted": "狀態未確定",
   "state.aborted.title": "此步驟在未得到確定回應的情況下已結束（通常是已被取消或失敗）",

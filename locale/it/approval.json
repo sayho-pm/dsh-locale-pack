@@ -1,9 +1,10 @@
 {
   "allow": "Permettere",
-  "allowAlways": "Permettere sempre",
   "allowOnce": "Consenti una volta",
   "detail.aria": "Dettagli dell'approvazione",
   "escalation": "Lo strumento {toolName} richiede esecuzione con privilegi",
   "reject": "Rifiuta",
+  "rememberChoice": "Memorizzare la mia scelta",
+  "rememberChoiceForApp": "Memorizzare la mia scelta per questa applicazione",
   "waiting": "In attesa di approvazione"
 }

@@ -131,6 +131,7 @@
  "loadOlder.done": "기록의 시작 부분에 도달했습니다",
  "loadOlder.failed": "로드에 실패했습니다 다시 시도해 주세요",
  "loadOlder.loading": "이전 내용을 로드하는 중입니다…",
+ "options.toggle": "표시 옵션",
  "partial": "{count}번의 도구 호출에 아직 결과가 없습니다 이는 알려진 시간의 하한값입니다",
  "state.aborted": "미결정 상태입니다",
  "state.aborted.title": "명확한 답변이 없이 단계가 종료되었습니다 (보통 취소되거나 실패했습니다)",

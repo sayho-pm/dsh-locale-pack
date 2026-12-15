@@ -1,6 +1,8 @@
 {
   "candidate.noCwd": "(không có cwd)",
   "crumb.root": "Không gian làm việc",
+  "drop.reference": "Tham chiếu phiên làm việc này",
+  "drop.referenceFailed": "Không thể tham chiếu phiên làm việc này. Hãy thử lại.",
   "fileOpen.close": "Đóng",
   "fileOpen.failed": "Không thể mở “{path}”. Hãy thử lại hoặc đóng thông báo này.",
   "fileOpen.retry": "Thử lại",

@@ -9,6 +9,6 @@
   "preset.fullAccess": "Tam erişim",
   "preset.readOnly": "Salt Okunur",
   "preset.workspaceWrite": "Çalışma Alanına Yazma",
-  "title": "İzinler",
+  "title": "Varsayılan oturum izni",
   "unavailable": "Kullanılamıyor"
 }
