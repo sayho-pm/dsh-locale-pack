@@ -35,7 +35,19 @@ DeepSeek Harness shipped English and Simplified Chinese at launch; it ships eigh
 
 ## Install
 
-The DeepSeek Harness desktop app has to be installed first. Then clone the repository and register it as a plugin link.
+The DeepSeek Harness desktop app has to be installed first. There are two ways to install the pack: from npm, or from the repository as a plugin link.
+
+### Install from npm
+
+```bash
+dsh plugin --profile desktop add dsh-locale-pack@0.11.0
+```
+
+For the web profile, change `--profile desktop` to `--profile web`.
+
+### Install from the repository
+
+Clone the repository and register it as a plugin link.
 
 macOS and Linux (bash):
 

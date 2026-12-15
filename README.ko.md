@@ -35,7 +35,19 @@ DeepSeek Harness는 최초에는 영어와 간체 중국어로만 제공되었�
 
 ## 설치
 
-먼저 DeepSeek Harness 데스크톱 앱이 설치되어 있어야 합니다. 그다음 저장소를 내려받고 플러그인 링크로 데스크톱 프로필에 등록합니다.
+먼저 DeepSeek Harness 데스크톱 앱이 설치되어 있어야 합니다. 설치 방법은 npm으로 바로 받기와 저장소를 내려받아 링크로 등록하기, 두 가지입니다.
+
+### npm으로 설치
+
+```bash
+dsh plugin --profile desktop add dsh-locale-pack@0.11.0
+```
+
+웹 프로필에 등록하려면 `--profile desktop`을 `--profile web`으로 바꿉니다.
+
+### 저장소에서 설치
+
+저장소를 내려받고 플러그인 링크로 데스크톱 프로필에 등록합니다.
 
 macOS·Linux (bash):
 

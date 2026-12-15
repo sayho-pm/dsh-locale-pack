@@ -35,7 +35,19 @@ DeepSeek Harness ban đầu chỉ có tiếng Anh và tiếng Trung Giản thể
 
 ## Cài đặt
 
-Ứng dụng DeepSeek Harness dành cho máy tính để bàn phải được cài đặt trước. Sau đó nhân bản kho lưu trữ và đăng ký nó dưới dạng liên kết plugin.
+Ứng dụng DeepSeek Harness dành cho máy tính để bàn phải được cài đặt trước. Có hai cách cài đặt gói này: từ npm hoặc từ kho lưu trữ dưới dạng liên kết plugin.
+
+### Cài từ npm
+
+```bash
+dsh plugin --profile desktop add dsh-locale-pack@0.11.0
+```
+
+Với hồ sơ web, đổi `--profile desktop` thành `--profile web`.
+
+### Cài từ kho lưu trữ
+
+Sao chép kho lưu trữ và đăng ký làm liên kết plugin.
 
 macOS và Linux (bash):
 

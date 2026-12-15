@@ -35,7 +35,19 @@ DeepSeek Harness başlangıçta yalnızca İngilizce ve Basitleştirilmiş Çinc
 
 ## Yükle
 
-DeepSeek Harness masaüstü uygulaması önce kurulmalıdır. Ardından depoyu klonlayın ve eklenti bağlantısı olarak kaydedin.
+DeepSeek Harness masaüstü uygulaması önce kurulmalıdır. Paketi kurmanın iki yolu vardır: npm'den veya depodan eklenti bağlantısı olarak.
+
+### npm ile yükle
+
+```bash
+dsh plugin --profile desktop add dsh-locale-pack@0.11.0
+```
+
+Web profili için `--profile desktop` ifadesini `--profile web` yapın.
+
+### Depodan yükle
+
+Depoyu klonlayın ve eklenti bağlantısı olarak kaydedin.
 
 macOS ve Linux (bash):
 

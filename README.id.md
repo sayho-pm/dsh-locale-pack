@@ -35,7 +35,19 @@ DeepSeek Harness awalnya hanya menyertakan bahasa Inggris dan Mandarin Sederhana
 
 ## Instal
 
-Aplikasi desktop DeepSeek Harness harus diinstal terlebih dahulu. Kemudian klon repositori dan daftarkan sebagai tautan plugin.
+Aplikasi desktop DeepSeek Harness harus diinstal terlebih dahulu. Ada dua cara memasang paket ini: dari npm, atau dari repositori sebagai tautan plugin.
+
+### Pasang dari npm
+
+```bash
+dsh plugin --profile desktop add dsh-locale-pack@0.11.0
+```
+
+Untuk profil web, ganti `--profile desktop` menjadi `--profile web`.
+
+### Pasang dari repositori
+
+Klon repositori, lalu daftarkan sebagai tautan plugin.
 
 macOS dan Linux (bash):
 

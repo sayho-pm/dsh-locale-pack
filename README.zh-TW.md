@@ -35,7 +35,19 @@ DeepSeek Harness 最初只提供英文與簡體中文，到了 0.2.2-rc.1 已提
 
 ## 安裝
 
-必須先安裝 DeepSeek Harness 桌面應用程式。然後複製儲存庫並將其註冊為外掛連結。
+必須先安裝 DeepSeek Harness 桌面應用程式。安裝這個套件有兩種方式：從 npm 安裝，或從儲存庫以外掛連結註冊。
+
+### 從 npm 安裝
+
+```bash
+dsh plugin --profile desktop add dsh-locale-pack@0.11.0
+```
+
+網頁設定檔請把 `--profile desktop` 改成 `--profile web`。
+
+### 從儲存庫安裝
+
+複製儲存庫並註冊為外掛連結。
 
 macOS 和 Linux (bash)：
 
