@@ -24,7 +24,15 @@ def flat(data: dict) -> dict[str, str]:
 
 def main() -> int:
     union = flat(json.loads((ROOT / "tools" / "en.baseline.json").read_text()))
-    rc5 = flat(json.loads((ROOT / "tools" / "en.0.2.1-rc.5.json").read_text()))
+    # 직전 릴리스의 기준선(백업 파일)과 비교한다. 백업 이름은 `en.baseline.pre-*.json.bak`이고,
+    # 그중 mtime이 가장 최근인 것을 쓴다. 하나도 없으면 실패로 멈춘다 — 낡은 버전과 비교하면
+    # 델타가 몇 배로 부풀어 엉뚱한 키까지 채점하게 된다.
+    prev_files = sorted((ROOT / "tools").glob("en.baseline.pre-*.json.bak"),
+                        key=lambda p: p.stat().st_mtime, reverse=True)
+    if not prev_files:
+        raise SystemExit("직전 기준선 백업(en.baseline.pre-*.json.bak)이 없다")
+    print(f"비교 대상: {prev_files[0].name}")
+    rc5 = flat(json.loads(prev_files[0].read_text()))
     delta = (set(union) - set(rc5)) | {k for k in set(union) & set(rc5) if union[k] != rc5[k]}
     print(f"업데이트 델타 {len(delta):,}키")
     OUT.mkdir(exist_ok=True)

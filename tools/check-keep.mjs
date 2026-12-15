@@ -82,6 +82,18 @@ for (const lang of langs) {
         if (tokenIn(en, term) && !value.includes(term)) hard.push(`${where}: 식별자 소실 "${term}"`);
       }
 
+      // H. 키보드 키 이름이 다른 키로 바뀐 것.
+      //    Esc를 '엔터'로 옮기는 오역이 반복된다. 원문의 키 이름은 번역에서도 같은 키여야 한다.
+      //    낱말 경계(\b)를 붙인다 — 이탈리아어 'esci' 같은 낱말 안의 esc를 잡지 않도록.
+      const enEsc = /\bEsc(ape)?\b/.test(en);
+      const enEnter = /\b(Enter|Return)\b/.test(en);
+      if (enEsc && !/\bEsc(ape)?\b/i.test(value) && /(엔터|\bEnter\b|\bReturn\b)/i.test(value)) {
+        hard.push(`${where}: Esc가 다른 키로 바뀜`);
+      }
+      if (enEnter && !enEsc && /\bEsc(ape)?\b/i.test(value)) {
+        hard.push(`${where}: Enter가 Esc로 바뀜`);
+      }
+
       // F. 도구 이름이 더 긴 문구에 남은 것.
       //    도구 이름은 '그 자체가 값'일 때만 영어로 둔다. 문구 안에 들어가면 함께 번역한다.
       if (value !== en.trim()) {
