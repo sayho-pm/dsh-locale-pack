@@ -29,5 +29,6 @@
   "wait.countdown": "將在{seconds}秒後繼續",
   "wait.held": "等待您回覆",
   "wait.paused": "已暫停，還剩{seconds}秒",
+  "wait.rejectCountdown": "正在於 {seconds} 秒內拒絕",
   "wait.takeTime": "需要時間"
 }

@@ -118,6 +118,8 @@ SESSION_ID = "5f0d2c1a-7b3e-4c62-9a15-8d4b2f6e7c30"
 UA = "dsh-locale-pack-translate/1.0 (UI localization worker)"
 PLACEHOLDER = re.compile(r"\{[A-Za-z0-9_.]+\}")
 CJK = re.compile(r"[\u4e00-\u9fff\u3040-\u30ff]")
+# "On line"은 파일의 줄을 뜻한다. 온라인 상태로 옮긴 값을 거르는 검사(MT3 반복 오역).
+ONLINE = re.compile(r"(online|온라인|線上|在线|在線|上線|連線|آنلاین|آن لائن|ऑनलाइन|ऑन लाइन|অনলাইন|অন লাইন|אונליין|ברשת|ออนไลน์|çevrimiçi|онлайн|в мережі|у мережі|متصل)", re.I)
 
 # 영어로 두는 식별자. 원문에 있으면 번역문에도 있어야 한다(계획서 6절 5번).
 MUST_KEEP = [
@@ -127,7 +129,7 @@ MUST_KEEP = [
 ]
 
 # 한국어 금지어(문서 규칙). 추상 표현을 구체 명사로 쓰기 위한 목록이다.
-BANNED_KO = ["영역", "인사이트", "방향성", "가능성", "활용", "차원", "지점", "자리", "베팅"]
+BANNED_KO = ["영역", "인사이트", "방향성", "가능성", "활용", "차원", "지점", "자리", "베팅", "귀하"]
 
 write_lock = threading.Lock()
 log_lock = threading.Lock()
@@ -291,6 +293,11 @@ def build_prompt(lang_id: str, batch: dict[str, str]) -> str:
         f"Keep these terms in English, exactly as given: {terms}",
         "Values that are only symbols, units or short tokens (for example ', ', 'px', 'TTFT', '{value} ms') stay unchanged.",
         "Do not translate slash command names such as /compact or /plan.",
+        "Meaning traps: 'On line' in the spreadsheet and source preview sidebars means a line in the file, never an online state. 'Match case' is about letter case. 'Commit' is a Git commit (Korean: 커밋), not a committee. 'Application cast' is presenting an app's screen, not a list of apps. 'Screen Recording' is capturing the screen.",
+        "Keep direction words in the same direction: import/export, upload/download, open/close, enable/disable, show/hide must not be swapped.",
+        "Git words (commit, merge, branch, stage, unstaged, worktree) keep their Git meaning; use the standard Git term in the target language.",
+        "Short labels of one or two words are control names. Read them with the namespace (forgePanel is Git, desktopOffice is a slideshow, sidebarExcel is a spreadsheet, cuaPermissions is computer-use permission) instead of guessing another word.",
+        "For 'your' do not use a formal third-person honorific in Korean (귀하); write 사용자.",
         "Do not use em dashes or en dashes in the translation; use other punctuation.",
         "Output only the JSON object. No code fences, no commentary, no keys other than the input keys.",
     ]
@@ -334,6 +341,8 @@ def gate_batch(lang_id: str, src: dict[str, str], out: dict[str, object]) -> lis
             if re.search(rf"(?<![A-Za-z0-9-]){re.escape(term)}(?![A-Za-z0-9-])", english):
                 if term not in value:
                     problems.append(f"{key}: lost term {term}")
+        if english.strip() == "On line" and ONLINE.search(value):
+            problems.append(f"{key}: On line을 online으로 옮김")
     return problems
 
 

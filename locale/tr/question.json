@@ -29,5 +29,6 @@
   "wait.countdown": "{seconds} sn içinde devam edecek",
   "wait.held": "Yanıt verene kadar bekleniyor",
   "wait.paused": "Duraklatıldı, {seconds} sn kaldı",
+  "wait.rejectCountdown": "{seconds} sn içinde reddediliyor",
   "wait.takeTime": "Zaman ayır"
 }

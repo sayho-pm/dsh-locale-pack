@@ -490,7 +490,7 @@
   "reviewPage.selectHint": "목록에서 하나를 고르거나 검색 입력란에 변경 요청 링크를 붙여넣으세요",
   "reviewPage.showAll": "모든 {count} 보기",
   "reviewPage.showList": "목록 표시",
-  "reviewPage.signIn": "{host}에 로그인하여 귀하의 변경 요청 목록을 확인하세요",
+  "reviewPage.signIn": "{host}에 로그인하여 사용자의 변경 요청 목록을 확인하세요",
   "reviewPage.status": "상태",
   "reviewPage.streamFailed": "목록 연결이 종료되었습니다",
   "reviewPage.tab.changes": "변경 사항",

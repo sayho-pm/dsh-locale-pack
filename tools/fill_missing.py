@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 LOCALE = ROOT / "locale"
 BASELINE = ROOT / "tools" / "en.baseline.json"
 ENDPOINT = "http://127.0.0.1:18081/v1/chat/completions"
-MODEL = "hy-mt2-7b"
+MODEL = "hy-mt3-7b"
 
 LANG_NAMES = {
     "ko": "Korean", "ja": "Japanese", "zh-tw": "Traditional Chinese (Taiwan)",

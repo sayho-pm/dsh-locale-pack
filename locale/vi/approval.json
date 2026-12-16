@@ -4,6 +4,7 @@
   "detail.aria": "Chi tiết phê duyệt",
   "escalation": "Công cụ {toolName} yêu cầu thực thi đặc quyền",
   "reject": "Từ chối",
+  "rejectCountdown": "Từ chối ({seconds} giây)",
   "rememberChoice": "Ghi nhớ lựa chọn của tôi",
   "rememberChoiceForApp": "Ghi nhớ lựa chọn của tôi cho ứng dụng này",
   "waiting": "Đang chờ phê duyệt"

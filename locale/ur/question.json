@@ -29,5 +29,6 @@
   "wait.countdown": "{seconds} سیکنڈ میں جاری ہوگا",
   "wait.held": "آپ کے جواب تک انتظار کیا جا رہا ہے",
   "wait.paused": "موقوف ہے، {seconds} سیکنڈ باقی ہیں",
+  "wait.rejectCountdown": "رد کیا جا رہا ہے {seconds}s میں",
   "wait.takeTime": "وقت لیں"
 }

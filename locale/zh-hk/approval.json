@@ -4,6 +4,7 @@
   "detail.aria": "批准詳情",
   "escalation": "工具 {toolName} 要求特權執行",
   "reject": "拒絕",
+  "rejectCountdown": "拒絕 ({seconds}秒)",
   "rememberChoice": "記住我的選擇",
   "rememberChoiceForApp": "記住我對此應用的選擇",
   "waiting": "等候批准"

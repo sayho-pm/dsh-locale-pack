@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""한국어 델타 키를 Hy-MT2와 EXAONE 두 모델로 각각 번역해 놓고 고른 쪽을 쓴다.
+"""한국어 델타 키를 Hy-MT3와 EXAONE 두 모델로 각각 번역해 놓고 고른 쪽을 쓴다.
 
     python3 tools/ko_exaone_compare.py --snapshot      # 현재 locale/ko 값을 A로 보관
     python3 tools/ko_exaone_compare.py --run           # EXAONE으로 B를 뽑아 비교·적용
     python3 tools/ko_exaone_compare.py --run --dry-run # 적용 없이 결과만
 
-A는 --snapshot 시점에 locale/ko에 있던 값(Hy-MT2 결과), B는 EXAONE 결과다.
+A는 --snapshot 시점에 locale/ko에 있던 값(Hy-MT3 결과), B는 EXAONE 결과다.
 플레이스홀더·상품명·한자·줄표 규칙을 통과하지 못하는 쪽은 탈락시키고, 둘 다
 통과하면 영문 대비 길이 비율이 한국어 평균에 가까운 쪽을 쓴다.
 """
@@ -22,7 +22,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SNAPSHOT = Path("/tmp/ko_mt2.json")
+SNAPSHOT = Path("/tmp/ko_mt3.json")
 EXAONE = ("exaone", "https://api.exaone.ai/v1/chat/completions",
           "EXAONE_API_KEY", "k-exaone_v2.5", "chat_completions")
 
@@ -76,7 +76,7 @@ def main() -> int:
             if picked:
                 saved[ns] = picked
         SNAPSHOT.write_text(json.dumps(saved, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"A(Hy-MT2) 스냅샷 {sum(len(v) for v in saved.values()):,}키 -> {SNAPSHOT}")
+        print(f"A(Hy-MT3) 스냅샷 {sum(len(v) for v in saved.values()):,}키 -> {SNAPSHOT}")
         return 0
 
     if not args.run:
@@ -122,7 +122,7 @@ def main() -> int:
 
     a = json.loads(SNAPSHOT.read_text(encoding="utf-8")) if SNAPSHOT.exists() else {}
     if not a:
-        print("A 스냅샷이 아직 없습니다(Hy-MT2가 끝난 뒤 --snapshot → --run으로 적용)")
+        print("A 스냅샷이 아직 없습니다(Hy-MT3가 끝난 뒤 --snapshot → --run으로 적용)")
         return 0
 
     ratios: list[float] = []
@@ -174,7 +174,7 @@ def main() -> int:
                     target[key] = av
                     chosen_a += 1
 
-    print(f"선택: Hy-MT2 {chosen_a} | EXAONE {chosen_b} (규칙 통과로 뒤집은 것 {gate_fixed}) | EXAONE 실패 {no_b}키는 Hy-MT2 유지")
+    print(f"선택: Hy-MT3 {chosen_a} | EXAONE {chosen_b} (규칙 통과로 뒤집은 것 {gate_fixed}) | EXAONE 실패 {no_b}키는 Hy-MT3 유지")
     for key, av, bv, why in examples[:5]:
         print(f"  [{why}] {key}\n    MT2 : {av[:70]}\n    EXAO: {bv[:70]}")
 

@@ -29,5 +29,6 @@
   "wait.countdown": "Gaat verder over {seconds}s",
   "wait.held": "Wachten tot je antwoordt",
   "wait.paused": "Gepauzeerd · {seconds}s resterend",
+  "wait.rejectCountdown": "Wordt afgewezen over {seconds}s",
   "wait.takeTime": "Neem de tijd"
 }

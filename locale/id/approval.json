@@ -4,6 +4,7 @@
   "detail.aria": "Detail persetujuan",
   "escalation": "Alat {toolName} meminta eksekusi istimewa",
   "reject": "Tolak",
+  "rejectCountdown": "Menolak ({seconds}s)",
   "rememberChoice": "Ingat pilihan saya",
   "rememberChoiceForApp": "Ingat pilihan saya untuk aplikasi ini",
   "waiting": "Menunggu persetujuan"

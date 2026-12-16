@@ -29,5 +29,6 @@
   "wait.countdown": "Tiếp tục sau {seconds}s",
   "wait.held": "Đang chờ cho đến khi bạn trả lời",
   "wait.paused": "Đã tạm dừng · còn lại {seconds}s",
+  "wait.rejectCountdown": "Đang từ chối trong {seconds}s",
   "wait.takeTime": "Cần thêm thời gian"
 }

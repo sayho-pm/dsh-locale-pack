@@ -4,6 +4,7 @@
   "detail.aria": "Goedkeuringsdetails",
   "escalation": "Tool {toolName} vraagt om uitvoering met verhoogde rechten",
   "reject": "Weigeren",
+  "rejectCountdown": "Afwijzen ({seconds}s)",
   "rememberChoice": "Mijn keuze onthouden",
   "rememberChoiceForApp": "Mijn keuze voor deze app onthouden",
   "waiting": "Wachten op goedkeuring"

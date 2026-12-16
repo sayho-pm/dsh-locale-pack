@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""한국어 2단계 번역 — 로컬 Hy-MT2 1차 → 클라우드 사슬 2차.
+"""한국어 2단계 번역 — 로컬 Hy-MT3 1차 → 클라우드 사슬 2차.
 
-2026-11-07 세호 지시: 한국어는 MT2로 초안을 뽑은 뒤 같은 키를 클라우드 사슬로
+2026-11-07 세호 지시: 한국어는 로컬 모델(MT3)로 초안을 뽑은 뒤 같은 키를 클라우드 사슬로
 다시 번역한다. 1차 값은 비교용으로 tar 백업에 남긴다.
 
   python3 tools/two_pass.py --langs ko
@@ -65,7 +65,7 @@ def run_worker(lang: str, args: argparse.Namespace, cloud: bool) -> int:
            "--langs", lang, "--batch", str(args.batch), "--workers", str(args.workers)]
     if cloud:
         cmd.append("--cloud")
-    print(f"\n=== {'2차 클라우드' if cloud else '1차 로컬 MT2'} ===", flush=True)
+    print(f"\n=== {'2차 클라우드' if cloud else '1차 로컬 MT3'} ===", flush=True)
     print(" ".join(cmd), flush=True)
     return subprocess.call(cmd, cwd=str(ROOT))
 
@@ -88,7 +88,7 @@ def main() -> int:
             continue
 
         stamp = time.strftime("%Y%m%d_%H%M")
-        backup = ROOT.parent / f"locale_{lang}_mt2_{stamp}.tgz"
+        backup = ROOT.parent / f"locale_{lang}_mt3_{stamp}.tgz"
         with tarfile.open(backup, "w:gz") as tar:
             tar.add(LOCALE / lang, arcname=f"locale/{lang}")
         print(f"[{lang}] 1차 값 백업 → {backup.name}", flush=True)

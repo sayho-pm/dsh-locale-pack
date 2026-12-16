@@ -29,5 +29,6 @@
   "wait.countdown": "Fortsätter om {seconds} s",
   "wait.held": "Väntar tills du svarar",
   "wait.paused": "Pausat, {seconds} s kvar",
+  "wait.rejectCountdown": "Avvisas om {seconds}s",
   "wait.takeTime": "Ta tid"
 }

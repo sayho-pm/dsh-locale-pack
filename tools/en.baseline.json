@@ -61,7 +61,8 @@
     "allow": "Allow",
     "allowOnce": "Allow once",
     "rememberChoice": "Remember my choice",
-    "rememberChoiceForApp": "Remember my choice for this app"
+    "rememberChoiceForApp": "Remember my choice for this app",
+    "rejectCountdown": "Reject ({seconds}s)"
   },
   "chat": {
     "message.stepProcess.thinking": "Analyzing the request",
@@ -1201,7 +1202,20 @@
     "action.getStateChanges": "Read window changes",
     "action.getAppStateChanges": "Read app changes",
     "action.placeCursorBefore": "Place cursor before",
-    "action.placeCursorAfter": "Place cursor after"
+    "action.placeCursorAfter": "Place cursor after",
+    "firstUse.title": "New feature: computer use",
+    "firstUse.lead": "DeepSeek Harness can now operate desktop apps for you.",
+    "firstUse.macosPermissions": "Computer use needs the Accessibility and Screen Recording permissions. Open Plugin settings and grant them before you start.",
+    "firstUse.approvalLabel": "Per-app approval",
+    "firstUse.approvalBody": "You'll be asked to approve any app before the agent accesses it.",
+    "firstUse.backgroundLabel": "Background first",
+    "firstUse.backgroundBody": "Actions run in the background whenever possible and won't take over your mouse or keyboard unless you allow it.",
+    "firstUse.stopLabel": "Stop anytime",
+    "firstUse.stopBody": "Pressing Stop in the conversation stops all operations.",
+    "firstUse.settingsHint": "In Plugins → Computer use, you can turn this feature on or off and configure app permissions and preferences.",
+    "firstUse.openSettings": "Plugin settings",
+    "firstUse.acknowledge": "Got it",
+    "firstUse.acknowledgeCountdown": "Got it ({seconds}s)"
   },
   "cuaPermissions": {
     "question": "Allow agent to control this application via computer use?",
@@ -1345,7 +1359,20 @@
     "action.getStateChanges": "Read window changes",
     "action.getAppStateChanges": "Read app changes",
     "action.placeCursorBefore": "Place cursor before",
-    "action.placeCursorAfter": "Place cursor after"
+    "action.placeCursorAfter": "Place cursor after",
+    "firstUse.title": "New feature: computer use",
+    "firstUse.lead": "DeepSeek Harness can now operate desktop apps for you.",
+    "firstUse.macosPermissions": "Computer use needs the Accessibility and Screen Recording permissions. Open Plugin settings and grant them before you start.",
+    "firstUse.approvalLabel": "Per-app approval",
+    "firstUse.approvalBody": "You'll be asked to approve any app before the agent accesses it.",
+    "firstUse.backgroundLabel": "Background first",
+    "firstUse.backgroundBody": "Actions run in the background whenever possible and won't take over your mouse or keyboard unless you allow it.",
+    "firstUse.stopLabel": "Stop anytime",
+    "firstUse.stopBody": "Pressing Stop in the conversation stops all operations.",
+    "firstUse.settingsHint": "In Plugins → Computer use, you can turn this feature on or off and configure app permissions and preferences.",
+    "firstUse.openSettings": "Plugin settings",
+    "firstUse.acknowledge": "Got it",
+    "firstUse.acknowledgeCountdown": "Got it ({seconds}s)"
   },
   "deepseek-model-label-1017": {
     "badge.label": "1017"
@@ -3167,7 +3194,8 @@
     "plan.header": "Plan review",
     "plan.approve": "Approve",
     "plan.decline": "Refuse",
-    "plan.discuss": "Request changes"
+    "plan.discuss": "Request changes",
+    "wait.rejectCountdown": "Rejecting in {seconds}s"
   },
   "read-aloud": {
     "read": "Read aloud",

@@ -29,5 +29,6 @@
   "wait.countdown": "Продовження через {seconds} с",
   "wait.held": "Очікування, доки ви відповісте",
   "wait.paused": "Призупинено · залишилося {seconds} с",
+  "wait.rejectCountdown": "Відхилення за {seconds} с",
   "wait.takeTime": "Не поспішати"
 }

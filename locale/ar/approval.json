@@ -4,6 +4,7 @@
   "detail.aria": "تفاصيل الموافقة",
   "escalation": "الأداة {toolName} تطلب تنفيذا بصلاحيات مرتفعة",
   "reject": "رفض",
+  "rejectCountdown": "رفض ({seconds}ث)",
   "rememberChoice": "تذكّر اختياري",
   "rememberChoiceForApp": "تذكّر اختياري لهذا التطبيق",
   "waiting": "في انتظار الموافقة"

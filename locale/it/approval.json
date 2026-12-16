@@ -4,6 +4,7 @@
   "detail.aria": "Dettagli dell'approvazione",
   "escalation": "Lo strumento {toolName} richiede esecuzione con privilegi",
   "reject": "Rifiuta",
+  "rejectCountdown": "Rifiuta ({seconds}s)",
   "rememberChoice": "Ricorda la mia scelta",
   "rememberChoiceForApp": "Ricorda la mia scelta per questa app",
   "waiting": "In attesa di approvazione"

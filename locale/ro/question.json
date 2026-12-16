@@ -29,5 +29,6 @@
   "wait.countdown": "Continuă în {seconds}s",
   "wait.held": "Se așteaptă până răspunzi",
   "wait.paused": "În pauză · {seconds}s rămase",
+  "wait.rejectCountdown": "Respingere în {seconds}s",
   "wait.takeTime": "Ia-ți timp"
 }

@@ -29,5 +29,6 @@
   "wait.countdown": "המשך בעוד {seconds} שניות",
   "wait.held": "ממתין עד שתענה",
   "wait.paused": "מושהה · נותרו {seconds} שניות",
+  "wait.rejectCountdown": "דחייה בת {seconds}s",
   "wait.takeTime": "קח זמן"
 }

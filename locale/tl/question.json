@@ -29,5 +29,6 @@
   "wait.countdown": "Magpapatuloy sa loob ng {seconds}s",
   "wait.held": "Naghihintay hanggang sumagot ka",
   "wait.paused": "Naka-pause, {seconds}s ang natitira",
+  "wait.rejectCountdown": "Tinatanggihan sa {seconds}s",
   "wait.takeTime": "Maglaan ng oras"
 }

@@ -2,7 +2,7 @@
 
 <p align="right"><strong>English</strong> | <a href="README.ko.md">한국어</a> | <a href="README.zh-TW.md">繁體中文</a> | <a href="README.id.md">Bahasa Indonesia</a> | <a href="README.vi.md">Tiếng Việt</a> | <a href="README.tr.md">Türkçe</a></p>
 
-<p align="center"><img src="docs/pack-overview.png" alt="dsh-locale-pack overview: 23 language dictionaries, 128,754 translated entries, DeepSeek Harness 0.3.0-rc.2, the supported languages, and the git clone install command" width="100%"></p>
+<p align="center"><img src="docs/pack-overview.png" alt="dsh-locale-pack overview: 23 language dictionaries, 129,398 translated entries, DeepSeek Harness 0.3.0-rc.3, the supported languages, and the git clone install command" width="100%"></p>
 
 A locale pack for DeepSeek Harness, covering both the desktop app and the browser edition. It registers 23 dictionaries in the language picker, one for each language DeepSeek Harness does not ship. Strings that are not translated yet fall back to English, so the screen stays readable while coverage grows. With the built-in English and Simplified Chinese, 25 languages are selectable after install. The pack is kept up to date with the latest DeepSeek Harness release. It is also listed in [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness), the community index of DSH plugins and tools.
 
@@ -31,7 +31,7 @@ DeepSeek Harness shipped English and Simplified Chinese at launch; it ships eigh
 | فارسی | `fa` | Kiswahili | `sw` |
 | Yorùbá | `yo` |  |  |
 
-23 languages, 5,598 keys each — 128,754 translated entries in all. The dictionaries are refreshed whenever DeepSeek Harness ships a new release; the pack currently tracks `0.3.0-rc.2`.
+23 languages, 5,626 keys each — 129,398 translated entries in all. The dictionaries are refreshed whenever DeepSeek Harness ships a new release; the pack currently tracks `0.3.0-rc.3`.
 
 ## Install
 
@@ -40,7 +40,7 @@ The DeepSeek Harness desktop app has to be installed first. There are two ways t
 ### Install from npm
 
 ```bash
-dsh plugin --profile desktop add dsh-locale-pack@0.11.0
+dsh plugin --profile desktop add dsh-locale-pack@0.11.1
 ```
 
 For the web profile, change `--profile desktop` to `--profile web`.
@@ -110,7 +110,7 @@ tools/smoke.mjs            Smoke test
 tools/check-keep.mjs       Translation quality check
 tools/translate_worker.py  Translation worker (runs outside the chat session)
 tools/clean-romanized.py   Fixes transliteration slips
-tools/en.baseline.json     English baseline (DeepSeek Harness 0.3.0-rc.2)
+tools/en.baseline.json     English baseline (DeepSeek Harness 0.3.0-rc.3)
 ```
 
 ## Editing a string
@@ -151,4 +151,4 @@ Maintainers who run the translation pipeline will find the commands in [MAINTAIN
 
 MIT
 
-<!-- pack-facts: version=0.11.0 dsh=0.3.0-rc.2 languages=23 keys=5,598 entries=128,754 bundle="9.4 MB" -->
+<!-- pack-facts: version=0.11.1 dsh=0.3.0-rc.3 languages=23 keys=5,626 entries=129,398 bundle="9.5 MB" -->

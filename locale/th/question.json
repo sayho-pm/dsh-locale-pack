@@ -29,5 +29,6 @@
   "wait.countdown": "ดำเนินการต่อในอีก {seconds} วินาที",
   "wait.held": "กำลังรอจนกว่าคุณจะตอบ",
   "wait.paused": "หยุดชั่วคราว เหลืออีก {seconds} วินาที",
+  "wait.rejectCountdown": "กำลังปฏิเสธใน {seconds}วินาที",
   "wait.takeTime": "ใช้เวลา"
 }

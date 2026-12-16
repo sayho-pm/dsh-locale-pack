@@ -29,5 +29,6 @@
   "wait.countdown": "Yóò tẹ̀síwájú ní {seconds}s",
   "wait.held": "Dúró títí kí ìwọ tó dáhùn",
   "wait.paused": "Ti dádúró, {seconds}s kù",
+  "wait.rejectCountdown": "A ń kọ̀ nínú aaya {seconds}",
   "wait.takeTime": "Gbà àkókò"
 }

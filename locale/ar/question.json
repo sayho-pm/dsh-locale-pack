@@ -29,5 +29,6 @@
   "wait.countdown": "المتابعة بعد {seconds} ث",
   "wait.held": "في انتظار إجابتك",
   "wait.paused": "إيقاف مؤقت · المتبقي {seconds} ث",
+  "wait.rejectCountdown": "رفض في {seconds} ثانية",
   "wait.takeTime": "خذ وقتك"
 }

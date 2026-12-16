@@ -4,7 +4,7 @@ This file is for people who run the translation pipeline and cut releases. Users
 
 ## Translation pipeline
 
-Translation runs as a separate process from any chat session. The default path is local: `tools/translate_worker.py` calls a Hy-MT2 7B server on port 18081, so no source string leaves the machine.
+Translation runs as a separate process from any chat session. The default path is local: `tools/translate_worker.py` calls a Hy-MT3 7B server on port 18081, so no source string leaves the machine.
 
 ```bash
 python3 tools/translate_worker.py --langs ja,de      # specific languages

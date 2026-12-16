@@ -29,5 +29,6 @@
   "wait.countdown": "ادامه در {seconds} ثانیه",
   "wait.held": "در انتظار پاسخ شما",
   "wait.paused": "متوقف شده؛ {seconds} ثانیه باقی مانده",
+  "wait.rejectCountdown": "رد کردن در {seconds}s",
   "wait.takeTime": "زمان بگیرید"
 }

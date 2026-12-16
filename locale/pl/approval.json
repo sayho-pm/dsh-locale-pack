@@ -4,6 +4,7 @@
   "detail.aria": "Szczegóły zatwierdzenia",
   "escalation": "Narzędzie {toolName} prosi o uprzywilejowane wykonanie",
   "reject": "Odrzuć",
+  "rejectCountdown": "Odrzuć ({seconds}s)",
   "rememberChoice": "Zapamiętaj mój wybór",
   "rememberChoiceForApp": "Zapamiętaj mój wybór dla tej aplikacji",
   "waiting": "Oczekiwanie na zatwierdzenie"

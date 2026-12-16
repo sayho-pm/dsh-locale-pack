@@ -29,5 +29,6 @@
   "wait.countdown": "Kontynuacja za {seconds} s",
   "wait.held": "Oczekiwanie na Twoją odpowiedź",
   "wait.paused": "Wstrzymano, pozostało {seconds} s",
+  "wait.rejectCountdown": "Odrzucanie za {seconds}s",
   "wait.takeTime": "Zrób pauzę"
 }

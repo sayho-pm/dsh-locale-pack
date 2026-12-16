@@ -4,6 +4,7 @@
   "detail.aria": "Деталі схвалення",
   "escalation": "Інструмент {toolName} запитує привілейоване виконання",
   "reject": "Відхилити",
+  "rejectCountdown": "Відхилити ({seconds}s)",
   "rememberChoice": "Запам'ятати мій вибір",
   "rememberChoiceForApp": "Запам'ятати мій вибір для цього застосунку",
   "waiting": "Очікування схвалення"

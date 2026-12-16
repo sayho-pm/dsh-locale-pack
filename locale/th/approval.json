@@ -4,6 +4,7 @@
   "detail.aria": "รายละเอียดการอนุมัติ",
   "escalation": "เครื่องมือ {toolName} ขอสิทธิ์ดำเนินการระดับพิเศษ",
   "reject": "ปฏิเสธ",
+  "rejectCountdown": "ปฏิเสธ ({seconds}วินาที)",
   "rememberChoice": "จดจำการเลือกของฉัน",
   "rememberChoiceForApp": "จดจำการเลือกของฉันสำหรับแอปนี้",
   "waiting": "กำลังรอการอนุมัติ"

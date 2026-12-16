@@ -29,5 +29,6 @@
   "wait.countdown": "{seconds} সেকেন্ড পরে অব্যাহত হবে",
   "wait.held": "আপনার উত্তরের জন্য অপেক্ষা করছে",
   "wait.paused": "বিরাম দেওয়া হয়েছে · {seconds} সেকেন্ড বাকি",
+  "wait.rejectCountdown": "প্রত্যাখ্যান করা হচ্ছে {seconds}s-এ",
   "wait.takeTime": "সময় নিন"
 }

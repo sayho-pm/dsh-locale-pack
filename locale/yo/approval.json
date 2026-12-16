@@ -4,6 +4,7 @@
   "detail.aria": "Àwọn àlàyé ìfọwọ́sì",
   "escalation": "irinṣẹ́ {toolName} béèrè fún ìṣiṣẹ́ pàtàkì",
   "reject": "Kọ̀",
+  "rejectCountdown": "Kọ̀ ({seconds}s)",
   "rememberChoice": "Rántí ọ̀ràn tí mo yàn",
   "rememberChoiceForApp": "Rántí ọ̀ràn tí mo yàn fún ohun èlò yìí",
   "waiting": "Ń dúró fún ìfọwọ́sì"

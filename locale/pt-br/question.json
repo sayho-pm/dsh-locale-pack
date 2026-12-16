@@ -29,5 +29,6 @@
   "wait.countdown": "Continuando em {seconds}s",
   "wait.held": "Aguardando sua resposta",
   "wait.paused": "Pausado · {seconds}s restantes",
+  "wait.rejectCountdown": "Rejeitando em {seconds}s",
   "wait.takeTime": "Leva tempo"
 }

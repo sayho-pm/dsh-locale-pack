@@ -29,5 +29,6 @@
   "wait.countdown": "Melanjutkan dalam {seconds} dtk",
   "wait.held": "Menunggu hingga Anda menjawab",
   "wait.paused": "Dijeda · {seconds} dtk tersisa",
+  "wait.rejectCountdown": "Menolak dalam {seconds}s",
   "wait.takeTime": "Luangkan waktu"
 }

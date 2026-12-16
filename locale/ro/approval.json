@@ -4,6 +4,7 @@
   "detail.aria": "Detaliile aprobării",
   "escalation": "Instrumentul {toolName} solicită execuție privilegiată",
   "reject": "Respinge",
+  "rejectCountdown": "Respinge ({seconds}s)",
   "rememberChoice": "Memorează alegerea mea",
   "rememberChoiceForApp": "Memorează alegerea mea pentru această aplicație",
   "waiting": "Se așteaptă aprobarea"

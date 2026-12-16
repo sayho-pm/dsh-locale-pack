@@ -94,6 +94,18 @@ for (const lang of langs) {
         hard.push(`${where}: Enter가 Esc로 바뀜`);
       }
 
+      // I. 'On line'을 온라인 상태로 옮긴 것. 엑셀·소스 미리보기 사이드바의
+      //    'On line'은 파일의 줄을 뜻한다. 22개 언어에서 반복된 오역이다.
+      const ONLINE = /(online|온라인|線上|在线|在線|上線|連線|آنلاین|آن لائن|ऑनलाइन|ऑन लाइन|অনলাইন|অন লাইন|אונליין|ברשת|ออนไลน์|çevrimiçi|онлайн|в мережі|у мережі|متصل)/i;
+      if (en.trim() === 'On line' && ONLINE.test(value)) {
+        hard.push(`${where}: "On line"이 온라인으로 바뀜`);
+      }
+
+      // J. 한국어에서 'your'를 '귀하'로 옮긴 것. 한국어 UI는 '사용자'로 쓴다(MT3 반복 오역).
+      if (lang === 'ko' && /귀하/.test(value)) {
+        hard.push(`${where}: 귀하 (한국어 UI는 "사용자")`);
+      }
+
       // F. 도구 이름이 더 긴 문구에 남은 것.
       //    도구 이름은 '그 자체가 값'일 때만 영어로 둔다. 문구 안에 들어가면 함께 번역한다.
       if (value !== en.trim()) {

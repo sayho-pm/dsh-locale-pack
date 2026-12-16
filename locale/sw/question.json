@@ -29,5 +29,6 @@
   "wait.countdown": "Inaendelea baada ya sekunde {seconds}",
   "wait.held": "Inangoja mpaka ujibu",
   "wait.paused": "Imesimamishwa, zimesalia sekunde {seconds}",
+  "wait.rejectCountdown": "Inakataliwa katika {seconds}s",
   "wait.takeTime": "Chukua muda"
 }
