@@ -1,6 +1,6 @@
 {
   "package": "@deepseek-ai/dsh-client-locale",
-  "version": "0.3.0-rc.3",
+  "version": "0.3.0-rc.5",
   "languages": [
     "de",
     "en",
