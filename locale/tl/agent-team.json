@@ -13,6 +13,7 @@
   "disable.warning": "Ang pag-disable nito ay maaaring makaapekto sa muling paggamit ng cache, magpataas sa paggamit at gastos sa mga token sa hinaharap, at makaapekto sa kooperasyon sa kasalukuyang gawain.",
   "failure": "Hindi wasto ang nakaimbak na talaan ng gawain: {message}",
   "hover.owner": "May-ari: {name}",
+  "mode.defaultFailed": "Nagbago ang mode ng team para sa sesyong ito. Hindi naitukoy kung na-save ang default para sa mga bagong sesyon.",
   "mode.description": "Magkoordina ng trabaho at progreso sa pagitan ng mga agent gamit ang shared na board ng mga gawain para sa mas magagandang resulta sa mga kumplikadong gawain, na may kaakibat na mas mataas na gastos sa mga token.",
   "mode.failed": "Hindi makumpirma kung na-save ang setting ng pagtutulungan ng mga agent. Subukan muli: {message}",
   "mode.label": "I-enable ang pagtutulungan ng mga agent",

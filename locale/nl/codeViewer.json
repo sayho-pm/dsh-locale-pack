@@ -1,0 +1,21 @@
+{
+  "close": "Zoek sluiten",
+  "copied": "Gekopieerd",
+  "copy": "Kopiëren",
+  "copyFailed": "Kopiëren is mislukt. Probeer opnieuw.",
+  "currentMatch": "Huidige match",
+  "editor": "Code",
+  "find": "Zoeken",
+  "highlightFailed": "Syntax-highlighting kon niet worden geladen.",
+  "loading": "Document wordt weergegeven...",
+  "matchCase": "Lettergevoelig zoeken",
+  "matchCount": "{current} van {total}",
+  "next": "Volgende",
+  "noResults": "Geen resultaten",
+  "onLine": "Op regel",
+  "partial": "Zoek omvat alleen geladen inhoud",
+  "previous": "Vorige",
+  "regexp": "Reguliere expressie",
+  "search": "Zoeken in bestand",
+  "wholeWord": "Heel woord"
+}

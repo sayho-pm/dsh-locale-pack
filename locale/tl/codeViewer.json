@@ -1,0 +1,21 @@
+{
+  "close": "Isara ang paghahanap",
+  "copied": "Nakopya",
+  "copy": "Kopyahin",
+  "copyFailed": "Bumigo ang pagkopya. Subukang muli.",
+  "currentMatch": "Kasalukuyang tugma",
+  "editor": "Code",
+  "find": "Hanapin",
+  "highlightFailed": "Bumigo ang pag-highlight ng syntax na ma-load.",
+  "loading": "Nagre-render ng dokumento...",
+  "matchCase": "Ibanghayin ang kaso",
+  "matchCount": "{current} sa {total}",
+  "next": "Susunod",
+  "noResults": "Walang resulta",
+  "onLine": "Nasa linya",
+  "partial": "Kasama lamang sa paghahanap ang na-load na nilalaman",
+  "previous": "Nauna",
+  "regexp": "Regular expression",
+  "search": "Hanapin sa file",
+  "wholeWord": "Buong salita"
+}

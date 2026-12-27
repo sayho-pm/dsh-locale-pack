@@ -1,0 +1,21 @@
+{
+  "close": "Stäng sökning",
+  "copied": "Kopierat",
+  "copy": "Kopiera",
+  "copyFailed": "Kopiering misslyckades. Försök igen.",
+  "currentMatch": "Aktuell match",
+  "editor": "Kod",
+  "find": "Sök",
+  "highlightFailed": "Syntaxmarkering misslyckades med att laddas.",
+  "loading": "Renderar dokument...",
+  "matchCase": "Betrakta storlek på bokstäver",
+  "matchCount": "{current} av {total}",
+  "next": "Nästa",
+  "noResults": "Inga resultat",
+  "onLine": "På rad",
+  "partial": "Sökningen inkluderar endast laddat innehåll",
+  "previous": "Föregående",
+  "regexp": "Reguljär uttryck",
+  "search": "Sök i fil",
+  "wholeWord": "Hel ord"
+}

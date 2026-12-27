@@ -21,5 +21,6 @@
   "trigger.fallback": "Selecionar modelo",
   "trigger.loading": "Carregando modelos…",
   "trigger.selectAria": "Selecionar modelo",
+  "trigger.team": "Equipe",
   "warning.groupLoad": "{name} falhou ao carregar: {message}"
 }

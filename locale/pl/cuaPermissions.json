@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Włącz używanie komputera",
   "failed": "Nie udało się zaktualizować uprawnień: {message}",
+  "failedDisable": "Nie udało się wyłączyć",
+  "failedEnable": "Nie udało się włączyć",
   "firstUse.acknowledge": "Zrozumiałem",
   "firstUse.acknowledgeCountdown": "Zrozumiałem ({seconds}s)",
   "firstUse.approvalBody": "Zostaniesz poproszony o zatwierdzenie każdej aplikacji, zanim agent uzyska do niej dostęp.",

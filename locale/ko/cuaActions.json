@@ -73,6 +73,8 @@
  "detail.quoted": "“{text}”",
  "enableComputerUse": "컴퓨터 사용 활성화",
  "failed": "권한을 업데이트할 수 없습니다: {message}",
+ "failedDisable": "비활성화할 수 없습니다",
+ "failedEnable": "활성화할 수 없습니다",
  "firstUse.acknowledge": "알겠습니다",
  "firstUse.acknowledgeCountdown": "알겠습니다({seconds}s)",
  "firstUse.approvalBody": "에이전트가 앱에 접근하기 전에 해당 앱을 승인하라는 요청을 받게 됩니다.",

@@ -1,0 +1,21 @@
+{
+  "close": "Pa wíwá dé",
+  "copied": "A ti ṣe àdàkọ",
+  "copy": "Ṣe àdàkọ",
+  "copyFailed": "Kò ṣeé ṣe àdàkọ. Gbìyànjú lẹ́ẹ̀kan sí i.",
+  "currentMatch": "Ìbámu lọ́wọ́lọ́wọ́",
+  "editor": "Kóòdù",
+  "find": "Wá",
+  "highlightFailed": "Kò ṣè é gbé ìmú àwọ̀ hàn fún ìlànà kíkọ kóòdù wọlé.",
+  "loading": "Ń ṣe àfihàn ìwé...",
+  "matchCase": "Bá lẹ́tà ńlá tàbí kékeré mu",
+  "matchCount": "{current} nínú {total}",
+  "next": "Tókàn",
+  "noResults": "Kò sí àbájáde",
+  "onLine": "Ní ìlà",
+  "partial": "Àwárí náà ní àkóónú tí a ti kó wọlé nìkan",
+  "previous": "Èyí tó ṣáájú",
+  "regexp": "Ìṣàfihàn déédéé",
+  "search": "Wá nínú fáìlì",
+  "wholeWord": "Ọ̀rọ̀ pípé"
+}

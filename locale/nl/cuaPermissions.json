@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Gebruik van computer inschakelen",
   "failed": "Kon de rechten niet updaten: {message}",
+  "failedDisable": "Kon niet uitschakelen",
+  "failedEnable": "Kon niet inschakelen",
   "firstUse.acknowledge": "Begrepen",
   "firstUse.acknowledgeCountdown": "Begrepen ({seconds}s)",
   "firstUse.approvalBody": "U wordt gevraagd elke app goed te keuren voordat de agent er toegang toe krijgt.",

@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Autentifică-te din nou",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Anulează",
+  "viewer.driveUnavailableNote": "Această sesiune partajată nu poate accepta mesaje în prezent; actualizați pagina și încercați din nou, iar dacă problema persistă, contactați proprietarul",
   "viewer.empty": "Această sesiune nu are încă conținut de afișat.",
   "viewer.expired": "Această share a expirat și nu mai oferă acces. Solicitați proprietarului să o partajeze din nou.",
   "viewer.expiresAt": "Acces până la {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "Proprietarul nu permite scrierea în această sesiune",
   "viewer.reason.share-stopped": "Partajarea a fost oprită",
   "viewer.reason.source-session-mismatch": "Branchul poartă numele unei sesiuni diferite de cea a partajării",
-  "viewer.reason.source-write-unavailable": "Gazda nu a putut limita sesiunea partajată, așa că nu o poate gestiona",
+  "viewer.reason.source-write-unavailable": "Acest Host nu a finalizat configurarea limitelor de execuție ale sesiunii partajate, deci nu poate conduce această sesiune în prezent; încercați din nou mai târziu și contactați proprietarul dacă problema persistă",
   "viewer.reason.unconfirmed": "Starea actuală a acestei partajări nu a putut fi confirmată; rămâne doar pentru citire până când este confirmată",
   "viewer.reason.viewer-not-authorized": "Contul dumneavoastră nu mai are acces la această partajare",
   "viewer.reason.write-not-implemented": "Această implementare nu susține încă scrierea",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Încercați din nou în curând; dacă rămâne indisponibil, reveniți mai târziu.",
   "viewer.title": "Sesie de lectură exclusivă Liveshare",
   "viewer.transcriptLabel": "Conținutul sesiunii (lectură exclusivă)",
-  "viewer.unreachable": "liveshare: {subject} nu a ajuns la Relay, se încerce din nou",
-  "viewer.writeUnavailableNote": "Proprietarul a acordat drepturi de scriere, dar această sesiune nu poate fi utilizată în prezent; trimiterea devine disponibilă odată ce este pregătită."
+  "viewer.unreachable": "liveshare: {subject} nu a ajuns la Relay, se încerce din nou"
 }

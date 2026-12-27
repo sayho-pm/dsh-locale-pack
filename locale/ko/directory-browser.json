@@ -9,7 +9,7 @@
  "browser.newFolder": "새 폴더",
  "browser.open": "열기",
  "browser.showHidden": "숨겨진 파일 표시",
- "browser.title": "작업 공간 디렉터리 선택",
+ "browser.title": "폴더 선택",
  "browser.truncated": "표시할 폴더가 너무 많아서 처음 부분만 보입니다.",
  "browser.untitledFolder": "제목이 없는 폴더"
 }

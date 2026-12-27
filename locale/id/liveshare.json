@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Masuk lagi",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Tutup",
+  "viewer.driveUnavailableNote": "Sesi bersama ini tidak dapat menerima pesan saat ini; perbarui halaman dan coba lagi, dan hubungi pemilik jika tetap gagal",
   "viewer.empty": "Sesi ini belum memiliki konten untuk ditampilkan.",
   "viewer.expired": "Bagian ini sudah kedaluwarsa dan tidak lagi memberikan akses. Mintalah pemilik untuk berbagi lagi.",
   "viewer.expiresAt": "Akses berlaku hingga {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "Pemilik tidak mengizinkan penulisan pada Sesi ini",
   "viewer.reason.share-stopped": "Proses berbagian telah dihentikan",
   "viewer.reason.source-session-mismatch": "Cabang ini memiliki nama Sesi yang berbeda dengan yang dibawa oleh berbagian",
-  "viewer.reason.source-write-unavailable": "Host ini tidak dapat mengontrol Sesi yang dibagikan sehingga tidak dapat mengendalikannya",
+  "viewer.reason.source-write-unavailable": "Host ini belum menyelesaikan pengaturan batas eksekusi sesi bersama, sehingga tidak dapat menjalankannya saat ini; coba lagi nanti, dan hubungi pemilik jika tetap gagal",
   "viewer.reason.unconfirmed": "Status saat ini dari bagian ini tidak dapat dipastikan; bagian ini tetap dalam mode baca saja sampai statusnya terkonfirmasi",
   "viewer.reason.viewer-not-authorized": "Akun Anda sudah tidak memiliki akses ke berbagian ini lagi",
   "viewer.reason.write-not-implemented": "Penyebaran ini belum mendukung fitur penulisan",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Coba lagi sebentar lagi; jika tetap tidak tersedia, kembali nanti.",
   "viewer.title": "Sesi liveshare hanya baca",
   "viewer.transcriptLabel": "Isi sesi (hanya baca)",
-  "viewer.unreachable": "liveshare: {subject} tidak mencapai Relay, sedang mencoba lagi",
-  "viewer.writeUnavailableNote": "Pemilik telah memberikan hak menulis, tetapi sesi ini tidak dapat digunakan saat ini; pengiriman akan tersedia setelah sesi siap."
+  "viewer.unreachable": "liveshare: {subject} tidak mencapai Relay, sedang mencoba lagi"
 }

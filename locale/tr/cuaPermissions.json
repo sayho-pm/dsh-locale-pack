@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Bilgisayar kullanımını etkinleştir",
   "failed": "İzinler güncellenemedi: {message}",
+  "failedDisable": "Devre dışı bırakılamadı",
+  "failedEnable": "Etkinleştirilemedi",
   "firstUse.acknowledge": "Anlaşıldı",
   "firstUse.acknowledgeCountdown": "Anlaşıldı ({seconds}s)",
   "firstUse.approvalBody": "Ajan herhangi bir uygulamaya erişmeden önce onaylamanız istenecektir.",

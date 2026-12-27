@@ -13,6 +13,7 @@
   "disable.warning": "Ewe kọ ọmọ ọja lọwọ ọmọ ọja ko le ṣe ipo ti awọn ile-ṣe ti o jẹ awọn ile-ṣe ati awọn ile-ṣe ti o jẹ awọn ile-ṣe, ati ko le ṣe ipo ti awọn ile-ṣe ti o jẹ awọn ile-ṣe.",
   "failure": "Ibadan eniyan ti o se ipo ti awọn ọja ti o se ipo: {message}",
   "hover.owner": "Òun: {name}",
+  "mode.defaultFailed": "Ipò ẹgbẹ́ ti yí padà fún sáà yìí. A kò lè fìdí rẹ̀ múlẹ̀ pé a ti fi àṣàyàn àìyípadà pamọ́ fún àwọn sáà túntún.",
   "mode.description": "Koordini iṣẹ ati ipo lọwọ ọmọ ọja pẹlu awọn ọja ti o se ipo ti o jẹ awọn ile-ṣe lati ṣe iṣẹ ti o jẹ kókó, nítorípa o jẹ ọmọ ọja ti o jẹ ọmọ ọja ti o jẹ ọmọ ọja.",
   "mode.failed": "Ko le ṣe aṣẹ lati ṣe ipo ti ọmọ ọja. Ṣe tóun: {message}",
   "mode.label": "Ewe kọ ọmọ ọja",

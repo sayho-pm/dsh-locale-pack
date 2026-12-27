@@ -21,5 +21,6 @@
   "trigger.fallback": "حدد النموذج",
   "trigger.loading": "جارٍ تحميل النماذج…",
   "trigger.selectAria": "حدد النموذج",
+  "trigger.team": "فريق",
   "warning.groupLoad": "{name} فشل في التحميل: {message}"
 }

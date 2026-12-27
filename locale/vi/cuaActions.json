@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Kích hoạt việc sử dụng máy tính",
   "failed": "Không thể cập nhật quyền: {message}",
+  "failedDisable": "Không thể vô hiệu hóa",
+  "failedEnable": "Không thể kích hoạt",
   "firstUse.acknowledge": "Đã hiểu",
   "firstUse.acknowledgeCountdown": "Đã hiểu ({seconds}s)",
   "firstUse.approvalBody": "Bạn sẽ được yêu cầu phê duyệt bất kỳ ứng dụng nào trước khi tác nhân truy cập vào đó.",

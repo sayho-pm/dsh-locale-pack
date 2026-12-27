@@ -9,7 +9,7 @@
   "browser.newFolder": "新資料夾",
   "browser.open": "開啟",
   "browser.showHidden": "顯示隱藏檔案",
-  "browser.title": "選擇工作區目錄",
+  "browser.title": "選取資料夾",
   "browser.truncated": "資料夾過多無法列出；僅顯示開頭部分。",
   "browser.untitledFolder": "未命名資料夾"
 }

@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Activează utilizarea calculatorului",
   "failed": "Nu s-a putut actualiza permisiunile: {message}",
+  "failedDisable": "Nu s-a putut dezactiva",
+  "failedEnable": "Nu s-a putut activa",
   "firstUse.acknowledge": "Am înțeles",
   "firstUse.acknowledgeCountdown": "Am înțeles ({seconds}s)",
   "firstUse.approvalBody": "Veți fi rugat să aprobați orice aplicație înainte ca agentul să o acceseze.",

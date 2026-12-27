@@ -13,6 +13,7 @@
   "disable.warning": "Mengnonaktifkannya dapat mempengaruhi penggunaan kembali cache, meningkatkan penggunaan dan biaya token selanjutnya, serta mempengaruhi kolaborasi pada tugas saat ini.",
   "failure": "Catatan tugas yang disimpan tidak valid: {message}",
   "hover.owner": "Pemilik: {name}",
+  "mode.defaultFailed": "Mode tim telah diubah untuk sesi ini. Tidak dapat memastikan bahwa pengaturan bawaan telah disimpan untuk sesi baru.",
   "mode.description": "Koordinasikan pekerjaan dan kemajuan antar agen menggunakan papan tugas bersama untuk mendapatkan hasil yang lebih baik pada tugas yang kompleks, dengan biaya token yang lebih tinggi.",
   "mode.failed": "Tidak dapat memastikan pengaturan kerja sama tim agen disimpan. Cobalah lagi: {message}",
   "mode.label": "Aktifkan kerja sama tim agen",

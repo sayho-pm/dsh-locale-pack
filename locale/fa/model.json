@@ -21,5 +21,6 @@
   "trigger.fallback": "انتخاب مدل",
   "trigger.loading": "در حال بارگیری مدل‌ها…",
   "trigger.selectAria": "انتخاب مدل",
+  "trigger.team": "تیم",
   "warning.groupLoad": "بارگیری {name} ناموفق بود: {message}"
 }

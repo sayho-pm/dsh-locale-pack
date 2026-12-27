@@ -13,6 +13,7 @@
   "disable.warning": "Desativá-lo pode afetar a reutilização do cache, aumentar o uso e os custos de token subsequentes e prejudicar a colaboração na tarefa atual.",
   "failure": "Registro inválido de tarefa persistida: {message}",
   "hover.owner": "Dono: {name}",
+  "mode.defaultFailed": "O modo de equipe foi alterado para esta sessão. Não foi possível confirmar se o padrão foi salvo para novas sessões.",
   "mode.description": "Coordene o trabalho e o progresso entre agentes com um quadro de tarefas compartilhado para obter melhores resultados em tarefas complexas, com custos de token correspondentemente mais altos.",
   "mode.failed": "Não foi possível confirmar que a configuração do trabalho em equipe de agentes foi salva. Tente novamente: {message}",
   "mode.label": "Ativar trabalho em equipe de agentes",

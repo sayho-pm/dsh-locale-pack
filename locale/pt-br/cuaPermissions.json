@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Ativar uso do computador",
   "failed": "Não foi possível atualizar as permissões: {message}",
+  "failedDisable": "Não foi possível desativar",
+  "failedEnable": "Não foi possível ativar",
   "firstUse.acknowledge": "Entendido",
   "firstUse.acknowledgeCountdown": "Entendido ({seconds}s)",
   "firstUse.approvalBody": "Você será solicitado a aprovar qualquer aplicativo antes que o agente acesse-o.",

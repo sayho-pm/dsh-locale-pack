@@ -1,0 +1,21 @@
+{
+  "close": "Fechar busca",
+  "copied": "Copiado",
+  "copy": "Copiar",
+  "copyFailed": "Falha ao copiar. Tente novamente.",
+  "currentMatch": "Correspondência atual",
+  "editor": "Código",
+  "find": "Procurar",
+  "highlightFailed": "Falha ao carregar o destaque de sintaxe.",
+  "loading": "Renderizando documento...",
+  "matchCase": "Diferenciar maiúsculas de minúsculas",
+  "matchCount": "{current} de {total}",
+  "next": "Próximo",
+  "noResults": "Nenhum resultado",
+  "onLine": "Em linha",
+  "partial": "A busca inclui apenas o conteúdo carregado",
+  "previous": "Anterior",
+  "regexp": "Expressão regular",
+  "search": "Procurar no arquivo",
+  "wholeWord": "Palavra inteira"
+}

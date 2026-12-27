@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Увімкнути використання комп'ютера",
   "failed": "Не вдалося оновити дозволи: {message}",
+  "failedDisable": "Не вдалося вимкнути",
+  "failedEnable": "Не вдалося увімкнути",
   "firstUse.acknowledge": "Зрозуміло",
   "firstUse.acknowledgeCountdown": "Зрозуміло ({seconds}s)",
   "firstUse.approvalBody": "Вас попросять схвалити будь-який застосунок, перш ніж агент отримає до нього доступ.",

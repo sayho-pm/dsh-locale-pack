@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Zaloguj się ponownie",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Zamknąć",
+  "viewer.driveUnavailableNote": "Ta sesja współdzielona nie może obecnie przyjmować wiadomości; odśwież stronę i spróbuj ponownie, a jeśli problem będzie się powtarzał, skontaktuj się z właścicielem",
   "viewer.empty": "Ta sesja nie ma jeszcze żadnej treści do pokazania.",
   "viewer.expired": "To udostępnienie wygasło i nie zapewnia już dostępu. Poproś właściciela o ponowne udostępnienie.",
   "viewer.expiresAt": "Dostęp do {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "Właściciel nie zezwala na zapisywanie w tej sesji",
   "viewer.reason.share-stopped": "Dzielenie się zostało przerwane",
   "viewer.reason.source-session-mismatch": "Gałąź odnosi się do innej sesji niż ta która jest w udostępnieniu",
-  "viewer.reason.source-write-unavailable": "Ten Host nie może kontrolować udostępnianej sesji, więc nie może nią kierować",
+  "viewer.reason.source-write-unavailable": "Ten Host nie zakończył jeszcze ustawiania limitów wykonywania sesji współdzielonej, więc nie może jej teraz uruchomić; spróbuj ponownie później, a jeśli problem będzie się powtarzał, skontaktuj się z właścicielem",
   "viewer.reason.unconfirmed": "Obecny stan tego udostępnienia nie mógł zostać potwierdzony; pozostaje w trybie tylko do odczytu dopóki nie zostanie to zrobione",
   "viewer.reason.viewer-not-authorized": "Twoje konto nie ma już dostępu do tego udostępnienia",
   "viewer.reason.write-not-implemented": "Ta implementacja jeszcze nie obsługuje zapisywania",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Spróbuj ponownie za chwilę; jeśli nadal będzie niedostępna, wróć później.",
   "viewer.title": "Sesja tylko do odczytu w Liveshare",
   "viewer.transcriptLabel": "Treść sesji (tylko do odczytu)",
-  "viewer.unreachable": "liveshare: {subject} nie dotarło do Relay, próbuję ponownie",
-  "viewer.writeUnavailableNote": "Właściciel przyznał prawo do zapisu, ale ta sesja nie może być aktualizowana obecnie; możliwość wysyłania zostanie udostępniona po przygotowaniu."
+  "viewer.unreachable": "liveshare: {subject} nie dotarło do Relay, próbuję ponownie"
 }

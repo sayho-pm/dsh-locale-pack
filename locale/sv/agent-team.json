@@ -13,6 +13,7 @@
   "disable.warning": "Att inaktivera det kan påverka återanvändning av cache, öka efterföljande tokenanvändning och kostnader, samt påverka samarbetet kring den aktuella uppgiften.",
   "failure": "Ogiltig sparad uppgiftspost: {message}",
   "hover.owner": "Ägare: {name}",
+  "mode.defaultFailed": "Lagläget har ändrats för denna session. Det gick inte att bekräfta att standardläget sparades för nya sessioner.",
   "mode.description": "Koordinera arbete och framsteg mellan agenter med ett delat uppgiftsbord för bättre resultat på komplexa uppgifter, vilket medför motsvarande högre tokenkostnader.",
   "mode.failed": "Kunde inte bekräfta att inställningen för agentteamsarbete sparas. Försök igen: {message}",
   "mode.label": "Aktivera agentteamsarbete",

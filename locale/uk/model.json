@@ -21,5 +21,6 @@
   "trigger.fallback": "Вибрати модель",
   "trigger.loading": "Завантаження моделей…",
   "trigger.selectAria": "Вибрати модель",
+  "trigger.team": "Команда",
   "warning.groupLoad": "{name} не вдалося завантажити: {message}"
 }

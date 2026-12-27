@@ -148,6 +148,7 @@
   "viewer.action.signIn": "להיכנס שוב",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "לסגור",
+  "viewer.driveUnavailableNote": "מפגש משותף זה אינו יכול לקבל הודעות כעת; רענן את הדף ונסה שוב, וצור קשר עם הבעלים אם הדבר ממשיך להיכשל",
   "viewer.empty": "אין תוכן להצגה במסגרת המפגש הזה כרגע.",
   "viewer.expired": "השיתוף הזה פג תוקפו ואינו מאפשר יותר גישה. בקשו מהבעלים לשתף שוב.",
   "viewer.expiresAt": "גישה עד {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "הבעלים אינו מאפשר כתיבה בסשן זה",
   "viewer.reason.share-stopped": "השיתוף נעצר",
   "viewer.reason.source-session-mismatch": "הענף נושא שם של סשן שונה מזה של השיתוף",
-  "viewer.reason.source-write-unavailable": "המארח אינו יכול לשלוט בסשן המשותף, ולכן אינו יכול לנהל אותו",
+  "viewer.reason.source-write-unavailable": "מארח זה טרם סיים להגדיר את מגבלות הביצוע של המפגש המשותף, ולכן אינו יכול להפעיל אותו כעת; נסה שוב מאוחר יותר, וצור קשר עם הבעלים אם הדבר ממשיך להיכשל",
   "viewer.reason.unconfirmed": "המצב הנוכחי של השיתוף לא ניתן לאישור; הוא נשאר רק לקריאה עד שייאשר",
   "viewer.reason.viewer-not-authorized": "לחשבון שלך אין יותר גישה לשיתוף זה",
   "viewer.reason.write-not-implemented": "ההפצה הזו עדיין אינה תומכת בכתיבה",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "נסה שוב בקרוב; אם זה יישאר לא זמין, חזור מאוחר יותר.",
   "viewer.title": "מפגש ליבשייר רק לקריאה",
   "viewer.transcriptLabel": "תוכן המפגש (רק לקריאה)",
-  "viewer.unreachable": "liveshare: {subject} לא הגיע לרלי; מנסים שוב",
-  "viewer.writeUnavailableNote": "הבעלים אישר את הכתיבה, אך לא ניתן לנהל את המפגש כרגע; השליחה תהיה זמינה לאחר שהוא יהיה מוכן."
+  "viewer.unreachable": "liveshare: {subject} לא הגיע לרלי; מנסים שוב"
 }

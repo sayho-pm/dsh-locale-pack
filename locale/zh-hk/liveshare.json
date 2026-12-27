@@ -148,6 +148,7 @@
   "viewer.action.signIn": "再次登入",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "關閉",
+  "viewer.driveUnavailableNote": "此共用工作階段目前無法接收訊息；請刷新頁面並再試，若仍持續失敗請聯絡擁有者",
   "viewer.empty": "此工作階段目前還沒有內容可顯示。",
   "viewer.expired": "此分享內容已過期，不再提供存取權限。請請求擁有者再次分享。",
   "viewer.expiresAt": "可存取至{time}為止",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "擁有者不允許對此會話進行寫入操作",
   "viewer.reason.share-stopped": "分享已停止",
   "viewer.reason.source-session-mismatch": "該分支所指定的會話與分享所包含的會話不同",
-  "viewer.reason.source-write-unavailable": "此主機端無法控制被分享的會話，因而無法驅動它",
+  "viewer.reason.source-write-unavailable": "此主機尚未完成設定共用工作階段的執行限制，因此目前無法驅動該工作階段；請稍後再試，若仍持續失敗請聯絡擁有者",
   "viewer.reason.unconfirmed": "此共享內容的目前狀態無法確認；在狀態確認之前將保持為只讀模式",
   "viewer.reason.viewer-not-authorized": "您的帳戶已不再具有存取此分享的權限",
   "viewer.reason.write-not-implemented": "此部署目前還不支援寫入功能",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "請稍後再試；若仍無法使用，請稍後再來。",
   "viewer.title": "Liveshare 只讀會話",
   "viewer.transcriptLabel": "會話內容（只讀）",
-  "viewer.unreachable": "liveshare：{subject} 未能傳達至中繼站，正在重試",
-  "viewer.writeUnavailableNote": "擁有者已授予寫入權限，但此會話目前無法被操作；待準備完成後即可進行傳送。"
+  "viewer.unreachable": "liveshare：{subject} 未能傳達至中繼站，正在重試"
 }

@@ -21,5 +21,6 @@
   "trigger.fallback": "Selecteer model",
   "trigger.loading": "Modellen laden…",
   "trigger.selectAria": "Selecteer model",
+  "trigger.team": "Team",
   "warning.groupLoad": "{name} laden mislukt: {message}"
 }

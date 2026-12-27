@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "啟用電腦使用",
   "failed": "無法更新權限：{message}",
+  "failedDisable": "無法停用",
+  "failedEnable": "無法啟用",
   "firstUse.acknowledge": "明白",
   "firstUse.acknowledgeCountdown": "明白 ({seconds}秒)",
   "firstUse.approvalBody": "代理程式存取任何應用程式前，都會要求您進行批准。",

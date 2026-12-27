@@ -13,6 +13,7 @@
   "disable.warning": "Bunu devre dışı bırakmak önbellek yeniden kullanımını etkileyebilir, sonraki token kullanımını ve maliyetlerini artırabilir ve mevcut görev üzerindeki iş birliğini etkileyebilir.",
   "failure": "Geçerli olmayan kalıcı görev kaydı: {message}",
   "hover.owner": "Sahibi: {name}",
+  "mode.defaultFailed": "Bu oturum için Takım modu değiştirildi. Yeni oturumlar için varsayılanın kaydedilmediği doğrulanamadı.",
   "mode.description": "Karmaşık görevlerde daha iyi sonuçlar elde etmek için ortak bir görev panosu aracılığıyla ajanlar arasında iş ve ilerleme koordinasyonu sağlanır, bu da buna bağlı olarak daha yüksek token maliyetlerine neden olur.",
   "mode.failed": "Ajan ekip çalışması ayarının kaydedildiğinden emin olunamadı. Tekrar deneyin: {message}",
   "mode.label": "Ajan ekip çalışmasını etkinleştir",

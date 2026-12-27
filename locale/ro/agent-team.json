@@ -13,6 +13,7 @@
   "disable.warning": "Desactivarea acesteia poate afecta reutilizarea cache-ului, poate crește utilizarea și costurile de token ulterioare și poate afecta colaborarea la sarcina curentă.",
   "failure": "Înregistrarea nevalidă a sarcinii persistate: {message}",
   "hover.owner": "Proprietar: {name}",
+  "mode.defaultFailed": "Modul echipă a fost schimbat pentru această sesiune. Nu s-a putut confirma că valoarea implicită a fost salvată pentru noile sesiuni.",
   "mode.description": "Coordonați muncile și progresul între agenți cu un tablou de sarcini partajat pentru rezultate mai bune la sarcini complexe, cu costuri corespunzător mai mari de token.",
   "mode.failed": "Nu a fost posibilă confirmarea salvării setării de colaborare a echipei de agenți. Încercați din nou: {message}",
   "mode.label": "Activa colaborarea echipei de agenți",

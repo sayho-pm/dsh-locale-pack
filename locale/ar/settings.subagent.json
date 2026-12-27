@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "عند تفعيلها، يمكن للوكلات اختيار مزود ونموذج ومستوى جهد التفكير لكل وكيل فرعي من بين النماذج المصرح بها أدناه. تُطبق التغييرات فورًا على كل جلسة.",
   "subagentModelSelectionConflict": "تغيّرت الإعدادات في مكان آخر. تجاهل المسودة وحاول مرة أخرى.",
   "subagentModelSelectionEmpty": "لا يعلن أي موفّر للنماذج عن نموذج حاليًا.",
-  "subagentModelSelectionLoadFailed": "تعذّر تحميل النماذج.",
+  "subagentModelSelectionLoadFailed": "لم يتسنَّ تحميل النماذج",
   "subagentModelSelectionLoading": "جارٍ تحميل النماذج…",
   "subagentModelSelectionOff": "يستخدم الوكلاء الفرعيون الإعدادات الافتراضية المكوّنة أو يرثون نموذج الوكيل الأب. وتبقى خيارات النماذج المحفوظة.",
   "subagentModelSelectionPartial": "تعذّر تحميل بعض موفّري النماذج؛ وتبقى الخيارات المحفوظة قابلة للإزالة.",

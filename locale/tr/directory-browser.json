@@ -9,7 +9,7 @@
   "browser.newFolder": "Yeni klasör",
   "browser.open": "Aç",
   "browser.showHidden": "Gizli dosyaları göster",
-  "browser.title": "Çalışma Alanı Dizinini Seç",
+  "browser.title": "Klasör Seç",
   "browser.truncated": "Listelenmek üzere çok fazla klasör var; yalnızca başlangıç kısmı gösteriliyor.",
   "browser.untitledFolder": "Başlıksız klasör"
 }

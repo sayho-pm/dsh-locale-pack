@@ -21,5 +21,6 @@
   "trigger.fallback": "選擇模型",
   "trigger.loading": "正在載入模型…",
   "trigger.selectAria": "選擇模型",
+  "trigger.team": "團隊",
   "warning.groupLoad": "{name}載入失敗：{message}"
 }

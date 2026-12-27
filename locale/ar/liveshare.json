@@ -148,6 +148,7 @@
   "viewer.action.signIn": "تسجيل الدخول مرة أخرى",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "إغلاق",
+  "viewer.driveUnavailableNote": "لا يمكن لهذه الجلسة المشتركة قبول الرسائل الآن؛ حدّث الصفحة وجرّب مرة أخرى، واتصل بالمالك إذا استمر الفشل",
   "viewer.empty": "لا يوجد محتوى لعرضه في هذه الجلسة حتى الآن،",
   "viewer.expired": "انتهت صلاحية هذه المشاركة ولم تعد تمنح الوصول. اطلب من المالك المشاركة مرة أخرى،",
   "viewer.expiresAt": "الوصول حتى {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "لا يسمح المالك بالكتابة في هذه الجلسة",
   "viewer.reason.share-stopped": "توقفت عملية المشاركة",
   "viewer.reason.source-session-mismatch": "الفرع يحمل اسم جلسة مختلف عن الجلسة المشتركة",
-  "viewer.reason.source-write-unavailable": "لا يمكن لهذا الخادم تحديد الجلسة المشتركة، لذلك لا يمكنه التحكم فيها",
+  "viewer.reason.source-write-unavailable": "هذا المضيف لم ينتهِ من إعداد حدود تنفيذ الجلسة المشتركة، لذا لا يستطيع تشغيلها الآن؛ جرّب مرة أخرى لاحقًا، واتصل بالمالك إذا استمر الفشل",
   "viewer.reason.unconfirmed": "لم يتسن التأكد من الحالة الحالية لهذا المشاركة؛ تظل قراءة فقط حتى يتم التأكد منها",
   "viewer.reason.viewer-not-authorized": "حسابك لم يعد يمتلك صلاحية الوصول إلى هذا المشارك",
   "viewer.reason.write-not-implemented": "هذا النشر لا يدعم الكتابة حاليًا",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "جرب مرة أخرى بعد قليل؛ إذا ظلت غير متاحة، عد لاحقًا.",
   "viewer.title": "جلسة قراءة فقط للمشاركة الحية",
   "viewer.transcriptLabel": "محتوى الجلسة (قراءة فقط)",
-  "viewer.unreachable": "liveshare: {subject} لم يصل إلى الريليه، يتم المحاولة مجددًا",
-  "viewer.writeUnavailableNote": "منح المالك حق الكتابة، لكن لا يمكن التحكم في هذه الجلسة في الوقت الحالي؛ سيصبح الإرسال متاحًا بمجرد الاستعداد."
+  "viewer.unreachable": "liveshare: {subject} لم يصل إلى الريليه، يتم المحاولة مجددًا"
 }

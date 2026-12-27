@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "کمپیوٹر استعمال فعال کریں",
   "failed": "اختیارات کو اپ ڈیٹ کرنے میں ناکامی ہوئی: {message}",
+  "failedDisable": "غیر فعال نہیں کیا جا سکا",
+  "failedEnable": "فعال نہیں کیا جا سکا",
   "firstUse.acknowledge": "سمجھ گیا",
   "firstUse.acknowledgeCountdown": "سمجھ گیا ({seconds}s)",
   "firstUse.approvalBody": "ایجنٹ کسی بھی ایپ تک رسائی سے پہلے آپ سے اسے منظور کرنے کو کہا جائے گا۔",

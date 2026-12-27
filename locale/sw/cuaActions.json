@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Washa matumizi ya kompyuta",
   "failed": "Imeshindwa kusasisha ruhusa: {message}",
+  "failedDisable": "Haikuweza kulemeza",
+  "failedEnable": "Haikuweza kuwezesha",
   "firstUse.acknowledge": "Nimeelewa",
   "firstUse.acknowledgeCountdown": "Nimeelewa ({seconds}s)",
   "firstUse.approvalBody": "Utaombwa uidhinishe programu yoyote kabla ya wakala kuifikia.",

@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Mag-log in muli",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Itigil",
+  "viewer.driveUnavailableNote": "Hindi maaaring tumanggap ng mga mensahe ang shared session na ito sa ngayon; i-refresh ang pahina at subukang muli, at makipag-ugnayan sa may-ari kung patuloy pa ring nabibigo",
   "viewer.empty": "Walang nilalaman na ipinapakita sa sesyon na ito sa ngayon.",
   "viewer.expired": "Tapos na ang bisa ng share na ito at hindi na nagbibigay ng access. Hingin sa may-ari na ibahagi muli.",
   "viewer.expiresAt": "Maaaring ma-access hanggang {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "Hindi pinapayagan ng may-ari ang pagsusulat sa sesyong ito",
   "viewer.reason.share-stopped": "Tumigil ang pagbabahagi",
   "viewer.reason.source-session-mismatch": "Ang pangalan ng sangay ay iba sa sesyon na dala ng share",
-  "viewer.reason.source-write-unavailable": "Hindi makontrol ng Host ang sesyong ibinabahagi kaya hindi nito ito mapapatakbo",
+  "viewer.reason.source-write-unavailable": "Hindi pa tapos mag-set up ang Host ng mga limitasyon sa pagpapatakbo ng shared session, kaya hindi nito ito ma-drive sa ngayon; subukang muli mamaya, at makipag-ugnayan sa may-ari kung patuloy pa ring nabibigo",
   "viewer.reason.unconfirmed": "Hindi matukoy ang kasalukuyang kalagayan ng pagbabahagi na ito; nananatili itong read-only hanggang sa matukoy ito",
   "viewer.reason.viewer-not-authorized": "Wala nang access ang iyong account sa share na ito",
   "viewer.reason.write-not-implemented": "Ang deployment na ito ay hindi pa sumusuporta sa pagsusulat",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Subukan muli mamaya; kung mananatiling hindi available, bumalik sa ibang pagkakataon.",
   "viewer.title": "Session ng liveshare na read-only",
   "viewer.transcriptLabel": "Nilalaman ng session (read-only)",
-  "viewer.unreachable": "liveshare: hindi naabot ng {subject} ang Relay, sinusubukang muli",
-  "viewer.writeUnavailableNote": "Binigyan ng may-ari ang karapatang magsulat, ngunit hindi maaaring gamitin ang session na ito sa kasalukuyan; magiging available ang pagpapadala kapag handa na ito."
+  "viewer.unreachable": "liveshare: hindi naabot ng {subject} ang Relay, sinusubukang muli"
 }

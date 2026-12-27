@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "Când este activat, agenții pot alege un furnizor, un model și un nivel de efort de raționament pentru fiecare Subagent din printre modelele autorizate de mai jos. Modificările se aplică imediat în fiecare sesiune.",
   "subagentModelSelectionConflict": "Setările au fost modificate în altă parte. Renunțați la ciornă și încercați din nou.",
   "subagentModelSelectionEmpty": "Niciun furnizor de modele nu oferă momentan un model.",
-  "subagentModelSelectionLoadFailed": "Modelele nu au putut fi încărcate.",
+  "subagentModelSelectionLoadFailed": "Modelele nu au putut fi încărcate",
   "subagentModelSelectionLoading": "Se încarcă modelele…",
   "subagentModelSelectionOff": "Subagenții folosesc valorile implicite configurate sau moștenesc modelul agentului părinte. Alegerile de modele salvate sunt păstrate.",
   "subagentModelSelectionPartial": "Unii furnizori de modele nu au putut fi încărcați; alegerile salvate pot fi în continuare eliminate.",

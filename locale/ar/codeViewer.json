@@ -1,0 +1,21 @@
+{
+  "close": "أغلق البحث",
+  "copied": "تم النسخ",
+  "copy": "انسخ",
+  "copyFailed": "فشل النسخ. جرّب مرة أخرى.",
+  "currentMatch": "المطابقة الحالية",
+  "editor": "كود",
+  "find": "ابحث",
+  "highlightFailed": "فشل تحميل التمييز النحوي.",
+  "loading": "تجهيز المستند...",
+  "matchCase": "مطابقة حالة الأحرف",
+  "matchCount": "{current} من {total}",
+  "next": "التالي",
+  "noResults": "لا توجد نتائج",
+  "onLine": "على السطر",
+  "partial": "البحث يشمل المحتوى المحمّل فقط",
+  "previous": "السابق",
+  "regexp": "تعبير نمطي",
+  "search": "ابحث في الملف",
+  "wholeWord": "كلمة كاملة"
+}

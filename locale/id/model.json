@@ -21,5 +21,6 @@
   "trigger.fallback": "Pilih model",
   "trigger.loading": "Memuat model…",
   "trigger.selectAria": "Pilih model",
+  "trigger.team": "Tim",
   "warning.groupLoad": "{name} gagal dimuat: {message}"
 }

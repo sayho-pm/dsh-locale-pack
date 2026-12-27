@@ -21,5 +21,6 @@
   "trigger.fallback": "Chagua modeli",
   "trigger.loading": "Inapakia modeli…",
   "trigger.selectAria": "Chagua modeli",
+  "trigger.team": "Kikundi",
   "warning.groupLoad": "{name} imeshindwa kupakia: {message}"
 }

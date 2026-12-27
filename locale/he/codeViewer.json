@@ -1,0 +1,21 @@
+{
+  "close": "סגור חיפוש",
+  "copied": "הועתק",
+  "copy": "העתק",
+  "copyFailed": "העתקה נכשלה. נסה שוב.",
+  "currentMatch": "התאמה נוכחית",
+  "editor": "קוד",
+  "find": "חפש",
+  "highlightFailed": "הדגשת תחביר לא הצליחה לטעון.",
+  "loading": "עיבוד מסמך...",
+  "matchCase": "התאמת רישיות",
+  "matchCount": "{current} מתוך {total}",
+  "next": "הבא",
+  "noResults": "אין תוצאות",
+  "onLine": "בשורה",
+  "partial": "החיפוש כולל רק תוכן שנטען",
+  "previous": "קודם",
+  "regexp": "ביטוי רגולרי",
+  "search": "חיפוש בקובץ",
+  "wholeWord": "מילה שלמה"
+}

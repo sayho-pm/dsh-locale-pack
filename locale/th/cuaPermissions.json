@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "เปิดใช้การใช้คอมพิวเตอร์",
   "failed": "ไม่สามารถอัปเดตสิทธิ์ได้: {message}",
+  "failedDisable": "ปิดใช้งานไม่สำเร็จ",
+  "failedEnable": "เปิดใช้งานไม่สำเร็จ",
   "firstUse.acknowledge": "เข้าใจแล้ว",
   "firstUse.acknowledgeCountdown": "เข้าใจแล้ว ({seconds}s)",
   "firstUse.approvalBody": "คุณจะถูกขอให้อนุมัติแอปใด ๆ ก่อนที่เอเจนต์จะเข้าถึงแอปนั้น",

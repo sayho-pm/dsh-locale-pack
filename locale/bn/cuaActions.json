@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "কম্পিউটার ব্যবহার সক্রিয় করুন",
   "failed": "অনুমতি আপডেট করা যায়নি: {message}",
+  "failedDisable": "নিষ্ক্রিয় করা যায়নি",
+  "failedEnable": "সক্রিয় করা যায়নি",
   "firstUse.acknowledge": "বুঝেছি",
   "firstUse.acknowledgeCountdown": "বুঝেছি ({seconds}s)",
   "firstUse.approvalBody": "এজেন্ট কোনো অ্যাপে প্রবেশ করার আগে আপনাকে সেই অ্যাপটি অনুমোদন করতে বলা হবে।",

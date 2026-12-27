@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Ingia tena",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Kufuta",
+  "viewer.driveUnavailableNote": "Kipindi hiki cha pamoja hakiwezi kupokea jumbe kwa sasa; onyesha upya ukurasa kisha ujaribu tena, na wasiliana na mmiliki tatizo likiendelea",
   "viewer.empty": "Sesi hii haija maudhui ya kuchomwa bado.",
   "viewer.expired": "Ushiriki huu umepitwa na wakati na hautoi ufikiaji tena. Mwombe mmiliki ashiriki tena.",
   "viewer.expiresAt": "Unaweza kufikia hadi {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "Mwenyeji hana ruhusa ya kuandika kwenye Sesi hii",
   "viewer.reason.share-stopped": "Ushirikiano umekwisha",
   "viewer.reason.source-session-mismatch": "Tawi limetaja Kipindi tofauti na kile ambacho ushiriki umebeba",
-  "viewer.reason.source-write-unavailable": "Mwenyeji huyu hakuweza kuwekea mipaka Kipindi kilichoshiriwa, kwa hivyo hawezi kukiendesha",
+  "viewer.reason.source-write-unavailable": "Mwenyeji huyu bado hajakamilisha kuweka vikomo vya utekelezaji wa kipindi hiki cha pamoja, hivyo hauwezi kukiendesha kwa sasa; jaribu tena baadaye, na wasiliana na mmiliki tatizo likiendelea",
   "viewer.reason.unconfirmed": "Hali ya sasa ya kushiriki hii haiwezi kukubaliwa; itabaki ya kusoma tu hadi iwekwe",
   "viewer.reason.viewer-not-authorized": "Hesabu yako haiwezi tena kufikia enkutoto hii",
   "viewer.reason.write-not-implemented": "Uwekaji huu hauwezi sasa kusaidia kuandika",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Jaribu tena baadaye; ikiwa bado hazijawezi kutumika, rudi baadaye.",
   "viewer.title": "Sesi ya kusoma tu ya Liveshare",
   "viewer.transcriptLabel": "Maudhui ya sesi (kusoma tu)",
-  "viewer.unreachable": "liveshare: {subject} haijapita kwa Relay, tunajaribu tena",
-  "viewer.writeUnavailableNote": "Mmiliki ameruhusu kuandika, lakini kipindi hiki hakiwezi kuendeshwa kwa sasa; kutuma kutapatikana mara kitakapokuwa tayari."
+  "viewer.unreachable": "liveshare: {subject} haijapita kwa Relay, tunajaribu tena"
 }

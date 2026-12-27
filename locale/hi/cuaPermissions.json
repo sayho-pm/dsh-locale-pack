@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "कंप्यूटर उपयोग सक्षम करें",
   "failed": "परमिशनों को अपडेट नहीं किया जा सका: {message}",
+  "failedDisable": "निष्क्रिय नहीं किया जा सका",
+  "failedEnable": "सक्रिय नहीं किया जा सका",
   "firstUse.acknowledge": "समझ गया",
   "firstUse.acknowledgeCountdown": "समझ गया ({seconds}s)",
   "firstUse.approvalBody": "एजेंट के किसी भी ऐप तक पहुँचने से पहले आपसे उस ऐप को अनुमोदित करने को कहा जाएगा।",

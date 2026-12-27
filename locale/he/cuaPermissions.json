@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "הפעל שימוש במחשב",
   "failed": "לא ניתן היה לעדכן את הרשאות: {message}",
+  "failedDisable": "לא ניתן היה להשבית",
+  "failedEnable": "לא ניתן היה להפעיל",
   "firstUse.acknowledge": "הבנתי",
   "firstUse.acknowledgeCountdown": "הבנתי ({seconds}s)",
   "firstUse.approvalBody": "יידרש ממך לאשר כל אפליקציה לפני שהסוכן יגיש אליה גישה.",

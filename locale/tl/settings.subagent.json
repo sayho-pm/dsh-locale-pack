@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "Kapag binuksan, maaaring pumili ang mga agent ng provider, modelo, at antas ng pagsisikap sa pag-iisip para sa bawat Subagent mula sa mga awtorisadong modelo sa ibaba. Ang mga pagbabago ay agad na nalalapat sa bawat sesyon.",
   "subagentModelSelectionConflict": "Nagbago ang mga setting sa ibang lugar. Itapon ang iyong burador at subukang muli.",
   "subagentModelSelectionEmpty": "Walang provider ng modelo na kasalukuyang nag-aalok ng modelo.",
-  "subagentModelSelectionLoadFailed": "Hindi ma-load ang mga modelo.",
+  "subagentModelSelectionLoadFailed": "Hindi na-load ang mga modelo",
   "subagentModelSelectionLoading": "Naglo-load ng mga modelo…",
   "subagentModelSelectionOff": "Gumagamit ang mga subagent ng mga nakatakdang default o nagmamana ng modelo mula sa parent agent. Nananatili ang mga naka-save na piniling modelo.",
   "subagentModelSelectionPartial": "Hindi ma-load ang ilang provider ng modelo; nananatiling maaaring alisin ang mga naka-save na pinili.",

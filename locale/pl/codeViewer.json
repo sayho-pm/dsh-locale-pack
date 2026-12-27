@@ -1,0 +1,21 @@
+{
+  "close": "Zamknij wyszukiwanie",
+  "copied": "Skopiowano",
+  "copy": "Skopiuj",
+  "copyFailed": "Nie udało się skopiować. Spróbuj ponownie.",
+  "currentMatch": "Obecne dopasowanie",
+  "editor": "Kod",
+  "find": "Znajdź",
+  "highlightFailed": "Nie udało się załadować podświetlania składni.",
+  "loading": "Rysowanie dokumentu...",
+  "matchCase": "Rozróżniaj wielkość liter",
+  "matchCount": "{current} z {total}",
+  "next": "Następny",
+  "noResults": "Brak wyników",
+  "onLine": "Na wierszu",
+  "partial": "Wyszukiwanie obejmuje tylko załadowaną zawartość",
+  "previous": "Poprzedni",
+  "regexp": "Wyrażenie regularne",
+  "search": "Znajdź w pliku",
+  "wholeWord": "Całe słowo"
+}

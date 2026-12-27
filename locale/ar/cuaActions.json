@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "فعّل استخدام الحاسوب",
   "failed": "لم يتسنّ تحديث الصلاحيات: {message}",
+  "failedDisable": "لم يتسنّ تعطيل",
+  "failedEnable": "لم يتسنّ تفعيل",
   "firstUse.acknowledge": "مفهوم",
   "firstUse.acknowledgeCountdown": "مفهوم ({seconds}s)",
   "firstUse.approvalBody": "سيُطلب منك الموافقة على أي تطبيق قبل أن يصل العامل إليه.",

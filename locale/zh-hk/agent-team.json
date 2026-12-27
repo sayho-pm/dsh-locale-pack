@@ -13,6 +13,7 @@
   "disable.warning": "關閉此功能可能影響快取的重用，增加後續的代幣使用量與成本，並影響目前任務的協作進度。",
   "failure": "無效的持久化任務記錄：{message}",
   "hover.owner": "擁有者：{name}",
+  "mode.defaultFailed": "團隊模式已為此工作階段變更。未能確認預設值已儲存以供新工作階段使用。",
   "mode.description": "透過共用的任務看板協調各Agent之間的工作與進度，以在複雜任務上取得更好成果，但相對地會產生更高的代幣成本。",
   "mode.failed": "無法確認Agent團隊合作設定已儲存。請再試一次：{message}",
   "mode.label": "啟用Agent團隊合作",

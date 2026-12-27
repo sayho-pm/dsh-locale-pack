@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "Khi được bật các agent có thể chọn nhà cung cấp mô hình và mức độ nỗ lực suy luận cho từng Subagent từ danh sách mô hình được phép dưới đây. Những thay đổi sẽ được áp dụng ngay lập tức cho mọi phiên làm việc.",
   "subagentModelSelectionConflict": "Cài đặt đã thay đổi ở nơi khác. Hủy bản nháp của bạn và thử lại.",
   "subagentModelSelectionEmpty": "Hiện không có nhà cung cấp mô hình nào cung cấp mô hình.",
-  "subagentModelSelectionLoadFailed": "Không thể tải các mô hình.",
+  "subagentModelSelectionLoadFailed": "Không thể tải mô hình",
   "subagentModelSelectionLoading": "Đang tải mô hình…",
   "subagentModelSelectionOff": "Các tác nhân phụ sử dụng giá trị mặc định đã cấu hình hoặc kế thừa mô hình của tác nhân cha. Các lựa chọn mô hình đã lưu được giữ lại.",
   "subagentModelSelectionPartial": "Một số nhà cung cấp mô hình không thể tải được; các lựa chọn đã lưu vẫn có thể xóa.",

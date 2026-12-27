@@ -21,5 +21,6 @@
   "trigger.fallback": "เลือกโมเดล",
   "trigger.loading": "กำลังโหลดโมเดล…",
   "trigger.selectAria": "เลือกโมเดล",
+  "trigger.team": "ทีม",
   "warning.groupLoad": "{name} โหลดไม่สำเร็จ: {message}"
 }

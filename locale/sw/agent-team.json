@@ -13,6 +13,7 @@
   "disable.warning": "Kuondoa hili unaweza kuhathiri tena ya kuhifadhi, kuongeza matumizi na bei za token baadaye, na kuhathiri ushirikiano kwenye kazi hii.",
   "failure": "Rekodi ya kazi iliyokuwa imehifadhiwa si sahihi: {message}",
   "hover.owner": "Mwenyeji: {name}",
+  "mode.defaultFailed": "Hali ya timu imebadilishwa kwa kikao hiki. Haikuwezekana kuthibitisha kuwa chaguo-msingi limehifadhiwa kwa vikao vipya.",
   "mode.description": "Unganisha kazi na maendeleo kati ya wachezaji kwa kutumia orodha ya vyombo vya kazi iliyoshirikiwa ili kupata matokeo bora kwenye kazi za ngumu, na bei za token zinazouongezeka kulingana na hayo.",
   "mode.failed": "Hakuna uwezekano wa kukubali kuwa tetemeko la ushirikiano wa wachezaji wa agenti limehifadhiwa. Jaribu tena: {message}",
   "mode.label": "Weka kazi ya ushirikiano wa wachezaji wa agenti",

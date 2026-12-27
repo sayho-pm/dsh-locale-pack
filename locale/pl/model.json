@@ -21,5 +21,6 @@
   "trigger.fallback": "Wybierz model",
   "trigger.loading": "Ładowanie modeli…",
   "trigger.selectAria": "Wybierz model",
+  "trigger.team": "Zespół",
   "warning.groupLoad": "Wczytywanie {name} nie powiodło się: {message}"
 }

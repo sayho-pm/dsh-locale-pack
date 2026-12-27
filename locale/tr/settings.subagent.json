@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "Etkinleştirildiğinde ajanlar aşağıda listelenen onaylanmış modeller arasından her bir Alt Ajan için bir sağlayıcı model ve akıl yürütme çabası seçebilir. Yapılan değişiklikler hemen her oturumda uygulanır.",
   "subagentModelSelectionConflict": "Ayarlar başka bir yerde değiştirildi. Taslağınızı atın ve yeniden deneyin.",
   "subagentModelSelectionEmpty": "Şu anda hiçbir model sağlayıcısı model sunmuyor.",
-  "subagentModelSelectionLoadFailed": "Modeller yüklenemedi.",
+  "subagentModelSelectionLoadFailed": "Modeller yüklenemedi",
   "subagentModelSelectionLoading": "Modeller yükleniyor…",
   "subagentModelSelectionOff": "Alt ajanlar yapılandırılan varsayılanları kullanır veya üst ajanın modelini devralır. Kaydedilmiş model seçimleri korunur.",
   "subagentModelSelectionPartial": "Bazı model sağlayıcıları yüklenemedi; kaydedilmiş seçimler yine de kaldırılabilir.",

@@ -1,0 +1,21 @@
+{
+  "close": "Tutup pencarian",
+  "copied": "Disalin",
+  "copy": "Salin",
+  "copyFailed": "Penggandaan gagal. Coba lagi.",
+  "currentMatch": "Pencocokan saat ini",
+  "editor": "Kode",
+  "find": "Cari",
+  "highlightFailed": "Penyorotan sintaks gagal dimuat.",
+  "loading": "Merender dokumen...",
+  "matchCase": "Perhatikan huruf besar/kecil",
+  "matchCount": "{current} dari {total}",
+  "next": "Berikutnya",
+  "noResults": "Tidak ada hasil",
+  "onLine": "Di baris",
+  "partial": "Pencarian hanya mencakup konten yang telah dimuat",
+  "previous": "Sebelumnya",
+  "regexp": "Ekspresi reguler",
+  "search": "Cari di file",
+  "wholeWord": "Kata utuh"
+}

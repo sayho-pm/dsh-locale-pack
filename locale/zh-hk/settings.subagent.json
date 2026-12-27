@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "當此功能啟用時，各子代理可從下方列出的授權模型中，為每個子代理選擇供應商、模型以及推理所需的工作量。相關變更會立即應用於所有會話中。",
   "subagentModelSelectionConflict": "設定已在其他地方變更。請捨棄草稿後再試一次。",
   "subagentModelSelectionEmpty": "目前沒有模型供應商提供模型。",
-  "subagentModelSelectionLoadFailed": "無法載入模型。",
+  "subagentModelSelectionLoadFailed": "模型無法載入",
   "subagentModelSelectionLoading": "正在載入模型…",
   "subagentModelSelectionOff": "子代理使用已設定的預設值或繼承父代理的模型。已儲存的模型選擇會保留。",
   "subagentModelSelectionPartial": "部分模型供應商無法載入；已儲存的選擇仍然可以移除。",

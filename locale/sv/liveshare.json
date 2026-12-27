@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Logga in igen",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Avsluta",
+  "viewer.driveUnavailableNote": "Den här delade sessionen kan inte ta emot meddelanden just nu; uppdatera sidan och försök igen, och kontakta ägaren om det fortsätter att misslyckas",
   "viewer.empty": "Denna sesion har ännu inget innehåll att visa.",
   "viewer.expired": "Denna delning har löpt ut och ger inte längre åtkomst. Be ägaren att dela igen.",
   "viewer.expiresAt": "Tillgång till {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "Ägaren tillåter inte att skriva i denna session",
   "viewer.reason.share-stopped": "Delningen har stoppats",
   "viewer.reason.source-session-mismatch": "Grenen har ett annat namn för sessionen än den delning som innehåller",
-  "viewer.reason.source-write-unavailable": "Denna värdare kunde inte kontrollera den delade sessionen, så den kan inte styras",
+  "viewer.reason.source-write-unavailable": "Den här värdmaskinen har inte slutfört inställningen av exekveringsgränserna för den delade sessionen, så den kan inte köra den just nu; försök igen senare och kontakta ägaren om det fortsätter att misslyckas",
   "viewer.reason.unconfirmed": "Denna delningssits nuvarande tillstånd kunde inte bekräftas; den förblir endast läsbar tills det görts",
   "viewer.reason.viewer-not-authorized": "Ditt konto har inte längre åtkomst till denna delning",
   "viewer.reason.write-not-implemented": "Denna distribution stöder fortfarande inte skrivning",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Försök igen om kort tid; om det förblir otillgängligt, kom tillbaka senare.",
   "viewer.title": "Liveshare-session endast läsning",
   "viewer.transcriptLabel": "Sessioninnehåll (endast läsning)",
-  "viewer.unreachable": "liveshare: {subject} nådde inte Relay, försöker om",
-  "viewer.writeUnavailableNote": "Ägaren har beviljat skrivrätt, men denna session kan inte styrs just nu; skickning blir tillgänglig när den är redo."
+  "viewer.unreachable": "liveshare: {subject} nådde inte Relay, försöker om"
 }

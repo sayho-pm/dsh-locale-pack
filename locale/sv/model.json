@@ -21,5 +21,6 @@
   "trigger.fallback": "Välj modell",
   "trigger.loading": "Laddar modeller…",
   "trigger.selectAria": "Välj modell",
+  "trigger.team": "Team",
   "warning.groupLoad": "{name} kunde inte laddas: {message}"
 }

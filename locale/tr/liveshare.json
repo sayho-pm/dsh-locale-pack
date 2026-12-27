@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Yeniden giriş yapın",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Kapat",
+  "viewer.driveUnavailableNote": "Bu paylaşılan oturum şu anda mesaj kabul edemiyor; sayfayı yenileyip tekrar deneyin ve hâlâ başarısız olursa sahibiyle iletişime geçin",
   "viewer.empty": "Bu oturumda henüz gösterilecek içerik yok.",
   "viewer.expired": "Bu paylaşımın süresi dolmuştur ve artık erişim sağlamaz. Sahibinden tekrar paylaşmasını isteyin.",
   "viewer.expiresAt": "{time} kadar erişim mümkün",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "Sahibi bu oturumun yazılmasına izin vermiyor",
   "viewer.reason.share-stopped": "Paylaşım durduruldu",
   "viewer.reason.source-session-mismatch": "Dal, paylaşımın taşıdığından farklı bir oturum adı taşıyor",
-  "viewer.reason.source-write-unavailable": "Bu sunucu paylaşılan oturumu kontrol edemedi, bu yüzden onu yönetemiyor",
+  "viewer.reason.source-write-unavailable": "Bu Sunucu, paylaşılan oturumun yürütme sınırlarını ayarlamayı henüz tamamlamadığı için şu anda onu yönetemiyor; daha sonra tekrar deneyin ve hâlâ başarısız olursa sahibiyle iletişime geçin",
   "viewer.reason.unconfirmed": "Bu paylaşımın mevcut durumu doğrulanamadı; durum doğrulanana kadar yalnızca okunabilir kalır.",
   "viewer.reason.viewer-not-authorized": "Hesabınızın bu paylaşıma erişimi artık yok",
   "viewer.reason.write-not-implemented": "Bu dağıtım henüz yazma işlemlerini desteklemiyor",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Birazdan tekrar deneyin; hala kullanılamıyorsa daha sonra geri gelin.",
   "viewer.title": "Paylaşımlı okunur mod oturumu",
   "viewer.transcriptLabel": "Oturum içeriği (okunur mod)",
-  "viewer.unreachable": "liveshare: {subject} Relay e ulaşamadı, yeniden deneniyor",
-  "viewer.writeUnavailableNote": "Sahibi yazma izni verdi ancak bu oturum şu an yönetilemiyor; hazır hale geldiğinde gönderim mümkün olacak"
+  "viewer.unreachable": "liveshare: {subject} Relay e ulaşamadı, yeniden deneniyor"
 }

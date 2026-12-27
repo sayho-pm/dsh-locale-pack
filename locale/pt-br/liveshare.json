@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Fazer login novamente",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Fechar",
+  "viewer.driveUnavailableNote": "Esta sessão compartilhada não pode aceitar mensagens no momento; atualize a página e tente novamente, e entre em contato com o proprietário se continuar falhando",
   "viewer.empty": "Esta sessão ainda não tem conteúdo para exibir.",
   "viewer.expired": "Este compartilhamento expirou e não concede mais acesso. Peça ao proprietário para compartilhar novamente.",
   "viewer.expiresAt": "Acesso válido até {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "O proprietário não permite a gravação nesta sessão",
   "viewer.reason.share-stopped": "O compartilhamento foi interrompido",
   "viewer.reason.source-session-mismatch": "O branch refere se a uma sessão diferente daquela que o compartilhamento possui",
-  "viewer.reason.source-write-unavailable": "Este host não conseguiu controlar a sessão compartilhada, portanto não pode gerenciá-la",
+  "viewer.reason.source-write-unavailable": "Este Host ainda não concluiu a configuração dos limites de execução da sessão compartilhada, portanto não pode executá-la no momento; tente novamente mais tarde e entre em contato com o proprietário se continuar falhando",
   "viewer.reason.unconfirmed": "O estado atual desta compartilhamento não pôde ser confirmado; ele permanece somente leitura até que isso seja feito",
   "viewer.reason.viewer-not-authorized": "Sua conta já não tem acesso a este compartilhamento",
   "viewer.reason.write-not-implemented": "Esta implantação ainda não suporta gravação",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Tente novamente em breve; se continuar indisponível, volte mais tarde.",
   "viewer.title": "Sessão de leitura exclusiva de Liveshare",
   "viewer.transcriptLabel": "Conteúdo da sessão (leitura exclusiva)",
-  "viewer.unreachable": "liveshare: {subject} não chegou ao Relay, tentando novamente",
-  "viewer.writeUnavailableNote": "O proprietário concedeu permissão para escrita, mas esta sessão não pode ser usada no momento; a capacidade de envio ficará disponível assim que estiver preparada."
+  "viewer.unreachable": "liveshare: {subject} não chegou ao Relay, tentando novamente"
 }

@@ -21,5 +21,6 @@
   "trigger.fallback": "בחר מודל",
   "trigger.loading": "טוען מודלים…",
   "trigger.selectAria": "בחר מודל",
+  "trigger.team": "צוות",
   "warning.groupLoad": "הטעינה של {name} נכשלה: {message}"
 }

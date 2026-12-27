@@ -13,6 +13,7 @@
   "disable.warning": "Việc vô hiệu hóa có thể ảnh hưởng đến việc tái sử dụng bộ nhớ đệm, làm tăng mức độ sử dụng và chi phí token sau này, đồng thời ảnh hưởng đến việc hợp tác trên nhiệm vụ hiện tại.",
   "failure": "Bản ghi nhiệm vụ lưu trữ không hợp lệ: {message}",
   "hover.owner": "Chủ sở hữu: {name}",
+  "mode.defaultFailed": "Chế độ nhóm đã thay đổi cho phiên này. Không thể xác nhận giá trị mặc định đã được lưu cho các phiên mới.",
   "mode.description": "Phối hợp công việc và tiến độ giữa các agent thông qua bảng nhiệm vụ chung nhằm đạt kết quả tốt hơn trên các nhiệm vụ phức tạp, đồng thời chi phí token sẽ tăng lên tương ứng.",
   "mode.failed": "Không thể xác nhận rằng thiết lập làm việc nhóm của agent đã được lưu. Hãy thử lại: {message}",
   "mode.label": "Kích hoạt làm việc nhóm của agent",

@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "Quando ativado, os agentes podem escolher um provedor, um modelo e o nível de esforço de raciocínio para cada Subagent entre os modelos autorizados listados abaixo. As alterações são aplicadas imediatamente em todas as sessões.",
   "subagentModelSelectionConflict": "As configurações foram alteradas em outro lugar. Descarte seu rascunho e tente novamente.",
   "subagentModelSelectionEmpty": "Nenhum provedor de modelos está anunciando um modelo no momento.",
-  "subagentModelSelectionLoadFailed": "Não foi possível carregar os modelos.",
+  "subagentModelSelectionLoadFailed": "Os modelos não puderam ser carregados",
   "subagentModelSelectionLoading": "Carregando modelos…",
   "subagentModelSelectionOff": "Os subagentes usam os padrões configurados ou herdam o modelo do agente pai. As escolhas de modelo salvas são mantidas.",
   "subagentModelSelectionPartial": "Alguns provedores de modelos não puderam ser carregados; as escolhas salvas continuam podendo ser removidas.",

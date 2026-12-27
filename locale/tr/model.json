@@ -21,5 +21,6 @@
   "trigger.fallback": "Model seç",
   "trigger.loading": "Modeller yükleniyor…",
   "trigger.selectAria": "Model seç",
+  "trigger.team": "Takım",
   "warning.groupLoad": "{name} yüklenemedi: {message}"
 }

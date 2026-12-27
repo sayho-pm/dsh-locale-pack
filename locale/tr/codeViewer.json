@@ -1,0 +1,21 @@
+{
+  "close": "Arama'yı kapat",
+  "copied": "Kopyalandı",
+  "copy": "Kopyala",
+  "copyFailed": "Kopyalama başarısız. Tekrar dene.",
+  "currentMatch": "Mevcut eşleşme",
+  "editor": "Kod",
+  "find": "Ara",
+  "highlightFailed": "Sözdizimi vurgulama yüklenemedi.",
+  "loading": "Belge oluşturuluyor...",
+  "matchCase": "Büyük/küçük harfe duyarlı",
+  "matchCount": "{current} / {total}",
+  "next": "Sonraki",
+  "noResults": "Sonuç yok",
+  "onLine": "Satırda",
+  "partial": "Arama yalnızca yüklenmiş içeriği kapsar",
+  "previous": "Önceki",
+  "regexp": "Düzenli ifade",
+  "search": "Dosyada ara",
+  "wholeWord": "Tam kelime"
+}

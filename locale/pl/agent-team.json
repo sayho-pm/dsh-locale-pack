@@ -13,6 +13,7 @@
   "disable.warning": "Wyłączenie może wpłynąć na ponowne użycie pamięci cache, zwiększyć późniejsze zużycie i koszty tokenów oraz zakłócić współpracę przy obecnym zadaniu.",
   "failure": "Nieprawidłowy zapisany rekord zadania: {message}",
   "hover.owner": "Właściciel: {name}",
+  "mode.defaultFailed": "Tryb zespołowy został zmieniony dla tej sesji. Nie udało się potwierdzić, że domyślna wartość została zapisana dla nowych sesji.",
   "mode.description": "Koordynuj pracę i postępy między agentami za pomocą wspólnej tablicy zadaniami w celu uzyskania lepszych wyników przy złożonych zadaniach, przy jednoczesnym wyższych kosztach tokenów.",
   "mode.failed": "Nie udało się potwierdzić zapisania ustawień pracy zespołowej agentów. Spróbuj ponownie: {message}",
   "mode.label": "Włącz pracę zespołową agentów",

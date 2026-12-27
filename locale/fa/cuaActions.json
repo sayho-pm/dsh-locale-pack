@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "استفاده از رایانه را فعال کنید",
   "failed": "نتوانستم مجوزها را به‌روزرسانی کنم: {message}",
+  "failedDisable": "نتوانست غیرفعال کند",
+  "failedEnable": "نتوانست فعال کند",
   "firstUse.acknowledge": "فهمیدم",
   "firstUse.acknowledgeCountdown": "فهمیدم ({seconds}s)",
   "firstUse.approvalBody": "پیش از آنکه عامل به برنامه دسترسی پیدا کند، از شما خواسته می‌شود هر برنامه را تأیید کنید.",

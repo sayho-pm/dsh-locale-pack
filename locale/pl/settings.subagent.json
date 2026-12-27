@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "Gdy jest włączone, agenci mogą wybrać dostawcę, model oraz stopień wysiłku analitycznego dla każdego Subagenta spośród poniższych autoryzowanych modeli. Zmiany mają natychmiastowe zastosowanie we wszystkich sesjach.",
   "subagentModelSelectionConflict": "Ustawienia zostały zmienione w innym miejscu. Odrzuć wersję roboczą i spróbuj ponownie.",
   "subagentModelSelectionEmpty": "Aktualnie żaden dostawca modeli nie oferuje modelu.",
-  "subagentModelSelectionLoadFailed": "Nie udało się załadować modeli.",
+  "subagentModelSelectionLoadFailed": "Nie udało się załadować modeli",
   "subagentModelSelectionLoading": "Ładowanie modeli…",
   "subagentModelSelectionOff": "Subagenci używają skonfigurowanych wartości domyślnych lub dziedziczą model agenta nadrzędnego. Zapisane wybory modeli są zachowywane.",
   "subagentModelSelectionPartial": "Nie udało się załadować niektórych dostawców modeli; zapisane wybory można nadal usunąć.",

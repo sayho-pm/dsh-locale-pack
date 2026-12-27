@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Washa matumizi ya kompyuta",
   "failed": "Hakuna uwezo wa kubadilisha ruhusa: {message}",
+  "failedDisable": "Haikuweza kuzima",
+  "failedEnable": "Haikuweza kuwasha",
   "firstUse.acknowledge": "Naelewa",
   "firstUse.acknowledgeCountdown": "Naelewa ({seconds}s)",
   "firstUse.approvalBody": "Utaombwa kuidhinisha programu yoyote kabla wakala hajaitumia.",

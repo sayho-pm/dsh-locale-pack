@@ -13,6 +13,7 @@
   "disable.warning": "Disabilitarlo può influenzare la riutilizzazione della cache, aumentare l’uso e i costi successivi in token e compromettere la collaborazione sul task attuale.",
   "failure": "Record di task persistito non valido: {message}",
   "hover.owner": "Proprietario: {name}",
+  "mode.defaultFailed": "La modalità Team è stata modificata per questa sessione. Non è stato possibile confermare che la modalità predefinita sia stata salvata per le nuove sessioni.",
   "mode.description": "Coordinare il lavoro e i progressi tra gli agenti tramite una bachecca dei task condivisa per ottenere risultati migliori su task complessi, con costi in token corrispondentemente più elevati.",
   "mode.failed": "Non è stato possibile confermare che la configurazione del lavoro di squadra degli agenti sia stata salvata. Provare di nuovo: {message}",
   "mode.label": "Abilitare il lavoro di squadra degli agenti",

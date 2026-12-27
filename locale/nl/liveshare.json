@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Opnieuw inloggen",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Afsluiten",
+  "viewer.driveUnavailableNote": "Deze gedeelde sessie kan op dit moment geen berichten accepteren; vernieuw de pagina en probeer het opnieuw, en neem contact op met de eigenaar als het blijft mislukken",
   "viewer.empty": "Deze sessie bevat nog geen inhoud om te tonen.",
   "viewer.expired": "Deze deling is verlopen en geeft geen toegang meer. Vraag de eigenaar om opnieuw te delen.",
   "viewer.expiresAt": "Toegang tot {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "De eigenaar staat het bewerken van deze sessie niet toe",
   "viewer.reason.share-stopped": "Het delen is gestopt",
   "viewer.reason.source-session-mismatch": "De branch heeft een andere sessie genoemd dan de share bevat",
-  "viewer.reason.source-write-unavailable": "Deze host kon de gedeelde sessie niet beperken, dus kan deze niet worden bestuurd",
+  "viewer.reason.source-write-unavailable": "Deze host heeft de uitvoeringslimieten van de gedeelde sessie nog niet ingesteld, dus kan deze nu niet worden aangestuurd; probeer het later opnieuw en neem contact op met de eigenaar als het blijft mislukken",
   "viewer.reason.unconfirmed": "De huidige staat van deze deling kon niet worden bevestigd; deze blijft alleen lezen totdat dit gebeurt",
   "viewer.reason.viewer-not-authorized": "Uw account heeft geen toegang meer tot deze share",
   "viewer.reason.write-not-implemented": "Deze implementatie ondersteunt nog geen bewerkingen",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Probeer het zo snel mogelijk opnieuw; als het nog steeds niet beschikbaar is, kom later terug.",
   "viewer.title": "Liveshare alleen-lezen sessie",
   "viewer.transcriptLabel": "Sessieinhoud (alleen lezen)",
-  "viewer.unreachable": "liveshare: {subject} heeft de Relay niet bereikt, probeer opnieuw",
-  "viewer.writeUnavailableNote": "De eigenaar heeft schrijfrechten verleend, maar deze sessie kan op dit moment niet worden bediend; verzenden wordt beschikbaar zodra het klaar is."
+  "viewer.unreachable": "liveshare: {subject} heeft de Relay niet bereikt, probeer opnieuw"
 }

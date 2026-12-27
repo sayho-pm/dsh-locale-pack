@@ -13,6 +13,7 @@
   "disable.warning": "Het uitschakelen kan de hergebruik van de cache beïnvloeden, de volgende tokengebruik en -kosten verhogen en de samenwerking aan de huidige taak beïnvloeden.",
   "failure": "Ongeldige opgeslagen taakrecord: {message}",
   "hover.owner": "Eigenaar: {name}",
+  "mode.defaultFailed": "Teammodus is gewijzigd voor deze sessie. Het kon niet worden bevestigd dat de standaard is opgeslagen voor nieuwe sessies.",
   "mode.description": "Coördineer het werk en de voortgang tussen agenten met een gedeeld taakbord voor betere resultaten bij complexe taken, met daardoor hogere kosten voor tokens.",
   "mode.failed": "Kon niet bevestigen dat de instelling voor agenten samenwerking is opgeslagen. Probeer opnieuw: {message}",
   "mode.label": "Agenten samenwerking inschakelen",

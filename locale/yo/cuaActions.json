@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Mú lílò kọ̀mpútà ṣiṣẹ́",
   "failed": "À kò lè ṣé àtúnṣè àwọ̀n àṣẹ̀: {message}",
+  "failedDisable": "A kò lè dín",
+  "failedEnable": "Kò lè mú ṣiṣẹ́",
   "firstUse.acknowledge": "Ó yé mi",
   "firstUse.acknowledgeCountdown": "Ó yé mi ({seconds}s)",
   "firstUse.approvalBody": "A máa béèrè kí o fọwọ́yàn gbogbo ohun èlò ṣáájú kí agẹ́ntì tó lè wọ inú rẹ̀.",

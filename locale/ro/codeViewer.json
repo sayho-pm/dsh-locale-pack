@@ -1,0 +1,21 @@
+{
+  "close": "Închide căutarea",
+  "copied": "Copiat",
+  "copy": "Copiază",
+  "copyFailed": "Copierea a eșuat. Încearcă din nou.",
+  "currentMatch": "Potrivire curentă",
+  "editor": "Cod",
+  "find": "Caută",
+  "highlightFailed": "Evidențierea sintaxei nu a putut fi încărcată.",
+  "loading": "Renderizarea documentului...",
+  "matchCase": "Diferențiere majuscule/minuscule",
+  "matchCount": "{current} din {total}",
+  "next": "Următorul",
+  "noResults": "Fără rezultate",
+  "onLine": "Pe linie",
+  "partial": "Căutarea include doar conținutul încărcat",
+  "previous": "Anteriorul",
+  "regexp": "Expresie regulată",
+  "search": "Caută în fișier",
+  "wholeWord": "Cuvânt întreg"
+}

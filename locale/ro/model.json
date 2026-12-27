@@ -21,5 +21,6 @@
   "trigger.fallback": "Selectați modelul",
   "trigger.loading": "Se încarcă modelele…",
   "trigger.selectAria": "Selectați modelul",
+  "trigger.team": "Echipă",
   "warning.groupLoad": "{name} nu s-a încărcat: {message}"
 }

@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "Wanneer dit is geactiveerd kunnen agents een provider een model en een inspanningsniveau voor redeneren kiezen voor elke Subagent uit de hieronder opgesomde geautoriseerde modellen. De veranderingen worden onmiddellijk toegepast op elke sessie.",
   "subagentModelSelectionConflict": "Instellingen zijn elders gewijzigd. Verwijder je concept en probeer het opnieuw.",
   "subagentModelSelectionEmpty": "Geen enkele modelprovider biedt momenteel een model aan.",
-  "subagentModelSelectionLoadFailed": "Modellen konden niet worden geladen.",
+  "subagentModelSelectionLoadFailed": "Modellen konden niet worden geladen",
   "subagentModelSelectionLoading": "Modellen laden…",
   "subagentModelSelectionOff": "Subagenten gebruiken geconfigureerde standaardwaarden of nemen het model van de bovenliggende agent over. Opgeslagen modelkeuzes worden behouden.",
   "subagentModelSelectionPartial": "Sommige modelproviders konden niet worden geladen; opgeslagen keuzes kunnen nog steeds worden verwijderd.",

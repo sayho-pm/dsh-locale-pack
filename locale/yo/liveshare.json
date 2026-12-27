@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Wọ̀lé síí",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Kó ṣe ọja afi",
+  "viewer.driveUnavailableNote": "Ìgbà ìlò àjọpín yìí kò lè gba ìfiránṣẹ́ ní báyìí; sọ ojú-ìwé di tuntun, kí o sì tún gbìyànjú, kí o sì kan sí ẹni tó ni ín bí ó bá ń kùnà léraléra.",
   "viewer.empty": "Ìgbà yìí kò ní àkóónú kánkán látí fí hàn síbẹ̀.",
   "viewer.expired": "Ìpín yìí tì pàrí kò sì fúnní ní ààyè wíwọ̀lé mọ́. Béèrè lọ́wọ́ òlóhùn látí tún pín síí.",
   "viewer.expiresAt": "Wíwọlé títí di {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "Òlóhùn kò gbà kí à kọ́ Ìgbà yìí",
   "viewer.reason.share-stopped": "Ìpínpín tí dúró",
   "viewer.reason.source-session-mismatch": "Ẹ̀ká náà dárúkọ́ Ìgbà mìíràn jù èyí tí ìpín náà ní lọ́",
-  "viewer.reason.source-write-unavailable": "Host yìí kò lè fí Ìgbà tí à pín sí ààlà, nítórí náà kò lè ṣàkósó rẹ̀",
+  "viewer.reason.source-write-unavailable": "Agbàlejò yìí kò tíì parí ìṣètò ààlà ìṣiṣẹ́ ìgbà ìlò àjọpín yìí, nítorí náà kò lè darí rẹ̀ ní báyìí; tún gbìyànjú nígbà mìíràn, kí o sì kan sí ẹni tó ni ín bí ó bá ń kùnà léraléra.",
   "viewer.reason.unconfirmed": "Ile-èyí ti awọn ọja ti o ṣe alabapin bá jẹ kò tó jẹun; wọ́n jẹ orílẹ-èdè kan tó kò le ṣe ọja afi ti wọ́n jẹun.",
   "viewer.reason.viewer-not-authorized": "Àkọọ́lẹ̀ rẹ̀ kò ní ààyè sí ìpín yìí mọ́",
   "viewer.reason.write-not-implemented": "Ìgbékálẹ̀ yìí kò tíì ṣé àtìlẹ́yìn fún kíkọ́ síbẹ̀",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Tún gbìyànjú láìpẹ́; bí ó bá ṣì kò ṣiṣẹ́, tún bọ̀ lẹ́yìn.",
   "viewer.title": "Liveshare ìpàdé kíkà ṣoṣo",
   "viewer.transcriptLabel": "Àkóónú ìpàdé (kíkà ṣoṣo)",
-  "viewer.unreachable": "liveshare: {subject} kò dé ọ̀dọ̀ Relay, ń tún gbìyànjú",
-  "viewer.writeUnavailableNote": "Olùní náà ti fún ní àṣẹ láti kọ, ṣùgbọ́n a kò lè darí ìpàdé yìí lọ́wọ́lọ́wọ́; fífi ránṣẹ́ yóò ṣeéṣe nígbà tí ó bá ti ṣetán."
+  "viewer.unreachable": "liveshare: {subject} kò dé ọ̀dọ̀ Relay, ń tún gbìyànjú"
 }

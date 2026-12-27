@@ -21,5 +21,6 @@
   "trigger.fallback": "Piliin ang modelo",
   "trigger.loading": "Naglo-load ng mga modelo…",
   "trigger.selectAria": "Piliin ang modelo",
+  "trigger.team": "Team",
   "warning.groupLoad": "{name} nabigong i-load: {message}"
 }

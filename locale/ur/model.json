@@ -21,5 +21,6 @@
   "trigger.fallback": "ماڈل منتخب کریں",
   "trigger.loading": "ماڈلز لوڈ ہو رہے ہیں…",
   "trigger.selectAria": "ماڈل منتخب کریں",
+  "trigger.team": "ٹیم",
   "warning.groupLoad": "{name} لوڈ ہونے میں ناکام رہا: {message}"
 }

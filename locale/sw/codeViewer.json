@@ -1,0 +1,21 @@
+{
+  "close": "Funga utafutaji",
+  "copied": "Imenakiliwa",
+  "copy": "Nakili",
+  "copyFailed": "Imeshindikana kunakili. Jaribu tena.",
+  "currentMatch": "Ulinganifu wa sasa",
+  "editor": "Msimbo",
+  "find": "Tafuta",
+  "highlightFailed": "Uwekaji rangi wa sarufi umeshindwa kupakiwa.",
+  "loading": "Inaonyesha hati...",
+  "matchCase": "Linganisha herufi kubwa na ndogo",
+  "matchCount": "{current} kati ya {total}",
+  "next": "Ifuatayo",
+  "noResults": "Hakuna matokeo",
+  "onLine": "Kwenye mstari",
+  "partial": "Utafutaji unahusisha maudhui yaliyopakiwa pekee.",
+  "previous": "Iliyotangulia",
+  "regexp": "Usemi wa kanuni",
+  "search": "Tafuta katika faili",
+  "wholeWord": "Neno kamili"
+}

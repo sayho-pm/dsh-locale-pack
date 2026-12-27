@@ -1,11 +1,11 @@
 {
-  "dsh": "0.3.0-rc.5",
+  "dsh": "0.4.0-rc.1",
   "namespaces": 90,
-  "keys": 5626,
+  "keys": 5707,
   "languages": 23,
-  "translatedKeysPerLanguage": 5626,
-  "koKeys": 5626,
-  "checkedAt": "2026-12-24",
+  "translatedKeysPerLanguage": 5707,
+  "koKeys": 5707,
+  "checkedAt": "2026-12-27",
   "coveredLanguages": [
     "ar",
     "bn",

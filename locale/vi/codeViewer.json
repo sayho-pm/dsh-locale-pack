@@ -1,0 +1,21 @@
+{
+  "close": "Đóng tìm kiếm",
+  "copied": "Đã sao chép",
+  "copy": "Sao chép",
+  "copyFailed": "Sao chép thất bại. Hãy thử lại.",
+  "currentMatch": "Kết quả tìm thấy hiện tại",
+  "editor": "Mã",
+  "find": "Tìm",
+  "highlightFailed": "Tô sáng cú pháp không tải được.",
+  "loading": "Đang hiển thị tài liệu...",
+  "matchCase": "Phân biệt chữ hoa chữ thường",
+  "matchCount": "{current} trong {total}",
+  "next": "Tiếp theo",
+  "noResults": "Không có kết quả",
+  "onLine": "Ở dòng",
+  "partial": "Tìm kiếm chỉ bao gồm nội dung đã tải",
+  "previous": "Trước đó",
+  "regexp": "Biểu thức chính quy",
+  "search": "Tìm trong tệp",
+  "wholeWord": "Từ nguyên văn"
+}

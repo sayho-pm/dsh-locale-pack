@@ -148,6 +148,7 @@
   "viewer.action.signIn": "Đăng nhập lại",
   "viewer.brand": "LiveShare",
   "viewer.dismiss": "Hủy bỏ",
+  "viewer.driveUnavailableNote": "Phiên chia sẻ này hiện tại không thể nhận tin nhắn; hãy làm mới trang và thử lại, và liên hệ với chủ sở hữu nếu vẫn gặp lỗi",
   "viewer.empty": "Phiên này hiện chưa có nội dung nào để hiển thị.",
   "viewer.expired": "Liên kết chia sẻ này đã hết hạn và không còn cấp quyền truy cập nữa. Hãy yêu cầu chủ sở hữu chia sẻ lại.",
   "viewer.expiresAt": "Truy cập đến {time}",
@@ -188,7 +189,7 @@
   "viewer.reason.share-not-writable": "Chủ sở hữu không cho phép ghi dữ liệu vào phiên này",
   "viewer.reason.share-stopped": "Việc chia sẻ đã ngừng lại",
   "viewer.reason.source-session-mismatch": "Tên nhánh khác với tên phiên mà bản chia sẻ đang chứa",
-  "viewer.reason.source-write-unavailable": "Máy chủ này không thể kiểm soát phiên được chia sẻ nên không thể điều khiển nó",
+  "viewer.reason.source-write-unavailable": "Máy chủ này chưa hoàn tất việc thiết lập giới hạn thực thi của phiên chia sẻ, vì vậy hiện tại không thể điều khiển phiên đó; hãy thử lại sau và liên hệ với chủ sở hữu nếu vẫn gặp lỗi",
   "viewer.reason.unconfirmed": "Trạng thái hiện tại của việc chia sẻ này không thể được xác nhận; nó vẫn ở chế độ chỉ đọc cho đến khi được xác nhận",
   "viewer.reason.viewer-not-authorized": "Tài khoản của bạn không còn quyền truy cập vào bản chia sẻ này nữa",
   "viewer.reason.write-not-implemented": "Phiên bản triển khai này chưa hỗ trợ việc ghi dữ liệu",
@@ -223,6 +224,5 @@
   "viewer.status.unavailableHint": "Hãy thử lại sau một lúc; nếu vẫn không khả dụng, hãy quay lại sau.",
   "viewer.title": "Phiên đọc duy nhất của Liveshare",
   "viewer.transcriptLabel": "Nội dung phiên (chỉ đọc)",
-  "viewer.unreachable": "liveshare: {subject} chưa đến được Relay, đang thử lại",
-  "viewer.writeUnavailableNote": "Chủ sở hữu đã cho phép việc ghi, nhưng phiên này hiện chưa thể được điều khiển; việc gửi dữ liệu sẽ trở nên khả dụng khi phiên được chuẩn bị xong."
+  "viewer.unreachable": "liveshare: {subject} chưa đến được Relay, đang thử lại"
 }

@@ -73,6 +73,8 @@
   "detail.quoted": "“{text}”",
   "enableComputerUse": "Aktifkan penggunaan komputer",
   "failed": "Tidak dapat memperbarui izin: {message}",
+  "failedDisable": "Tidak dapat menonaktifkan",
+  "failedEnable": "Tidak dapat mengaktifkan",
   "firstUse.acknowledge": "Mengerti",
   "firstUse.acknowledgeCountdown": "Mengerti ({seconds}s)",
   "firstUse.approvalBody": "Anda akan diminta menyetujui setiap aplikasi sebelum agen mengaksesnya.",

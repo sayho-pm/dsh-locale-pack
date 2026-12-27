@@ -21,5 +21,6 @@
   "trigger.fallback": "মডেল নির্বাচন করুন",
   "trigger.loading": "মডেল লোড হচ্ছে…",
   "trigger.selectAria": "মডেল নির্বাচন করুন",
+  "trigger.team": "দল",
   "warning.groupLoad": "{name} লোড করতে ব্যর্থ হয়েছে: {message}"
 }

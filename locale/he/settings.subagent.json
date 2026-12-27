@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "כאשר הוא מפועיל, הסוכנים יכולים לבחור ספק, מודל ורמת מאמץ של חשיבה עבור כל סובסוכן מבין המודלים המאושרים שלהלן. השינויים ייושמו מיד בכל מסעדה.",
   "subagentModelSelectionConflict": "ההגדרות שונו במקום אחר. בטל את הטיוטה ונסה שוב.",
   "subagentModelSelectionEmpty": "אף ספק מודלים לא מציע כרגע מודל.",
-  "subagentModelSelectionLoadFailed": "לא ניתן היה לטעון את המודלים.",
+  "subagentModelSelectionLoadFailed": "המודלים לא נטענו",
   "subagentModelSelectionLoading": "טוען מודלים…",
   "subagentModelSelectionOff": "סוכני המשנה משתמשים בברירות המחדל שהוגדרו או יורשים את המודל של סוכן האב. בחירות המודלים השמורות נשמרות.",
   "subagentModelSelectionPartial": "לא ניתן היה לטעון חלק מספקי המודלים; ניתן להסיר את הבחירות השמורות.",

@@ -25,7 +25,7 @@
   "subagentModelSelectionChoose": "När det är aktiverat kan agenter välja en leverantör och en modell samt en beräkningsnivå för varje Subagent bland de auktoriserade modellerna nedan. Förändringar gäller omedelbart i alla sessioner.",
   "subagentModelSelectionConflict": "Inställningarna ändrades någon annanstans. Kasta utkastet och försök igen.",
   "subagentModelSelectionEmpty": "Ingen modellleverantör erbjuder för närvarande någon modell.",
-  "subagentModelSelectionLoadFailed": "Modellerna kunde inte laddas.",
+  "subagentModelSelectionLoadFailed": "Modeller kunde inte laddas",
   "subagentModelSelectionLoading": "Laddar modeller…",
   "subagentModelSelectionOff": "Underagenter använder konfigurerade standardvärden eller ärver den överordnade agentens modell. Sparade modellval behålls.",
   "subagentModelSelectionPartial": "Vissa modellleverantörer kunde inte laddas; sparade val kan fortfarande tas bort.",

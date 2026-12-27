@@ -21,5 +21,6 @@
   "trigger.fallback": "Chọn mô hình",
   "trigger.loading": "Đang tải mô hình…",
   "trigger.selectAria": "Chọn mô hình",
+  "trigger.team": "Nhóm",
   "warning.groupLoad": "{name} không tải được: {message}"
 }

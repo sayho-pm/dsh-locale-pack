@@ -21,5 +21,6 @@
   "trigger.fallback": "मॉडल चुनें",
   "trigger.loading": "मॉडल लोड हो रहे हैं…",
   "trigger.selectAria": "मॉडल चुनें",
+  "trigger.team": "टीम",
   "warning.groupLoad": "{name} लोड नहीं हुआ: {message}"
 }
